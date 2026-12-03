@@ -17,7 +17,7 @@ Andromeda is the first stage of Meta's ad delivery. Meta's [engineering team des
 
 Meta is careful about what it won't say. Asked about creative, a Meta spokesperson told [Marketing Brew](https://www.marketingbrew.com/stories/meta-ad-creative-diversification-best-practices-advertiser-approach) the guidance is to "diversify your creative, test, and let the system optimize." She also declined to say how the ranking models treat any single creative.
 
-So the strong version of the slide comes from the people who read the tea leaves. Jon Loomer's [guide to creative diversification](https://www.jonloomer.com/meta-andromeda-creative-diversification/) argues that diversified creative now does much of the work audience targeting used to do, and that small tweaks to one ad don't count. Agency buyers quoted in the same Marketing Brew piece say Meta treats two ads with the same look or the same opening hook as one ad. Put together: you hand Meta ten different ideas, and it goes looking for the person each idea works on.
+So the strong version of the slide comes from the people who read the tea leaves. Jon Loomer's [guide to creative diversification](https://www.jonloomer.com/meta-andromeda-creative-diversification/) argues that diversified creative now does much of the work audience targeting used to do, and that small tweaks to one ad don't count. One agency buyer in the same piece says Meta has been telling advertisers that two ads with the same look or the same opening hook get treated as basically one ad. Put together: you hand Meta ten different ideas, and it goes looking for the person each idea works on.
 
 I believe that. We wrote a version of it ourselves in [You've only made 20% of the Meta creative you need](/news/youve-only-made-20-percent-of-the-meta-creative-you-need/) and in [How to tell if your 100 Meta ads are really just one ad](/news/how-to-tell-if-your-100-meta-ads-are-really-just-one-ad/).
 
@@ -27,7 +27,7 @@ If the founder video finds the person who wants a story, and the price static fi
 
 Then both of them tap, and both land on the same page.
 
-That page was written before any of the ten concepts existed. It speaks to whoever the brand pictured when it built the theme. The founder story is nowhere on it. The deal is in a banner you have to squint at. The review the montage was built around sits below three rows of product cards. Whatever made each person click, the page makes them hunt for it, or it's just gone.
+That page was written before any of the ten concepts existed. It speaks to whoever the brand pictured when it built the theme. The founder story is nowhere on it, and the review the montage was built around sits below three rows of product cards. Whatever made each person click, the page makes them hunt for it, or it's just gone.
 
 On our homepage we show one skincare brand's account: 625 ads in 30 days, sending people to 22 pages, with 73% of the ad spend landing on two of them. Most of the money behind 625 different promises arrived at two pages, each built for everyone.
 
@@ -35,23 +35,23 @@ Meta's targeting got more precise. The page stayed exactly as precise as it was.
 
 ## A few people got here first
 
-It would be convenient to call this a new idea. It's not.
+I'd love to call this a new idea.
 
 Daphne Tideman's [Andromeda guide on convert.com](https://www.convert.com/blog/growth-marketing/meta-andromeda-cro-guide/), from February, says the traffic hitting your page is no longer random, because Meta has already sorted people by which creative it showed them. She tells you to treat creative and the landing page as one loop and to match each ad's destination to its intent. Her example splits one ad set: the bottom-of-funnel statics go to product pages, the videos go to a landing page. [Maker](https://www.maker.co/meta-ad-landing-page), which sells page variants, calls the single generic destination a post-click bottleneck and suggests changing the headline, proof and offer per campaign.
 
-And our own April post, [Your ads made a promise, your landing page broke it](/news/your-ads-made-a-promise-your-landing-page-broke-it/), called the one-page problem "the part nobody talks about." Two months after Convert published. So, yeah. Somebody was talking about it.
+And our own April post, [Your ads made a promise, your landing page broke it](/news/your-ads-made-a-promise-your-landing-page-broke-it/), said nobody talks about the one-page problem. That was two months after Convert published. So, yeah. Somebody was talking about it.
 
 ## Where they stop
 
 Both of them stop one level too high.
 
-Tideman's fix sorts ads into a couple of buckets by intent and sends each bucket to a page you already own. Maker's unit is the campaign. Both are improvements over everything going to the homepage. Neither matches how Andromeda is supposed to work.
+Tideman's fix sorts ads into a couple of buckets by intent and sends each bucket to a page you already own. Maker builds a variant per campaign. Both are improvements over everything going to the homepage. Neither matches how Andromeda is supposed to work.
 
-Andromeda's whole pitch is that the unit is the ad. Your ten concepts sit in the same ad set, often in the same campaign, and Meta chooses between them person by person. A page per campaign is a page for the average of ten ideas the system just spent its compute pulling apart. A page per intent bucket is two averages.
+The advice everyone takes from Andromeda works at the level of the ad. Your ten concepts sit in the same ad set, often in the same campaign, and Meta chooses between them person by person. A page per campaign is a page for the average of ten ideas the system just spent its compute pulling apart. A page per intent bucket is two averages.
 
 If you take the diversification advice seriously, the page has to know which concept someone clicked and say what that concept said. The founder video's visitors see the founder's story near the top. The price static's visitors see the price they were promised before the first scroll. The buy box and checkout stay put. Each ad gets its own first screen.
 
-That's where the argument goes once you stop at the ad account and keep walking. Ten concepts means ten versions of the first thing a visitor reads. We worked through what that looks like on a real collection page in [Two ads, one landing page](/news/two-ads-one-landing-page/), where one page was right for one ad and wrong for the other, the same week.
+That's where the argument ends up if you carry it past the ad account. Ten concepts means ten versions of the first thing a visitor reads. We worked through what that looks like on a real collection page in [Two ads, one landing page](/news/two-ads-one-landing-page/), where one page was right for one ad and wrong for the other, the same week.
 
 ## Why the page never keeps up
 
