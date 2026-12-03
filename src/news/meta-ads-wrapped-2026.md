@@ -4,10 +4,10 @@ title: "How Many Pages Did Your 3,000 Meta Ads Land On?"
 date: 2026-12-03T12:00:00
 author: Justin Aronstein
 description: "Meta Ads Wrapped 2026 reads your whole year on Meta: every ad, what it cost, where it sent people, and the promises your pages never repeat. Free, read-only, a couple of minutes."
-og_image: "https://throughlinecr.ai/img/blog-header-meta-ads-wrapped.png"
+og_image: "https://throughlinecr.ai/img/blog-header-meta-ads-wrapped-card.png"
 ---
 
-![The first card of a skincare brand's Meta Ads Wrapped 2026: a circle of 689 dots, each one five of the brand's ads, white for video and mint for image.](/img/blog-header-meta-ads-wrapped.png)
+![The first card of a skincare brand's Meta Ads Wrapped 2026: a circle of 689 dots, each one five of the brand's ads, white for video and mint for image.](/img/blog-header-meta-ads-wrapped-card.png)
 
 How many ads did you run on Meta this year? The actual number. And how many different pages
 did all of those ads send people to?
