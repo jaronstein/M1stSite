@@ -3,8 +3,11 @@ layout: layouts/article.njk
 title: "I Underestimated AI. Here's My 2027 E-commerce Playbook."
 date: 2026-12-16
 author: Justin Aronstein
+og_image: "https://throughlinecr.ai/img/blog-header-2027-predictions.png"
 description: "I grade my 2026 e-commerce predictions (an F on AI) and make five for 2027: real content, creators, Andromeda and the page, testing, and AI shopping agents."
 ---
+
+![2027 predictions and a 2026 scorecard: five bets for 2027, and grades from A to F on last year's calls, including an F on AI](/img/blog-header-2027-predictions.png)
 
 Last December I published [The E-commerce Playbook is Broken](https://throughlinecr.ai/news/2026-playbook/). I promised seven headwinds for 2026. Go back and count them. I'll wait.
 
