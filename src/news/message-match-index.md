@@ -11,7 +11,7 @@ You can have a great ad and a great landing page and still lose the click in the
 
 That half-second is where the visitor asks one question: *"Is this what I was just promised?"* When the answer is no (the discount code vanished, the claim isn't repeated, the page sells to everyone instead of the person the ad targeted), they bounce. Not because anything was bad. Because the **message broke**.
 
-We call the discipline of keeping that promise **message match**, and we [built a scoring rubric for it](/news/the-post-click-audit-nobody-runs/). Then we pointed it at 21 of the best-known DTC brands in America and published the results as the [Message Match Index](https://throughline.mobile1st.com/index).
+We call the discipline of keeping that promise **message match**, and we [built a scoring rubric for it](/news/the-post-click-audit-nobody-runs/). Then we pointed it at 21 of the best-known DTC brands in America and published the results as the [Message Match Index](https://throughlinecr.ai/index).
 
 The average score was **62 out of 100**. Nine of the twenty-one scored below 60. The promises these brands spend millions putting in front of people are, on average, only about 60% kept by the pages those people land on.
 
@@ -65,6 +65,18 @@ A brand's index score is the average across its scored ads. Each brand's page on
 
 *(Methodology honesty: 28 brands went into the run; 7 were excluded for data-quality reasons, including destination links that were bot-blocked or Meta-owned, a landing page that hangs automated browsers, a page that serves visitors a full-screen cookie wall, and four brands whose public Ad Library lookups returned a different advertiser than the brand itself. Every exclusion is documented, and no brand was scored on data we couldn't stand behind.)*
 
+## What a score can tell you, and what it can't
+
+A message match score measures one thing: how much of what an ad promised its landing page repeats. Every page is scored by the same blinded rubric, so the scores are a fair way to find gaps and to compare brands with each other on one standard.
+
+A score does not measure sales. It says nothing about conversion rate, revenue or profit, and a page that scores 90 can still sell less than one that scores 60. Closing a gap is a change worth testing, not a result. The only way to know whether it made money is a controlled test: show half the people who clicked that ad the matched page and half the original, and compare [revenue per visitor](https://throughlinecr.ai/academy/rpv-or-conversion-rate) on each side.
+
+Read the scores with three limits in mind:
+
+- **Compare like with like.** A score is only comparable to another score from this rubric. A number from a different tool or a different checklist measures something else.
+- **Scores are a snapshot.** Each one reflects the ads running and the pages live on the day we scored them. When the ads change, the score changes.
+- **Nobody hand-checked each score.** The rubric scores every page automatically, with no human adjustment, which is what keeps it consistent from brand to brand. Treat a single component's verdict as a lead to check on the page, not a ruling.
+
 ## Why this matters for your CAC
 
 Every gap the rubric finds is a place where money you already spent on the click gets thrown away by the page. If your ads promise something your page doesn't repeat, you're paying full price for half a message. Message match isn't a branding nicety. It's the cheapest conversion lever most teams haven't touched, because it sits *between* two teams and neither owns it.
@@ -73,7 +85,7 @@ Every gap the rubric finds is a place where money you already spent on the click
 
 The same engine that built the index runs as a free, self-serve analysis. Give it your Facebook page and you'll get your live ads, your landing pages, your score, and the exact components where your message breaks, in about two minutes.
 
-**[Run your free message match analysis →](https://throughline.mobile1st.com/demo)**
+**[Run your free message match analysis →](https://throughlinecr.ai/report)**
 
 ---
 
