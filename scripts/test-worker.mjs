@@ -18,7 +18,14 @@ const tmp = join(mkdtempSync(join(tmpdir(), "m1w-")), "worker.mjs");
 writeFileSync(tmp, src);
 
 let originCalls = 0;
-globalThis.fetch = async (req) => {
+let reports = [];
+let reportFails = false;
+globalThis.fetch = async (req, init) => {
+  if (req === "https://analytics.ahrefs.com/api/cf_worker") {
+    reports.push(JSON.parse(init.body));
+    if (reportFails) throw new Error("down");
+    return new Response("ok");
+  }
   originCalls++;
   return new Response("origin:" + new URL(req.url).pathname, { status: 200 });
 };
@@ -28,8 +35,14 @@ const ASSETS = { fetch: async (req) => {
   return path.includes("missing") ? new Response("nope", { status: 404 }) : new Response("asset:" + path, { status: 200 });
 } };
 
-async function run(url, { method = "GET", flag = "1" } = {}) {
-  const res = await worker.fetch(new Request(url, { method, redirect: "manual" }), { ASSETS, MOVE_REDIRECTS: flag });
+async function run(url, { method = "GET", flag = "1", headers = {}, key } = {}) {
+  const waits = [];
+  const res = await worker.fetch(
+    new Request(url, { method, headers, redirect: "manual" }),
+    { ASSETS, MOVE_REDIRECTS: flag, AHREFS_BOT_KEY: key },
+    { waitUntil: (p) => waits.push(p) }
+  );
+  await Promise.all(waits);
   return { status: res.status, location: res.headers.get("Location"), body: res.status === 301 ? "" : await res.text() };
 }
 
@@ -98,6 +111,34 @@ for (const [url, opts, want] of cases) {
   if (!ok) failed++;
   console.log(`${ok ? "ok  " : "FAIL"} ${opts.method || "GET"} ${url} flag=${"flag" in opts ? opts.flag : "1"} -> ${got.status} ${got.location || got.body}`);
 }
+// Crawler reporting: [url, options, address reported or null].
+const GPT = { "user-agent": "Mozilla/5.0 (compatible; GPTBot/1.2)", referer: "https://throughlinecr.ai/report/secret" };
+const crawlerCases = [
+  ["https://throughlinecr.ai/news/personalization/?token=secret", { headers: GPT, key: "k" }, "https://throughlinecr.ai/news/personalization/"],
+  ["https://throughlinecr.ai/podcast/subscribe?token=secret", { headers: GPT, key: "k" }, "https://throughlinecr.ai/podcast/subscribe"],
+  ["https://throughlinecr.ai/news/personalization/", { headers: GPT }, null], // no key: off
+  ["https://throughlinecr.ai/news/", { headers: { "user-agent": "Mozilla/5.0 (Windows NT 10.0) Chrome/140.0" }, key: "k" }, null],
+  ["https://throughlinecr.ai/news/", { headers: { "user-agent": "Mozilla/5.0 (Linux; Android 11; CUBOT NOTE 20) Chrome/98.0" }, key: "k" }, null],
+  ["https://throughlinecr.ai/css/style.css", { headers: GPT, key: "k" }, null],
+  ["https://throughlinecr.ai/newsletter", { headers: GPT, key: "k" }, null],
+  ["https://mobile1st.com/", { headers: GPT, key: "k" }, null],
+];
+for (const [url, opts, want] of crawlerCases) {
+  reports = [];
+  await run(url, opts);
+  const sent = reports[0];
+  const ok = reports.length === (want ? 1 : 0) && (!want || (sent.u === want && sent.k === "k" && !JSON.stringify(sent).includes("secret")));
+  if (!ok) failed++;
+  console.log(`${ok ? "ok  " : "FAIL"} crawler ${url} -> ${sent ? JSON.stringify(sent) : "not sent"}`);
+}
+const quiet = console.error;
+console.error = () => {};
+reportFails = true;
+const kept = await run("https://throughlinecr.ai/news/personalization/", { headers: GPT, key: "k" });
+console.error = quiet;
+if (kept.status !== 200 || kept.body !== "asset:/news/personalization/") { console.log("FAIL a failed report changed the page"); failed++; }
+
 if (originCalls === 0) { console.log("FAIL origin was never called"); failed++; }
-console.log(`${cases.length - failed}/${cases.length} passed`);
+const total = cases.length + crawlerCases.length + 2;
+console.log(`${total - failed}/${total} passed`);
 process.exit(failed ? 1 : 0);
