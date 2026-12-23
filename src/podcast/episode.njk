@@ -6,7 +6,7 @@ pagination:
 permalink: "/podcast/{{ episode.slug }}/"
 layout: layouts/podcast-episode.njk
 eleventyComputed:
-  title: "{{ episode.title }} — Checkin to Checkout"
-  description: "{{ episode.plainDescription }}"
+  title: "{{ episode.title | safe }} — Checkin to Checkout"
+  description: "{{ episode.plainDescription | safe }}"
   og_image: "{{ episode.image }}"
 ---

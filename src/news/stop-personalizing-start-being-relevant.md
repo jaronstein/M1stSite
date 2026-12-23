@@ -21,7 +21,7 @@ That's it. That's the whole game.
 
 Revenue per visitor goes up when relevance goes up. Conversion rate goes up when relevance goes up. Click-through rate goes up when relevance goes up. Every metric you report on, every KPI your CEO cares about, every number that keeps you employed... they all move in the same direction as relevance.
 
-Not "personalization." Not "optimization." Relevance.
+Not "personalization." Not "optimization." [Relevance](https://throughlinecr.ai/glossary/content-relevance).
 
 ## The Difference Between Relevant and Personal
 
@@ -45,7 +45,7 @@ We knew which ad someone clicked. We knew what they searched on Google. We could
 
 The problem was never reading the signals. The problem was doing something about them at scale.
 
-Because if you wanted to create a unique landing page for every ad variation, a different PDP experience for Google Shopping traffic, and a personalized navigation bar based on browsing behavior... you were looking at hundreds of experiences to build, test, and maintain.
+Because if you wanted to create [a unique landing page for every ad variation](https://throughlinecr.ai/glossary/per-ad-landing-page), a different PDP experience for Google Shopping traffic, and a personalized navigation bar based on browsing behavior... you were looking at hundreds of experiences to build, test, and maintain.
 
 For the last decade, the best we could do was test for the whole audience. Look at session replays, form a hypothesis, build one variation, and run an A/B test for the entire population of visitors. If Version B beat Version A, ship it.
 
@@ -143,10 +143,10 @@ That's content relevance. And it's the only thing that matters.
 
 ### Latest from Checkin to Checkout
 
-[![Everything Is Downstream from Your ERP - Wayne Stratbucker](https://mobile1st.com/img/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker.webp)](https://mobile1st.com/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker/)
+[![Everything Is Downstream from Your ERP - Wayne Stratbucker](/img/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker.webp)](/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker/)
 
 **Ep. 13: Everything Is Downstream from Your ERP - Wayne Stratbucker**
 
 Wayne Stratbucker has seen both sides of the omnichannel equation. He's helped brands sell on Amazon, Walmart, TikTok Shop, and Instagram. In this episode, he breaks down why the brands winning right now are the ones who got their backend right first.
 
-[Listen now →](https://mobile1st.com/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker/)
+[Listen now →](/podcast/everything-is-downstream-from-your-erp-wayne-stratbucker/)

@@ -33,7 +33,7 @@ That’s when everything changed.
 ### We Built a System Around That Idea
 That obsession with insight turned into our **Digital Product Growth System**. Our approach to turning customer understanding into experiments that drive real revenue.
 
-It’s not another CRO retainer. It’s not a random pile of A/B tests. It’s a process for making your existing traffic worth more.
+It’s not another CRO retainer. It’s not a random pile of [A/B tests](https://throughlinecr.ai/glossary/ab-test). It’s a process for making your existing traffic worth more.
 
 We launch an experiment in week one, so we can immediately start driving growth. At the same time, we start with a deep audit, launching surveys on your site, digging through behavioral analytics, and comparing your site to heuristic best practices. From there, we turn those findings into hypotheses, and we prioritize experiments that impact the most revenue. This all but ensures we help you grow.
 
@@ -112,6 +112,6 @@ That’s what the **Digital Product Growth System** fixes.
 
 It doesn’t just increase conversion. It increases understanding. It turns customer insight into profit.
 
-Revenue per visitor isn’t just a metric. It’s proof that you finally understand your customers.
+[Revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) isn’t just a metric. It’s proof that you finally understand your customers.
 
 Searching for sustainable growth, that doesn’t involve discounting before the holidays?[ Let’s talk.](mailto:justin@mobile1st.com?subject=Let)

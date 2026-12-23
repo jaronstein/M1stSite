@@ -37,12 +37,12 @@ Here's exactly how I'd run an experimentation program if I were starting from sc
 
 Not all evidence is created equal.
 
-At Mobile1st, we use something called the **Hierarchy of Insights**. [You can read the full breakdown here.](https://mobile1st.com/news/hierarchy-of-insights) The short version:
+At Mobile1st, we use something called the **Hierarchy of Insights**. [You can read the full breakdown here.](/news/the-hierarchy-of-e-commerce-insights/) The short version:
 
 * **Heuristics** (expert opinion, best practices, research): useful, but the weakest signal
 * **User Behavior Analysis** (scroll maps, click data, session recordings): stronger
 * **User Research** (real conversations with real customers): stronger still
-* **Experiment Results** (actual A/B test data from your site): the strongest signal of all
+* **Experiment Results** (actual [A/B test](https://throughlinecr.ai/glossary/ab-test) data from your site): the strongest signal of all
 
 Most brands stop at heuristics. They read a blog post, make a change, and call it optimization.
 
@@ -58,7 +58,7 @@ Before you touch your data, audit your pages against a research-backed framework
 
 I'd start with your **product detail page (PDP)**. Almost every single visitor who buys something will land on a PDP. Fix problems there first, then work up to category pages and your homepage.
 
-I built a [22-tactic PDP audit](https://mobile1st.com/pdp-audit) sourced from Baymard Institute, Nielsen Norman Group, and Shopify platform data. You can use mine or build your own. The tactics are organized by impact tier (Very High, High, Medium, Low) so you know where to focus first.
+I built a [22-tactic PDP audit](/pdp-audit/) sourced from Baymard Institute, Nielsen Norman Group, and Shopify platform data. You can use mine or build your own. The tactics are organized by impact tier (Very High, High, Medium, Low) so you know where to focus first.
 
 Here's how to run it with Claude:
 
@@ -68,7 +68,7 @@ Here's how to run it with Claude:
 
 You'll get a scorecard, a letter grade, and a ranked list of fixes. In about two minutes.
 
-Will it catch everything? No. Heuristics never do. But it will surface the obvious problems fast. Missing in-scale imagery. No sticky add-to-cart on mobile. Shipping cost buried in the footer. The stuff that's clearly broken.
+Will it catch everything? No. Heuristics never do. But it will surface the obvious problems fast. Missing in-scale imagery. No [sticky add-to-cart](https://throughlinecr.ai/glossary/sticky-add-to-cart) on mobile. Shipping cost buried in the footer. The stuff that's clearly broken.
 
 This is your starting list. Not your final list.
 
@@ -217,8 +217,8 @@ That gap between the ad and the page is where a lot of revenue disappears quietl
 
 It's called the relevance gap. And it's the next frontier after experimentation.
 
-[Throughline](https://throughline.mobile1st.com) is how we solve it. It's a Shopify app that reads the Meta ad a visitor clicked and dynamically updates the landing page to match. Same product. Different headline, value prop, and imagery based on what brought them there.
+[Throughline](https://throughlinecr.ai/) is how we solve it. It's a Shopify app that reads the Meta ad a visitor clicked and dynamically updates the landing page to match. Same product. Different headline, value prop, and imagery based on what brought them there.
 
 If your experiments are working and your paid traffic still isn't converting the way it should, that's usually why.
 
-Check it out at [throughline.mobile1st.com](https://throughline.mobile1st.com).
+Check it out at [throughlinecr.ai](https://throughlinecr.ai/).

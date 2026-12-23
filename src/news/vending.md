@@ -82,7 +82,7 @@ Keep the meeting, but change the agenda. Instead of just reporting *what* happen
 
 Your Social Team knows that a specific video of a mom packing a lunchbox went viral. Your Ad team knows that "Teacher" messaging is outperforming "Sale" messaging. Those assets usually die in the ad account.
 
-Force the teams to swap those wins. Take the viral lunchbox video and put it on the PDP. Take the "Teacher" messaging and put it in the Founder’s Note.
+Force the teams to swap those wins. Take the viral lunchbox video and [put it on the PDP](https://throughlinecr.ai/academy/put-the-ad-creative-on-the-page). Take the "Teacher" messaging and put it in the Founder’s Note.
 
 **The Bottom Line** You have a story. You have a founder. You have customers who love you. Stop hiding them behind a grid of 400 silent SKUs.
 

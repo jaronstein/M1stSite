@@ -13,10 +13,10 @@ og_image: https://throughlinecr.ai/img/rpv-chart.png
 
 ### This Week on Checkin to Checkout
 
-[![Checkin to Checkout - Season 2 Ep. 9 with Doug Villella](/img/DougVillellaWidescreen.png)](https://podcast.mobile1st.com/episodes/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella)
+[![Checkin to Checkout - Season 2 Ep. 9 with Doug Villella](/img/DougVillellaWidescreen.png)](/podcast/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella/)
 This week on Checkin to Checkout, [Doug Villella](https://www.linkedin.com/in/dougvillella/) from APG breaks down what it actually looks like to build an e-commerce operation from scratch inside a company that sells O rings — and why talking to customers every week is the only strategy that matters.
 
-🎧 [Listen to the full episode](https://podcast.mobile1st.com/episodes/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella)
+🎧 [Listen to the full episode](/podcast/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella/)
 
 ---
 
@@ -51,13 +51,13 @@ Before we get into the tactics, there's something we need to address. None of th
 
 ## The Prerequisite: Your Data Has to Be Clean
 
-Personalization is only as good as the data powering it.
+[Personalization](https://throughlinecr.ai/glossary/landing-page-personalization) is only as good as the data powering it.
 
 Most brands skip this conversation entirely. They hear "personalization" and immediately start thinking about tools and tactics. Then they implement something, it underperforms, and they blame the tactic. The real problem was upstream the whole time.
 
 Here's what you actually need before any of this is worth building:
 
-**UTM hygiene.** If your ad campaigns aren't properly tagged, you can't match landing pages to ad creative. You can't attribute traffic to the right source. You're flying blind and calling it personalization.
+**UTM hygiene.** If your ad campaigns aren't [properly tagged](https://throughlinecr.ai/academy/meta-url-parameters), you can't match landing pages to ad creative. You can't attribute traffic to the right source. You're flying blind and calling it personalization.
 
 **A consistent customer identity layer.** Shopify gives you a customer ID. But are you connecting it to your email platform? Your ad platform? Your on-site behavior data? If those systems don't talk to each other, you have islands of data instead of a picture of a person.
 
@@ -101,7 +101,7 @@ That's a broken handoff. And it's costing you conversions every single day.
 
 The fix is simple in theory. You match the landing page experience to the ad. If the ad spoke to a specific desire, the landing page leads with that desire. If it featured a specific product angle, the page opens with that angle.
 
-We have a [software-assisted solution](https://mobile1st.com/#products) that does this at scale, even when you're running hundreds of ad variants. Every landing page experience matches the ad that drove the click. The handoff becomes seamless. The story continues.
+We have a [software-assisted solution](https://throughlinecr.ai/) that does this at scale, even when you're running hundreds of ad variants. Every landing page experience matches the ad that drove the click. The handoff becomes seamless. The story continues.
 
 It works. And it's more fun to build than you'd think.
 

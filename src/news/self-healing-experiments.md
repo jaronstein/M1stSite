@@ -10,11 +10,11 @@ We didn't set out to build an A/B testing platform. Throughline CR exists to fix
 
 Along the way we ran into a problem that had nothing to do with statistics and everything to do with plumbing. Our changes kept silently breaking.
 
-The idea wasn't wrong. The page had moved out from under it: a theme update rotated an element's ID, a new app changed how a section rendered, a developer pushed something unrelated to a totally different part of the site. Whatever the cause, the code we'd written to find an element and change it could no longer find what it was looking for. And nothing about that showed up anywhere. The test kept running, the dashboard kept showing a clean split, and zero percent of visitors were actually seeing the variant.
+The idea wasn't wrong. The page had moved out from under it: a theme update rotated an element's ID, a new app changed how a section rendered, a developer pushed something unrelated to a totally different part of the site. Whatever the cause, the code we'd written to find an element and change it could no longer find what it was looking for. And nothing about that showed up anywhere. The test kept running, the dashboard kept showing [a clean split](https://throughlinecr.ai/glossary/sample-ratio-mismatch), and zero percent of visitors were actually seeing the variant.
 
 ## Every tool assumes the variant keeps landing
 
-Open any A/B testing platform and you'll see the same report: visitors, conversions, lift, confidence. What you won't see, anywhere, is the answer to a more basic question: of the people you intended to show this variant to, how many actually saw it?
+Open any [A/B testing](https://throughlinecr.ai/glossary/ab-test) platform and you'll see the same report: visitors, conversions, lift, confidence. What you won't see, anywhere, is the answer to a more basic question: of the people you intended to show this variant to, how many actually saw it?
 
 That number is assumed to be 100%. It almost never is, and nothing tells you when it isn't.
 

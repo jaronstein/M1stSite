@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "The View to Buy Report: The One Report That Will Save Your BFCM Week"
 date: 2025-11-20
 author: Justin Aronstein
-description: "Insights that Guide YouAre you struggling to pinpoint where to focus?"
+description: "The view to buy report shows which products get traffic but no orders. How to build it in GA4 and Sheets, and what to do with the red products."
 podcast_episode_id: 2165291
 inline_cta: bi
 ---
@@ -16,7 +16,7 @@ Are you struggling to pinpoint where to focus? Stuck just guessing? You’re pro
 
 
 ### Why This Report Matters More Than Your Funnel
-You are going to be refreshing your funnel reports every five minutes next week like they personally wronged you. You will watch people add to cart, abandon, return, scroll around, and then vanish to go price-shopping somewhere else. Everyone obsesses over Added to Cart and Checkout Started, but the quieter, more important truth is hiding somewhere else entirely. The report you should be glued to is your Product View to Buy report. It tells you which products are attracting traffic, which ones are driving actual orders, and which ones are silently setting your money on fire while you keep sending more visitors to them. In the chaos of BFCM, this report becomes your flashlight. Read the rest to see how I generate the [data in GA4, and download my Excel template here.](/s/View-to-Buy-Report-1.xlsx)
+You are going to be refreshing your funnel reports every five minutes next week like they personally wronged you. You will watch people add to cart, abandon, return, scroll around, and then vanish to go price-shopping somewhere else. Everyone obsesses over Added to Cart and Checkout Started, but the quieter, more important truth is hiding somewhere else entirely. The report you should be glued to is your Product View to Buy report. It tells you which products are attracting traffic, which ones are driving actual orders, and which ones are silently setting your money on fire while you keep sending more visitors to them. In the chaos of BFCM, this report becomes your flashlight. Read the rest to see how I generate the data in GA4, and [download my Excel template here.](/files/View-to-Buy-Report-Template.xlsx)
 
 ### What the Product View to Buy Report Actually Tells You
 
@@ -29,7 +29,7 @@ You are going to be refreshing your funnel reports every five minutes next week 
 
 
 ### How to Build This Report in GA4
-Start by creating a new blank exploration in GA4. Add Item Viewed and Purchases as your metrics. Add Item Name as your primary dimension. Drag Item Name into Rows, add your two metrics, and export the whole thing to Google Sheets. This is where the report becomes actionable. In Sheets, create a new conversion rate column using Purchases divided by Item Viewed. Clean up the sheet by deleting the first five rows so your data starts cleanly at the top. Then manually insert a Site Total row in A2, which gives you a baseline for the average conversion rate. Format the conversion column as a percentage so the numbers are easy to scan without mental gymnastics.
+Start by creating a new blank exploration in GA4. Add Item Viewed and Purchases as your metrics. Add Item Name as your primary dimension. Drag Item Name into Rows, add your two metrics, and export the whole thing to Google Sheets. This is where the report becomes actionable. In Sheets, create a new [conversion rate](https://throughlinecr.ai/glossary/conversion-rate) column using Purchases divided by Item Viewed. Clean up the sheet by deleting the first five rows so your data starts cleanly at the top. Then manually insert a Site Total row in A2, which gives you a baseline for the average conversion rate. Format the conversion column as a percentage so the numbers are easy to scan without mental gymnastics.
 
 
 

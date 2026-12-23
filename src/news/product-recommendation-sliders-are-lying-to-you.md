@@ -61,7 +61,7 @@ We recently ran a version of this exact category-routing concept for a sports re
 
 These bubbles shifted and changed in real-time based on the user's live browsing and shopping behavior. The more they browsed, the more personalized the *set of bubbles* became. Crucially, these bubbles never took a shopper to a specific, single product. They routed users to targeted brand and category pages that the data suggested this specific shopper would care about most.
 
-We ran the experiment for over a month. The result? A **4.5% increase in RPV**.
+We ran the experiment for over a month. The result? A **4.5% increase in [RPV](https://throughlinecr.ai/glossary/revenue-per-visitor)**.
 
 But the headline number doesn't tell the most interesting part of the story. The secondary metrics are where it gets really interesting.
 
@@ -79,7 +79,7 @@ And because this mechanism was built into the global header layout, it impacted 
 
 For us at Mobile1st, 2026 is entirely focused on one thesis: **Personalization means nothing unless it is verified through experimentation.** Real site growth doesn't come from buying bloated personalization platforms. It comes from making every touchpoint contextually relevant.
 
-That's the exact reason we built our newest product, **Throughline**. It's designed to automatically message-match your landing pages to the precise ad creative that drove the click in the first place, keeping the emotional hook alive.
+That's the exact reason we built our newest product, **Throughline**. It's designed to automatically [message-match your landing pages](https://throughlinecr.ai/glossary/message-match) to the precise ad creative that drove the click in the first place, keeping the emotional hook alive.
 
 We're currently recruiting e-commerce leaders (especially those doing between $3M and $100M who want to see what actual, data-backed experimentation can do) to participate in a study. We want to ensure we're building Throughline to solve your exact, real-world growth bottlenecks.
 

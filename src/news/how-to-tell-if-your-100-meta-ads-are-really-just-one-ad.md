@@ -27,13 +27,13 @@ Open your Meta account and count the active ads. Maybe you have a hundred. Maybe
 
 Now try something uncomfortable. Line those ads up and ask a harder question. How many of them are actually different?
 
-For most e-commerce brands we analyze, the answer is not good. You don't really have a hundred ads. You have one ad that got rebuilt a hundred times. Same customer, same product angle, same core claim, with a fresh hook or thumbnail on top. It's volume that looks like a portfolio but behaves like a single point of failure.
+For most e-commerce brands we analyze, the answer is not good. You don't really have a hundred ads. You have one ad that got rebuilt a hundred times. Same customer, same product angle, same core claim, with a fresh [hook](https://throughlinecr.ai/glossary/ad-hook) or thumbnail on top. It's volume that looks like a portfolio but behaves like a single point of failure.
 
 ## Variation isn't diversity
 
 Your testing culture is working exactly as designed, and that turns out to be the problem. You find a winner and then you spin off twenty versions of it. A new headline here, a new opening frame there, a different background. Each one is a fair test. But they all orbit the same idea. Same persona, same product spec, same offer, same emotional register.
 
-That is variation, and variation is not diversity. If you swap the hook but keep the persona, stage, format, offer, and claim the same, you have just repainted the same car.
+That is variation, and variation is not [diversity](https://throughlinecr.ai/glossary/creative-diversity). If you swap the hook but keep the persona, stage, format, offer, and claim the same, you have just repainted the same car.
 
 ## So how many should you have?
 

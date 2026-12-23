@@ -7,7 +7,7 @@ description: "Every marketer obsesses over the ad. Then the click lands on a pag
 og_image: "https://throughlinecr.ai/img/message-match-quince-page.jpg"
 ---
 
-We call the distance between what an ad promises and what its landing page delivers the **message-match gap**. To see how much it actually costs brands, we analyzed the Meta advertising of 22 leading DTC brands: reading what each ad promises (the words baked into the creative, the words spoken in the video) and checking, piece by piece, whether the destination page delivers it.
+We call the distance between what an ad promises and what its landing page delivers the **[message-match gap](https://throughlinecr.ai/glossary/message-match-gap)**. To see how much it actually costs brands, we analyzed the Meta advertising of 22 leading DTC brands: reading what each ad promises (the words baked into the creative, the words spoken in the video) and checking, piece by piece, whether the destination page delivers it.
 
 This isn't a vibe check. Every ad-to-page pair gets broken into the specific promises the ad makes: the **primary promise**, the **offer**, **specific claims**, **audience signals**, **tone**, **urgency**, and **social proof**. A page either carries each one or it doesn't. A promise the page drops is a **gap**.
 
@@ -80,7 +80,7 @@ Message match isn't a tie-breaker that separates good stores from great ones. It
 
 ## Closing the Gap: A Live Client
 
-Knowing where the gaps are is one problem. Closing them, across every ad, every week, without rebuilding your site, is the harder one. That's what [Throughline](https://throughline.mobile1st.com) does. Here's one live client, a DTC apparel brand.
+Knowing where the gaps are is one problem. Closing them, across every ad, every week, without rebuilding your site, is the harder one. That's what [Throughline](https://throughlinecr.ai/) does. Here's one live client, a DTC apparel brand.
 
 We ran the client's Meta ads through the same diagnosis, then generated a matched landing-page variant for each one. Across 37 rebuilds, Throughline diagnosed and closed the majority of the gaps standing between the brand's ads and its pages:
 
@@ -105,7 +105,7 @@ Four of the five gaps closed. Same products, same brand, same page. Now it finis
 
 ### The Early Results
 
-Every one of these variants runs as a true A/B test against the original page, so the lift is measured, not asserted. In the first weeks of live testing on Meta, the rebuilt pages are running ahead of the originals: a variant conversion rate of roughly **4.3% versus 3.1%** on the control, **+38% relative**.
+Every one of these variants runs as a true [A/B test](https://throughlinecr.ai/glossary/ab-test) against the original page, so the lift is measured, not asserted. In the first weeks of live testing on Meta, the rebuilt pages are running ahead of the originals: a variant conversion rate of roughly **4.3% versus 3.1%** on the control, **+38% relative**.
 
 The honest caveat matters. That's an early, directional signal built on about two dozen conversions. It's not yet statistically significant, and on a sample this small the number will move as more traffic accumulates. We're reporting the direction, not planting a flag. But it's the direction you'd expect when the page finally says what the ad promised.
 
@@ -117,6 +117,6 @@ The best DTC stores and the worst aren't separated by better creative or bigger 
 
 Closing that gap doesn't require a redesign or a new copywriter. It requires reading what your ad actually promised and making sure the page delivers it. That's a measurable number. Most brands have never looked at it.
 
-[See where your own ads and pages don't match. Run the free demo. →](https://throughline.mobile1st.com/demo)
+[See where your own ads and pages don't match. Get your free ad gap report. →](https://throughlinecr.ai/report)
 
 *Justin Aronstein is Chief Product Officer at [Mobile1st](https://mobile1st.com), where he helps e-commerce brands grow revenue per visitor through experimentation and ad-to-page personalization. He also co-hosts [Checkin to Checkout](https://checkintocheckout.com), a podcast for e-commerce operators who'd rather build than babysit dashboards.*

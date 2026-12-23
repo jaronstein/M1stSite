@@ -29,7 +29,7 @@ Remember five years ago? Media buying was basically a math problem. You used loo
 
 That’s over. In 2026, targeting isn't rules-based; it's **creative-based**. The ad platforms’ AI is now smarter than your best media buyer. The only lever you have left to pull is the creative itself: the video hook, the image, the story.
 
-The problem? Most e-comm teams are built for spreadsheets, not for churning out the massive volume of high-quality storytelling needed to feed the beast. Now, you need to deeply understand the audiences you’re targeting and what they actually care about just to build enough unique creative to keep Meta happy.
+The problem? Most e-comm teams are built for spreadsheets, not for churning out the massive volume of high-quality storytelling needed to feed the beast. Now, you need to deeply understand the audiences you’re targeting and what they actually care about just to build enough [unique creative](https://throughlinecr.ai/glossary/creative-diversity) to keep Meta happy.
 
 ### The Identity Crisis and the Data Fog
 Compounding the creative problem is a massive identity crisis. Thanks to privacy changes over the last few years, most retailers honestly have no idea who the personas on their site actually are. We’re optimizing for an "average" customer that doesn’t exist, rather than zeroing in on the high-value cohorts that actually drive profit.
@@ -61,7 +61,7 @@ When you look at all these headwinds combined, like the need for better creative
 
 There is rarely a dedicated resource whose sole job is to collaborate across design, development, business intelligence, and user research.
 
-We have marketing driving traffic to a leaky bucket. We have product teams building cool features that don’t drive revenue. But we lack someone focused purely on experimentation and Revenue Per Visitor (RPV) growth. We need someone who owns the *outcome* of the site experience, not just the inputs.
+We have marketing driving traffic to a leaky bucket. We have product teams building cool features that don’t drive revenue. But we lack someone focused purely on experimentation and [Revenue Per Visitor (RPV)](https://throughlinecr.ai/glossary/revenue-per-visitor) growth. We need someone who owns the *outcome* of the site experience, not just the inputs.
 
 ### How we’re helping e-comm leaders keep their jobs in 2026
 At mobile1st, we’ve been quietly increasing RPV for all of our clients by stepping in as that missing "Connector."

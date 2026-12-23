@@ -20,7 +20,7 @@ I sat with that for a minute. Every experienced e-commerce person has a rough se
 
 ### Why This Number Gets Ignored
 
-It's easy to miss because it doesn't show up as a problem. Revenue is fine. Conversion rate looks normal in the dashboard. Nothing is on fire.
+It's easy to miss because it doesn't show up as a problem. Revenue is fine. [Conversion rate](https://throughlinecr.ai/glossary/conversion-rate) looks normal in the dashboard. Nothing is on fire.
 
 But flip the number around and it gets uncomfortable. If 77% of your revenue depends on people you can't identify, you don't actually have a customer base. You have a temporary majority of anonymous repeat visits that happens to be propping up the P&L.
 
@@ -42,7 +42,7 @@ The other wrong move is forcing an account creation wall before checkout. That t
 
 **Start with the visit, not the transaction.** The lowest-friction identity signal is simply knowing someone has been on your site before, even before you know their name. Cookie-based recognition alone lets you shift the homepage and PDP experience for returning sessions: skip the brand-story intro, surface what they were last looking at, tell them what's changed since they left. None of this requires a login. It just requires building two versions of the top of the funnel instead of one.
 
-**Make the entry discount earn its keep.** Almost every brand already runs some version of "10% off your first order." That discount is doing one job right now: buying a transaction. Make it do two jobs. Instead of just an email address, ask for the two or three pieces of information that would actually let you personalize the next visit. For a golf retailer, that's handicap, how often they play, and what driver is already in their bag. For a skincare brand, it's skin type and the one thing they're trying to fix. For a supplement company, it's the specific outcome they're chasing. You're not making the discount harder to get. You're making it smarter. Same conversion event, but now you walk away with a customer profile instead of just an email address.
+**Make the entry discount earn its keep.** Almost every brand already runs some version of "10% off your first order." That discount is doing one job right now: buying a transaction. Make it do two jobs. Instead of just an email address, ask for the two or three pieces of information that would actually let you [personalize the next visit](https://throughlinecr.ai/glossary/landing-page-personalization). For a golf retailer, that's handicap, how often they play, and what driver is already in their bag. For a skincare brand, it's skin type and the one thing they're trying to fix. For a supplement company, it's the specific outcome they're chasing. You're not making the discount harder to get. You're making it smarter. Same conversion event, but now you walk away with a customer profile instead of just an email address.
 
 **Use the membership program you already have, don't build a new one.** If you've already got a Players Club, a Rewards tier, a VIP list, anything with an account behind it, that's your on-ramp. Most of these programs collect a name and maybe a birthday and call it done. Rebuild the signup flow to ask two or three real questions at the moment someone's already motivated to join, not buried in a "complete your profile" page nobody visits later. The membership program was never the problem. The account creation flow inside it was.
 

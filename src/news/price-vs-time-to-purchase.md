@@ -41,7 +41,7 @@ Twenty total brand touchpoints, four conversations with friends, and three conve
 <div id=”inline-cta-anchor”></div>
 
 ## What This Means for Your Site
-First, your conversion rate probably isn’t as bad as you think it is. People aren’t dropping off because your site is bad; they’re leaving because they’re doing research on other devices, at different times, in different moods. Most attribution systems treat that like a loss, when in reality, it’s progress.
+First, your [conversion rate](https://throughlinecr.ai/glossary/conversion-rate) probably isn’t as bad as you think it is. People aren’t dropping off because your site is bad; they’re leaving because they’re doing research on other devices, at different times, in different moods. Most attribution systems treat that like a loss, when in reality, it’s progress.
 
 Second, and more importantly, your site needs to do more than just sell. It needs to educate, reassure, and remind. The more expensive your product, the more your website has to act as both a salesperson and a teacher.
 
@@ -61,7 +61,7 @@ That means:
 
 If you’re investing in great content for TikTok, Instagram, or YouTube that explains how good your product is, make sure those videos are accessible from your product pages. A customer who finds you through social isn’t necessarily ready to buy there, but once they land on your site again, that content can close the loop.
 
-Lastly, if you’re measuring experiments, use revenue per visitor as your key metric. While you’re not going to be able to stitch every touchpoint together, if you can at least prove your change increases revenue across all of the visitors, even those that came back multiple times, it will be a better predictor of long-term growth.
+Lastly, if you’re measuring experiments, use [revenue per visitor as your key metric](https://throughlinecr.ai/academy/rpv-or-conversion-rate). While you’re not going to be able to stitch every touchpoint together, if you can at least prove your change increases revenue across all of the visitors, even those that came back multiple times, it will be a better predictor of long-term growth.
 
 ## Should You Personalize Your Site Based on Where They Are in the Funnel?
 Yes, absolutely. As long as you’re personalizing for every part of the funnel. We’ve written about [the top seven ways to use personalization on your site right now](/news/personalization/) — the same logic applies here.

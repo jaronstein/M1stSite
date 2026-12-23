@@ -47,7 +47,7 @@ That's it. That's the hypothesis.
 
 The logic is simple: a customer who isn't yet convinced your product will change their life has no reason to care about specs. But once they believe it will? They'll click that button. They want to see the proof. The specs become evidence for a decision they've already emotionally started to make.
 
-We recommend testing it rather than just taking our word for it. You want the data to back the change. But in the experiments we've run, the results tend to go one direction. Conversion goes up. Revenue per visitor follows.
+We recommend testing it rather than just taking our word for it. You want the data to back the change. But in the experiments we've run, the results tend to go one direction. Conversion goes up. [Revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) follows.
 
 ---
 
@@ -88,7 +88,7 @@ Pick your top five products by traffic. Pull the last 90 days of post-purchase s
 
 Then go to those product pages and rewrite the above-the-fold feature section as outcomes. Move specs below. Add the button.
 
-Run it as an A/B test if you want the data. Or ship it and watch the trend line.
+Run it as an [A/B test](https://throughlinecr.ai/glossary/ab-test) if you want the data. Or ship it and watch the trend line.
 
 Either way, you're starting to sell the way your customers actually buy.
 

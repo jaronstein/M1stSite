@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "When Your Customers Only Want One Thing"
 date: 2025-09-04
 author: Justin Aronstein
-description: "AI can predict a customer’s next click, generate endless content, and optimize ad spend in seconds."
+description: "Most shoppers on one store bought a single item, so we skipped the cart page and sent them straight to checkout. Conversion rate rose 8.2%."
 inline_cta: experimentation
 ---
 
@@ -25,7 +25,7 @@ The test ran for three weeks and touched every dollar of revenue. The lift was h
 
 - Conversion Rate: up **8.2 percent**
 
-- Revenue per Visitor: up **6.8 percent**
+- [Revenue per Visitor](https://throughlinecr.ai/glossary/revenue-per-visitor): up **6.8 percent**
 
 - Results reached a **98 percent probability of beating the control**
 
@@ -47,7 +47,7 @@ That doesn’t mean every brand should start sending shoppers straight to checko
 
 If people often buy accessories, that’s what the cart should highlight. If it’s a big-ticket item, the cart should reassure them on value. If you’re selling bundles, that’s where you help customers see the upside of adding more.
 
-The only way to know what’s right is through research and [experimentation](https://mobile1st.com/#products). That’s how you figure out whether your cart is helping or getting in the way.
+The only way to know what’s right is through research and [experimentation](https://throughlinecr.ai/glossary/ab-test). That’s how you figure out whether your cart is helping or getting in the way.
 
 ### The Next Step
 The lesson from this experiment isn’t “always skip the cart.” It’s that your cart should be built around how your customers actually buy. And the only way to know what’s right is to test it.

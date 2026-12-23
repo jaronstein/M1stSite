@@ -20,7 +20,7 @@ Everyone in demand gen knows this. Most of us have just decided to live with it.
 
 ## The usual fixes run on the wrong clock
 
-You can build a landing page per ad. Every page builder on earth will tell you it takes minutes. Sure, minutes per page, times forty ads, times the creative refresh you're doing the Monday after Thanksgiving, all built by the one person who knows the builder and is also running the ads.
+You can build a [landing page per ad](https://throughlinecr.ai/glossary/per-ad-landing-page). Every page builder on earth will tell you it takes minutes. Sure, minutes per page, times forty ads, times the creative refresh you're doing the Monday after Thanksgiving, all built by the one person who knows the builder and is also running the ads.
 
 The ticket and the builder both move at the speed of a project, and your ads move whenever someone on your team has a good idea at 4pm. The page has to follow the ad by itself or it won't happen.
 
@@ -56,7 +56,7 @@ Emma's plan for their BOGO sale is to skip the 50/50. "Instead of doing a 50/50 
 
 That's the right call. Once the rebuilt page has beaten the original, splitting traffic during the biggest week of the year means sending half of your most expensive clicks to the worse page on purpose.
 
-Jonah went one further. Around planned events, he wants the post-click experience worked out "before the fact," so the page is ready the moment the ads go live. Your creative calendar for the next four weeks is already written. The pages those ads land on are the part nobody has scheduled.
+Jonah went one further. Around [planned events](https://throughlinecr.ai/academy/match-the-sale-then-take-it-down), he wants the post-click experience worked out "before the fact," so the page is ready the moment the ads go live. Your creative calendar for the next four weeks is already written. The pages those ads land on are the part nobody has scheduled.
 
 ## Go tap your own ads
 

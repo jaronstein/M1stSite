@@ -61,9 +61,9 @@ Why is your site a static monolith when your acquisition strategy is dynamic and
 ### Okay, So How Do We Fix This Mess?
 Stop treating your site like a sacred cow. It’s a product. It needs to grow. We call this **Digital Product Growth.**
 
-If you want to stop lighting ad spend on fire, you need to apply the same rigor to the post-click experience that you apply to the pre-click experience. But—and this is key—you have to stop guessing.
+If you want to stop lighting ad spend on fire, you need to apply the same rigor to the [post-click experience](https://throughlinecr.ai/glossary/post-click-experience) that you apply to the pre-click experience. But—and this is key—you have to stop guessing.
 
-To actually move the needle on Revenue Per Visitor (RPV), you need to know what matters. That starts with [understanding which insights are actually worth acting on](/news/the-hierarchy-of-e-commerce-insights/).
+To actually move the needle on [Revenue Per Visitor (RPV)](https://throughlinecr.ai/glossary/revenue-per-visitor), you need to know what matters. That starts with [understanding which insights are actually worth acting on](/news/the-hierarchy-of-e-commerce-insights/).
 
 - **Don't start with the homepage.** (Seriously, stop it. That’s vanity.)
 
