@@ -239,6 +239,19 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
 gtag("js",new Date());
 gtag("config",id,{page_location:loc,allow_google_signals:false,allow_ad_personalization_signals:false});
 var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)})();</script>
+
+  <!-- Ahrefs Web Analytics (no cookies): the same project the app on throughlinecr.ai reports to
+       (facebook-app frontend/src/lib/ahrefsAnalytics.ts, keep the two in step). It records the whole
+       page address and the referrer, so it loads only when both are free of anything but campaign
+       tags, and never after one of the app's private report or video links. -->
+  <script>(function(){var h=location.hostname;
+if(h!=="throughlinecr.ai"&&h!=="www.throughlinecr.ai")return;
+function priv(u){var p=false;u.searchParams.forEach(function(v,n){if(!/^(utm_[a-z_]+|gclid|v|li_fat_id)$/.test(n))p=true});
+return p||/^\/(report|v|demo\/results|gap-checker)\/[^/]+/.test(u.pathname)}
+try{if(priv(new URL(location.href)))return;
+if(document.referrer){var r=new URL(document.referrer);if(r.origin===location.origin&&priv(r))return}}catch(e){return}
+var s=document.createElement("script");s.async=true;s.src="https://analytics.ahrefs.com/analytics.js";
+s.setAttribute("data-key","Ua72RvkOXGpjz/Oa1uvhmA");document.head.appendChild(s)})();</script>
   {%- endif %}
 </body>
 </html>
