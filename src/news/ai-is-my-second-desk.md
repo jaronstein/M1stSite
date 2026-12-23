@@ -26,7 +26,7 @@ We generate PDP summary bullets across catalogs running into the thousands of SK
 
 **4. Closing the relevance gap automatically**
 
-Throughline, the product we've been building at Mobile1st, dynamically matches landing page content to the ad that actually drove the click. Instead of every visitor landing on the same generic page regardless of which ad brought them there, the page adjusts to match.
+Throughline, the product we've been building at Mobile1st, dynamically [matches landing page content to the ad](https://throughlinecr.ai/glossary/per-ad-landing-page) that actually drove the click. Instead of every visitor landing on the same generic page regardless of which ad brought them there, the page adjusts to match.
 
 **5. Building bigger experiments in less time**
 

@@ -53,6 +53,27 @@ function slugFromUrl(url) {
   }
 }
 
+// Decode the entities Castos leaves in plain-text fields (titles, subtitles).
+// Nunjucks escapes them again on output, so "Doesn&#39;t" would show as typed.
+// &amp; goes last so "&amp;lt;" becomes "&lt;", not "<".
+function decodeEntities(text) {
+  return text
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+// Show notes sometimes link a bare domain (href="Mobile1st.com"). A browser reads
+// that as a path on this site, which 404s, so give it a scheme.
+function fixSchemelessLinks(html) {
+  return html.replace(/(<a\b[^>]*?\bhref=["'])((?:[a-z0-9-]+\.)+[a-z]{2,})(?=[/?#"'])/gi,
+    (_, before, host) => `${before}https://${host.toLowerCase()}`);
+}
+
 // Wrap bare URLs in the description HTML with anchor tags.
 // Splits on existing <a>...</a> blocks so already-linked URLs aren't double-wrapped.
 function linkify(html) {
@@ -135,7 +156,7 @@ module.exports = async function () {
       .map((chunk, index) => {
         const item = chunk.split(/<\/item>/i)[0];
 
-        const title = getText(item, 'title');
+        const title = decodeEntities(getText(item, 'title'));
         const guid = getText(item, 'guid');
         // <link> contains the human-readable URL; <guid> is a Castos internal permalink
         const link = getText(item, 'link');
@@ -150,9 +171,9 @@ module.exports = async function () {
         const pubDateStr = getText(item, 'pubDate');
 
         // Use content:encoded (rich HTML) when available, fall back to description
-        const description = linkify(getText(item, 'content:encoded') || getText(item, 'description'));
+        const description = linkify(fixSchemelessLinks(getText(item, 'content:encoded') || getText(item, 'description')));
         // Plain-text subtitle for cards/meta descriptions
-        const plainDescription = getText(item, 'itunes:subtitle') || getText(item, 'description');
+        const plainDescription = decodeEntities(getText(item, 'itunes:subtitle') || getText(item, 'description'));
         const image = getAttr(item, 'itunes:image', 'href') || feedImage;
         const castosEpisodeId = getCastosEpisodeId(audioUrl);
 

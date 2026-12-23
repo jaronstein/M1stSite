@@ -50,7 +50,7 @@ Shipping, Returns and Profitability for each Product
 ### Shipping and Returns
 This is where profitability quietly dies. Everyone loves to talk about CAC, CPM, ROAS, but few people want to look at the real costs of logistics and returns. Outbound shipping eats into your margins right away. Inbound returns double the pain. You lose the sale, you pay for return shipping, and sometimes you refund the entire order but sometimes you get back a restocking fee.
 
-When we started tracking this by product, the results were humbling. Certain categories that looked fantastic on the surface, high volume, good conversion rates, turned out to be nightmares once return rates were factored in. It’s not enough to know how much you sell. You have to know how much of that revenue you *keep*.
+When we started tracking this by product, the results were humbling. Certain categories that looked fantastic on the surface, high volume, good [conversion rates](https://throughlinecr.ai/glossary/conversion-rate), turned out to be nightmares once return rates were factored in. It’s not enough to know how much you sell. You have to know how much of that revenue you *keep*.
 
 ### Profitability Metrics
 With all of those inputs in place, you can finally calculate what matters:

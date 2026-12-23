@@ -15,7 +15,7 @@ It’s the great industry secret. We’ve all been conditioned to stare at the S
 If you want to move from "scaling by luck" to "growing by design," you need to stop looking at vanity metrics and start looking at these six reports. They aren’t sexy, but they are the difference between a business that’s a cash-flow machine and one that’s just a very expensive hobby.
 
 ### 1. The View to Buy Report (The "Leaky Bucket" Detector)
-Most people stare at their site-wide conversion rate. That’s like checking the average temperature of the entire Atlantic Ocean to decide if you should wear a wetsuit in Miami. It’s useless.
+Most people stare at their site-wide [conversion rate](https://throughlinecr.ai/glossary/conversion-rate). That’s like checking the average temperature of the entire Atlantic Ocean to decide if you should wear a wetsuit in Miami. It’s useless.
 
 The **View to Buy Report** is the antidote. It zooms in on your Product Detail Pages (PDPs) to see who is actually interested versus who is actually buying.
 
@@ -80,6 +80,6 @@ Using this report gives you additional budget to find more new customers, becaus
 ### Go Build These Reports
 If you’re stuck between $3M and $100M, you can’t "hustle" your way to the next level. You can’t just copy what your competitors are doing because, frankly, they’re probably guessing, too.
 
-Most agencies will give you a PDF of "best practices" and some "button color tests." We’d rather look at your View to Buy report and tell you why your site is failing your media spend. Our [Business Intelligence](https://mobile1st.com/#product-bi) product is built to surface exactly these kinds of answers. It’s not always the polite conversation you’ll get at a corporate board meeting, but it’s the one that grows your revenue per visitor.
+Most agencies will give you a PDF of "best practices" and some "button color tests." We’d rather look at your View to Buy report and tell you why your site is failing your media spend. Our [Business Intelligence](https://mobile1st.com/#product-bi) product is built to surface exactly these kinds of answers. It’s not always the polite conversation you’ll get at a corporate board meeting, but it’s the one that grows your [revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor).
 
 **Ready to see what's actually happening under the hood?**[** Reach out**](https://www.linkedin.com/in/justinaronstein/)**, we have products to build these reports for you, or guide your team.**

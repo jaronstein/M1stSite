@@ -12,7 +12,7 @@ No one teaches e-commerce teams how to find insights that actually grow a busine
 
 So, we fake it. We stare at dashboards and call them “insights.” We copy “best practices” we saw on LinkedIn and call them “insights.” We ask AI to generate a report, skim it for something that sounds smart, and call that an “insight” too. We’ve confused data with understanding. Because, in reality, a real insight isn’t a number; it’s the story behind the number. “Conversion dropped 12%” is not an insight. It’s a symptom. It tells you that something is happening, but not *why* it’s happening, what the customer is trying to do, or what got in their way.
 
-Real insights take work. Messy, frustrating, slow work. You have to get obsessed, build a theory, dig through behavior data, talk to customers, and test your assumptions in the wild. Most of those theories will die. But the few that survive, the ones proven through experimentation, become the kind of insights you can confidently build on. Those are the insights that compound. They make you smarter over time.
+Real insights take work. Messy, frustrating, slow work. You have to get obsessed, build a theory, dig through behavior data, talk to customers, and test your assumptions in the wild. Most of those theories will die. But the few that survive, the ones proven through [experimentation](https://throughlinecr.ai/glossary/ab-test), become the kind of insights you can confidently build on. Those are the insights that compound. They make you smarter over time.
 
 ### The Pyramid: A Hierarchy of Insight Quality
 
@@ -72,4 +72,4 @@ Once you start operating at the top of the hierarchy, everything changes. Your t
 
 Climbing the hierarchy won’t make your job easier, but it will make your results more predictable. It transforms e-commerce from a game of whack-a-mole into a system of learning. And once your team experiences that shift, from reacting to understanding, you can never go back.
 
-Most directors of e-commerce don’t have time to do all of this hard work every day. That’s where Mobile1st comes in. We do this hard work to grow revenue per visitor so you can focus on getting everyone on your team on the same page.
+Most directors of e-commerce don’t have time to do all of this hard work every day. That’s where Mobile1st comes in. We do this hard work to grow [revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) so you can focus on getting everyone on your team on the same page.

@@ -52,7 +52,7 @@ Treat every event as a production day. One run club or customer dinner can give 
 
 ### 2. Creators become infrastructure
 
-Andromeda rewards ads that are actually different from each other. Some advertisers now see a [Creative Diversity rating](https://eg.linkedin.com/in/mostafalaa) in Ads Manager, and near-copies of one idea get scored as one idea. Ten hooks on the same video still read as the same video.
+Andromeda rewards ads that are actually different from each other. Some advertisers now see a [Creative Diversity rating](https://eg.linkedin.com/in/mostafalaa) in Ads Manager, and [near-copies of one idea](https://throughlinecr.ai/glossary/creative-diversity) get scored as one idea. Ten hooks on the same video still read as the same video.
 
 Most in-house teams can't produce that range, and AI variants of one idea tend to look alike. Creators can, and they bring the real faces from #1. In 2027 the smart brands will manage creator content like inventory, with a standing brief and a weekly volume target.
 
@@ -76,7 +76,7 @@ AI made test variants nearly free. In 2027 a small team can launch more tests in
 
 That's a problem, because the data fog from last year got thicker. With GA4 fading and so much of the data modeled, a lot of teams will run more tests and learn less. Ten near-identical variants teach you about as much as one.
 
-So the Connector from last year becomes the decider: the person who knows which tests are worth running and which results to believe. Measurement also gets boring again, on purpose. Pick one metric, revenue per visitor, and run holdouts. Trust that over any dashboard.
+So the Connector from last year becomes the decider: the person who knows which tests are worth running and which results to believe. Measurement also gets boring again, on purpose. Pick one metric, [revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor), and run holdouts. Trust that over any dashboard.
 
 ### 5. AI agents start shopping for people
 

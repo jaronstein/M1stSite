@@ -24,7 +24,7 @@ breakup song 400 times. This tells you that you sent 3,447 ads to 35 pages.
 
 That's a real number, from the skincare brand whose first card is above. Every dot is five
 of their ads. The ones we could follow to a page landed on 35 of them, which works out to
-19 ads for every page.
+[19 ads for every page](https://throughlinecr.ai/answers/different-landing-page-for-every-meta-ad).
 
 ## Your year in one read
 
@@ -55,8 +55,8 @@ expensive page on your site.
 
 ## What your pages don't say
 
-When we can read your live ads, we also read the pages they land on, and list each promise
-an ad makes that its page never repeats. A percentage in the ad that isn't on the page. An
+When we can read your live ads, we also read the pages they land on, and list [each promise
+an ad makes that its page never repeats](https://throughlinecr.ai/glossary/message-match-gap). A percentage in the ad that isn't on the page. An
 award in the image that the page never mentions. A discount in the creative that the page
 never shows. You get the ad's own words next to the page's own heading, so you
 can judge it yourself.

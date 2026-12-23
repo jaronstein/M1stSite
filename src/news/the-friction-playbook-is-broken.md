@@ -31,7 +31,7 @@ But here's what nobody wanted to say out loud: we weren't growing demand. We wer
 
 At some point (and you probably felt it before you could name it) the demand capture playbook stopped delivering.
 
-You're still running the same A/B tests. Still shaving milliseconds. Still moving buttons around. But RPV is flat. Conversion rate won't budge. The friction is already gone, and the results aren't improving.
+You're still running the same [A/B tests](https://throughlinecr.ai/glossary/ab-test). Still shaving milliseconds. Still moving buttons around. But [RPV](https://throughlinecr.ai/glossary/revenue-per-visitor) is flat. Conversion rate won't budge. The friction is already gone, and the results aren't improving.
 
 That's because the problem changed underneath you.
 

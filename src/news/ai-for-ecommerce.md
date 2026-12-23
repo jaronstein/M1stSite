@@ -14,7 +14,7 @@ Let me  just say **That is a terrible idea.**
 
 If you are an E-commerce Director at a company doing $3M to $100M, you should not be building custom software that your team will have to maintain forever. Code rots. APIs change. You are not a CTO managing technical debt; your job is to drive revenue.
 
-*But*, pretending AI doesn't exist is a fast track to irrelevance. At our digital product growth agency, we use AI relentlessly to run better on-site experiments and make our clients money.
+*But*, pretending AI doesn't exist is a fast track to irrelevance. At our digital product growth agency, we use AI relentlessly to run better [on-site experiments](https://throughlinecr.ai/glossary/ab-test) and make our clients money.
 
 So, I wanted to write a vulnerable, "working document" of where I *actually* think e-commerce leaders should be deploying AI right now to get shit done.
 

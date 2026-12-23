@@ -8,7 +8,7 @@ og_image: "https://throughlinecr.ai/img/message-match-hierarchy.png"
 inline_cta: personalization
 ---
 
-Ask ten ecommerce teams whether they do message match and ten will say yes. Ask what they actually did and you'll hear the same answer: they put the ad's headline in the H1.
+Ask ten ecommerce teams whether they do [message match](https://throughlinecr.ai/glossary/message-match) and ten will say yes. Ask what they actually did and you'll hear the same answer: they put the ad's headline in the H1.
 
 That definition has been circulating since about 2012, and it has done more damage than ignoring the idea entirely would have, because it's small enough to finish. You copy the headline into the hero, you tick the box, you move on, and you now believe the problem is solved. The visitor who clicked your ad is still confused, and you've lost the vocabulary to say why.
 
@@ -86,7 +86,7 @@ The landing page did not mention the code when we captured it, nearly four month
 
 Offer: **0 out of 20**. Offer constraint: **0 out of 10**.
 
-Notice what the creative shows, too: a man at a kitchen counter. No product, no text, no code. The offer lives entirely in the ad's copy, which is worth remembering the next time someone audits message match by looking at the images.
+Notice what the creative shows, too: a man at a kitchen counter. No product, no text, no code. The offer lives entirely in the ad's copy, which is worth remembering the next time someone [audits message match](https://throughlinecr.ai/academy/audit-message-match-by-hand) by looking at the images.
 
 I like this example because you can feel it without knowing anything about optimization. Your visitor is standing at the register holding a coupon, and the store has never heard of it. Whatever they do next, they're doing it while quietly downgrading their estimate of how much attention you pay.
 
@@ -203,7 +203,7 @@ That's a scored rebuild, not a served one. The page moved from telling a general
 
 We scored this ladder by hand for two years before we automated it. The automation is called Throughline. It reads your ads, video and creative included, works out which messages your landing page misses, and rebuilds the page to close them.
 
-If you want to see where your own pages sit on the ladder, [email me your five highest-spend ads](mailto:justin@mobile1st.com?subject=Score%20my%20ads%20on%20the%20message%20match%20ladder) and I'll send back the readout, rung by rung, with the gaps named. You can also see how the biggest DTC brands rank on the [Message Match Index](https://throughline.mobile1st.com/index).
+If you want to see where your own pages sit on the ladder, [email me your five highest-spend ads](mailto:justin@mobile1st.com?subject=Score%20my%20ads%20on%20the%20message%20match%20ladder) and I'll send back the readout, rung by rung, with the gaps named. You can also see how the biggest DTC brands rank on the [Message Match Index](https://throughlinecr.ai/index).
 
 ## How these were scored
 

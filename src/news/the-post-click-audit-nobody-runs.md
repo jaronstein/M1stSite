@@ -27,7 +27,7 @@ Across a few thousand ad-to-page pairs, the promise an ad makes almost always de
 
 **1. Primary promise (the heaviest).** The single benefit or outcome the ad leads with. Not *a* benefit: *the* one. "Sleep through the night." "Cut your closing time in half." If the ad's lead promise isn't the first thing the page reinforces, nothing else matters. This is the component that most often breaks, and it's the most expensive when it does.
 
-**2. The offer.** The concrete incentive: the discount, the free trial, the bonus, the free shipping. If the ad dangles "$50 off" and the visitor has to hunt for it on the page (or it's not there at all), you've created a bait-and-switch feeling even when the deal is real. Offers need to be *above the fold*, not in the footer.
+**2. The offer.** The concrete incentive: the discount, the free trial, the bonus, the free shipping. If the ad dangles "$50 off" and the visitor has to hunt for it on the page (or it's not there at all), you've created a bait-and-switch feeling even when the deal is real. Offers need to be *[above the fold](https://throughlinecr.ai/glossary/above-the-fold)*, not in the footer.
 
 **3. Specific claims.** The proof points the ad named explicitly: numbers, features, comparisons, a testimonial. "Rated 4.8 by 12,000 customers." "Works in 30 seconds." If the ad made a specific, checkable claim, the page has to back it up. A specific claim that evaporates on the page reads as a lie, even if it was true.
 
@@ -75,10 +75,10 @@ And measure it for real, with live traffic, not your own judgment. A scorecard i
 
 ## Your Monday-morning version
 
-Do it by hand first, on a handful of ads, so the pattern becomes real to you. Pull your five highest-spend ads. For each, open the landing page it points to, and on a sticky note write the seven components in order. Mark each one: **delivered well / present but weak / missing.** Be strict: "weak" and "missing" are where you're losing money.
+Do it by hand first, on a handful of ads, so the pattern becomes real to you. Pull your five highest-spend ads. For each, open the landing page it points to, and on a sticky note [write the seven components in order](https://throughlinecr.ai/academy/audit-message-match-by-hand). Mark each one: **delivered well / present but weak / missing.** Be strict: "weak" and "missing" are where you're losing money.
 
 You'll find your worst problems are almost never at the bottom of the list. They're at the top: the promise the ad led with, missing from the page the visitor paid you to see.
 
 ---
 
-*We built [Throughline](https://throughline.mobile1st.com) to run this scorecard automatically across every ad you're running, and then to close the gaps. It reads the promise in each ad, grades the landing page against it, and shows you exactly which components are missing or weak. Then it rebuilds the page to deliver them, you review and approve each change (it's not a black box), and approved versions ship live at the edge with a single snippet, no developer and no site redeploy. Every change runs as a live A/B test against the original, so the only versions that stay are the ones that actually lift conversions. If the sticky-note version above turned up gaps you want to close at scale, that's what it's for. Either way, run the audit on your top five ads this week. The gaps are already there.*
+*We built [Throughline](https://throughlinecr.ai/) to run this scorecard automatically across every ad you're running, and then to close the gaps. It reads the promise in each ad, grades the landing page against it, and shows you exactly which components are missing or weak. Then it rebuilds the page to deliver them, you review and approve each change (it's not a black box), and approved versions ship live at the edge with a single snippet, no developer and no site redeploy. Every change runs as a live A/B test against the original, so the only versions that stay are the ones that actually lift conversions. If the sticky-note version above turned up gaps you want to close at scale, that's what it's for. Either way, run the audit on your top five ads this week. The gaps are already there.*

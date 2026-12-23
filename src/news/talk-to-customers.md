@@ -31,7 +31,7 @@ The Excuses That Kill:
 
 - Ask simple, open questions like “What almost made you leave?” instead of “Did you like our checkout?” One gets you the truth, the other gets you polite lies.
 
-- Take what you hear and change something small. Copy, layout, offer. Then see if it makes a difference.
+- Take what you hear and change something small. Copy, layout, offer. Then [see if it makes a difference](https://throughlinecr.ai/glossary/ab-test).
 
 - Do it again. And again. The moment you stop listening, your customers stop waiting around.
 

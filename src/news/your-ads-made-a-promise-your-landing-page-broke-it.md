@@ -25,7 +25,7 @@ All of that beautiful, segmented, persona-matched creative is driving traffic to
 
 The same static page. With the same headline. The same hero image. The same value props in the same order. No matter which ad someone clicked. No matter what promise convinced them to tap through.
 
-Your ads are having 47 different conversations with 47 different people. Your landing page is having one conversation with everyone.
+Your ads are having 47 different conversations with 47 different people. Your landing page is having [one conversation with everyone](https://throughlinecr.ai/glossary/per-ad-landing-page).
 
 And it's the wrong one for most of them.
 
@@ -57,7 +57,7 @@ The ad about convenience for busy parents lands on the same page as the ad about
 
 It's like running a personalized email campaign where every link goes to your homepage.
 
-**If this sounds like your ad account right now, [we built something that fixes it automatically](https://throughline.mobile1st.com). Keep reading and I'll show you the data.**
+**If this sounds like your ad account right now, [we built something that fixes it automatically](https://throughlinecr.ai/). Keep reading and I'll show you the data.**
 
 ---
 
@@ -91,13 +91,13 @@ The results were hard to argue with.
 
 Revenue per visitor went up 20% or more for those matched experiences.
 
-Not conversion rate. Revenue per visitor. The number that actually tells the truth about whether your site is working.
+Not conversion rate. [Revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor). The number that actually tells the truth about whether your site is working.
 
 And it makes intuitive sense if you think about it. You already did the hardest part. You already found the right person and got them to click. All you have to do is not change the subject when they arrive.
 
 That's a low bar. But almost nobody clears it.
 
-*We're giving newsletter subscribers a free month of [Throughline](https://throughline.mobile1st.com) to see this for themselves. Subscribe to [The Director's Cut](https://directorscutbyM1.com) and we'll set you up.*
+*We're giving newsletter subscribers a free month of [Throughline](https://throughlinecr.ai/) to see this for themselves. Subscribe to [The Director's Cut](https://directorscutbyM1.com) and we'll set you up.*
 
 ---
 
@@ -123,7 +123,7 @@ It's not a strategy. It's resignation.
 
 After seeing this same problem with client after client after client after client, we built a solution.
 
-It's called [Throughline](https://throughline.mobile1st.com).
+It's called [Throughline](https://throughlinecr.ai/).
 
 Here's how it works.
 
@@ -159,7 +159,7 @@ If you subscribe to our newsletter, The Director's Cut, we're giving away a free
 
 No pitch meeting. No demo you have to sit through. Just connect your Meta account, let us classify your creative, and watch what happens when your ads and your landing pages finally start speaking the same language.
 
-[Click here if you want in →](https://throughline.mobile1st.com)
+[Click here if you want in →](https://throughlinecr.ai/)
 
 Because your media team is already doing the work. Your landing page just isn't listening.
 

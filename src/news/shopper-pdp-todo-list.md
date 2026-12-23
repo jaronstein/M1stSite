@@ -18,7 +18,7 @@ But if you really look at where money changes hands, it’s not on any of those.
 
 The PDP is where shoppers stop browsing and start deciding.
 
-You could spend six figures on ads, build the prettiest homepage in your category, and still lose the sale here, because the PDP is where people figure out whether your product is right for them, whether it’s worth the price, and whether they trust you enough to hit “Add to Cart.”
+You could spend six figures on ads, build the prettiest homepage in your category, and still lose the sale here, because the PDP is where people figure out whether your product is right for them, whether it’s worth the price, and whether they trust you enough to [hit “Add to Cart.”](https://throughlinecr.ai/glossary/buy-box)
 
 And that’s really the key: shoppers land on a PDP to get jobs done. It’s not random scrolling. They’re trying to answer a set of questions that make them feel confident about buying. When you think of the PDP this way, not as a design exercise, but as a list of customer tasks (and don’t tell me it’s the jobs-to-be-done framework, because I don’t believe in frameworks), it becomes obvious what matters and what doesn’t.
 

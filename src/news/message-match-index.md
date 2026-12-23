@@ -11,7 +11,7 @@ You can have a great ad and a great landing page and still lose the click in the
 
 That half-second is where the visitor asks one question: *"Is this what I was just promised?"* When the answer is no (the discount code vanished, the claim isn't repeated, the page sells to everyone instead of the person the ad targeted), they bounce. Not because anything was bad. Because the **message broke**.
 
-We call the discipline of keeping that promise **message match**, and we [built a scoring rubric for it](/news/the-post-click-audit-nobody-runs/). Then we pointed it at 21 of the best-known DTC brands in America and published the results as the [Message Match Index](https://throughlinecr.ai/index).
+We call the discipline of keeping that promise **[message match](https://throughlinecr.ai/glossary/message-match)**, and we [built a scoring rubric for it](/news/the-post-click-audit-nobody-runs/). Then we pointed it at 21 of the best-known DTC brands in America and published the results as the [Message Match Index](https://throughlinecr.ai/index).
 
 The average score was **62 out of 100**. Nine of the twenty-one scored below 60. The promises these brands spend millions putting in front of people are, on average, only about 60% kept by the pages those people land on.
 

@@ -49,9 +49,9 @@ For $75k, you get a junior marketing coordinator who knows a little HTML and wil
 ### Proving you aren't an idiot
 Okay, so you’ve stolen the budget. Now, the future you will have to prove to the boss that it wasn't a mistake.
 
-Most agencies will bore you to death talking about Conversion Rate. We don't care about Conversion Rate. It’s a vanity metric. I can double your conversion rate tomorrow by lowering all your prices to $1. You’ll go out of business, but your chart will look great.
+Most agencies will bore you to death talking about Conversion Rate. We don't care about [Conversion Rate](https://throughlinecr.ai/glossary/conversion-rate). It’s a vanity metric. I can double your conversion rate tomorrow by lowering all your prices to $1. You’ll go out of business, but your chart will look great.
 
-We care about Revenue Per Visitor (RPV). That’s the only number that pays the bills. If you want to understand exactly what drives RPV, [the hierarchy of e-commerce insights](/news/the-hierarchy-of-e-commerce-insights/) is the best place to start.
+We care about [Revenue Per Visitor (RPV)](https://throughlinecr.ai/glossary/revenue-per-visitor). That’s the only number that pays the bills. If you want to understand exactly what drives RPV, [the hierarchy of e-commerce insights](/news/the-hierarchy-of-e-commerce-insights/) is the best place to start.
 
 Let's look at the impact on that $7 million business.
 
