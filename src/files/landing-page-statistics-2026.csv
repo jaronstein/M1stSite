@@ -1,0 +1,25 @@
+group,statistic,value,unit,sample,notes
+Broken promises,Ads with at least one promise the landing page leaves out or barely mentions,46,percent,109 ads,Page scored 30% or less on the promise
+Broken promises,Ads with at least one promise the landing page never says,28,percent,109 ads,Page scored 0 on the promise
+Broken promises,Ads with at least one promise half-delivered or worse,70,percent,109 ads,Page scored 50% or less on the promise
+Broken promises,Promises the landing page leaves out or barely mentions,22,percent,445 promises,Page scored 30% or less
+Broken promises,Promises the landing page never says,11.5,percent,445 promises,Page scored 0
+Broken promises,Promises half-delivered or worse,37,percent,445 promises,Page scored 50% or less
+Broken promises,Offer terms the landing page never says,29,percent,31 ads with offer terms,Deadlines minimums and conditions
+Broken promises,Offers the landing page never says,14,percent,Ads with an offer,Page scored 0
+Broken promises,Ads whose page scored under half on the main promise,36,percent,107 ads with a clear main promise,39 of 107
+Share of points earned,Button,91,percent,Ads that include this part,Average share of available points
+Share of points earned,Offer,65,percent,Ads that include this part,Average share of available points
+Share of points earned,Brand voice,63,percent,Ads that include this part,Average share of available points
+Share of points earned,Specific claims,61,percent,Ads that include this part,Average share of available points
+Share of points earned,Proof,59,percent,Ads that include this part,Average share of available points
+Share of points earned,Audience,58,percent,Ads that include this part,Average share of available points
+Share of points earned,Main promise,56,percent,Ads that include this part,Average share of available points
+Share of points earned,Offer terms,43,percent,Ads that include this part,Average share of available points
+Scores,Median ad score,65,score out of 100,109 ads,
+Scores,Ads scoring 80 or more,23,percent,109 ads,25 of 109
+Scores,Average score of ads that open a homepage,40,score out of 100,9 ads,From 4 brands so treat as a hint
+Scores,Average score of ads that open any other page,63,score out of 100,100 ads,
+Scores,Average brand score,61,score out of 100,23 brands,Up to 5 ads per brand
+Scores,Brands scoring below 60,48,percent,23 brands,11 of 23
+Scores,Brands scoring 80 or more,17,percent,23 brands,4 of 23
