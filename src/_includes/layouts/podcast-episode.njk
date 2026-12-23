@@ -146,6 +146,23 @@ layout: base.njk
       <button class="btn btn-outline-dark" data-podcast-modal>Apply to Be a Guest →</button>
     </div>
 
+    {% if episode.previous or episode.next %}
+    <nav class="episode-nav" aria-label="Previous and next episode">
+      {% if episode.previous %}
+      <a href="/podcast/{{ episode.previous.slug }}/" class="episode-nav__link">
+        <span class="episode-nav__label">← Previous episode</span>
+        <span class="episode-nav__title">{{ episode.previous.title }}</span>
+      </a>
+      {% endif %}
+      {% if episode.next %}
+      <a href="/podcast/{{ episode.next.slug }}/" class="episode-nav__link episode-nav__link--next">
+        <span class="episode-nav__label">Next episode →</span>
+        <span class="episode-nav__title">{{ episode.next.title }}</span>
+      </a>
+      {% endif %}
+    </nav>
+    {% endif %}
+
     {% set relatedEpisodes = podcast.episodes | getRelatedEpisodes(episode.slug, 3) %}
     {% if relatedEpisodes.length > 0 %}
     <section class="related-posts" aria-label="More episodes">

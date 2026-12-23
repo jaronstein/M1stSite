@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "Our Process for Compounding Revenue Without Increasing Traffic"
 date: 2025-10-16
 author: Justin Aronstein
-description: "Every e-commerce team thinks they have a traffic problem."
+description: "Most e-commerce teams have an insight problem, not a traffic problem. How we turn customer research into experiments that raise revenue per visitor."
 podcast_episode_id: 2165291
 inline_cta: experimentation
 ---

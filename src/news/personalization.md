@@ -13,7 +13,7 @@ og_image: https://throughlinecr.ai/img/rpv-chart.png
 
 ### This Week on Checkin to Checkout
 
-[![Checkin to Checkout - Season 2 Ep. 9 with Doug Villella](/img/DougVillellaWidescreen.png)](/podcast/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella/)
+[![Checkin to Checkout - Season 2 Ep. 9 with Doug Villella](/img/DougVillellaWidescreen.jpg)](/podcast/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella/)
 This week on Checkin to Checkout, [Doug Villella](https://www.linkedin.com/in/dougvillella/) from APG breaks down what it actually looks like to build an e-commerce operation from scratch inside a company that sells O rings — and why talking to customers every week is the only strategy that matters.
 
 🎧 [Listen to the full episode](/podcast/how-to-get-actionable-feedback-from-customers-and-your-team-doug-villella/)

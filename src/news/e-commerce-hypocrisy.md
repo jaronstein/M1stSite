@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "The Great E-Commerce Hypocrisy: Why You Treat Your Ads Like Science and Your Site Like a Guessing Game"
 date: 2026-01-08
 author: Justin Aronstein
-description: "I know what your week looks like.You are absolutely grinding on customer acquisition."
+description: "You test ad creative every week, then send every click to the same untested page. How to bring the same rigor to your site and grow revenue per visitor."
 podcast_episode_id: 2317340
 inline_cta: experimentation
 ---
