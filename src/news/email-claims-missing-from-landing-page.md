@@ -12,7 +12,7 @@ Pull up the last email your team sent. Read it. Then click the button and read t
 
 Now count what the email said that the page doesn't. The offer. The product angle. The person the email was written for. The reason to buy this week instead of next month.
 
-We went through our clients' emails and the pages they link to, claim by claim. On average, about 40% of what the email said was nowhere on the landing page. Some pages were missing 20%. Some were missing 70%. The customer clicked because of a specific promise and landed somewhere that had never heard of it.
+We went through our clients' emails and the pages they link to, claim by claim. On average, about 40% of [what the email said was nowhere on the landing page](https://throughlinecr.ai/glossary/email-to-page-match). Some pages were missing 20%. Some were missing 70%. The customer clicked because of a specific promise and landed somewhere that had never heard of it.
 
 ## Why it goes missing
 
@@ -40,7 +40,7 @@ The page has to finish the story the email started. It doesn't take a new page, 
 
 1. List every claim in the email: the headline promise, the offer, the product benefits, who it's talking to, the deadline.
 2. Check which ones the page already makes. Usually a handful are there.
-3. Add the missing ones, only for visitors from that email. A few lines of JavaScript keyed off the email's UTM tag does it:
+3. Add the missing ones, only for visitors from that email. A few lines of JavaScript keyed off [the email's UTM tag](https://throughlinecr.ai/academy/klaviyo-utm-setup) does it:
 
 ```javascript
 const params = new URLSearchParams(location.search);

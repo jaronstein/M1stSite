@@ -44,9 +44,9 @@ The biggest threat to your job is the HiPPO (Highest Paid Person's Opinion). Sto
 
 - **Know thy customer:** Actually talk to them. Do the user research. Understand the personas.
 
-- **Test your site:** If you aren't running on-site experiments, you are leaving free money on the table. Why are you obsessively testing your ad creative, but not your site?
+- **Test your site:** If you aren't running [on-site experiments](https://throughlinecr.ai/glossary/ab-test), you are leaving free money on the table. Why are you obsessively testing your ad creative, but not your site?
 
-- **Creative Velocity:** Meta and TikTok need more creative than ever to find the perfectly matched persona. These powerful bidding mechanisms now do the targeting *for* you, but you need enough varied creative to help them find the right people.
+- **Creative Velocity:** Meta and TikTok need more creative than ever to find the perfectly matched persona. These powerful bidding mechanisms now do the targeting *for* you, but you need enough [varied creative](https://throughlinecr.ai/glossary/creative-diversity) to help them find the right people.
 
 <div id="inline-cta-anchor"></div>
 

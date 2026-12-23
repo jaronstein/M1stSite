@@ -49,7 +49,7 @@ Tideman's fix sorts ads into a couple of buckets by intent and sends each bucket
 
 The advice everyone takes from Andromeda works at the level of the ad. Your ten concepts sit in the same ad set, often in the same campaign, and Meta chooses between them person by person. A page per campaign is a page for the average of ten ideas the system just spent its compute pulling apart. A page per intent bucket is two averages.
 
-If you take the diversification advice seriously, the page has to know which concept someone clicked and say what that concept said. The founder video's visitors see the founder's story near the top. The price static's visitors see the price they were promised before the first scroll. The buy box and checkout stay put. Each ad gets its own first screen.
+If you take the diversification advice seriously, [the page has to know which concept someone clicked](https://throughlinecr.ai/answers/meta-andromeda-landing-page) and say what that concept said. The founder video's visitors see the founder's story near the top. The price static's visitors see the price they were promised before the first scroll. The buy box and checkout stay put. Each ad gets its own first screen.
 
 That's where the argument ends up if you carry it past the ad account. Ten concepts means ten versions of the first thing a visitor reads. We worked through what that looks like on a real collection page in [Two ads, one landing page](/news/two-ads-one-landing-page/), where one page was right for one ad and wrong for the other, the same week.
 

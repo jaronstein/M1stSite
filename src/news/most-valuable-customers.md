@@ -43,7 +43,7 @@ This is where most e-commerce teams get it wrong. They discover these business b
 Instead of building software, build a connection. Pick up the phone. Ask how they’re using your products. Ask what made them choose you, and how you can make their life easier. You might learn they’re reselling your product, giving it away as part of a corporate program, or using it inside their own manufacturing process. Sometimes you’ll even stumble into a new distribution opportunity you didn’t know existed. But you’ll never know unless you talk to them.
 
 ### Serve Them Like Partners, Not Promo Codes
-Once you know who these businesses are, stop treating them like everyone else. Segment them out of your normal campaigns. They don’t care about “20% off this weekend” or new lifestyle photography. They care about reliability, lead times, delivery options, and stock availability. Change your communication accordingly.
+Once you know who these businesses are, stop treating them like everyone else. [Segment them out](https://throughlinecr.ai/glossary/landing-page-personalization) of your normal campaigns. They don’t care about “20% off this weekend” or new lifestyle photography. They care about reliability, lead times, delivery options, and stock availability. Change your communication accordingly.
 
 And here’s a surprisingly effective move: send them something physical. Yes, actual mail. A postcard, a catalog, a handwritten note. Everyone’s inbox is a mess, but physical mail still gets noticed, especially by business buyers who open it thinking it might be an invoice. It’s an easy way to stay top of mind without another ignored email.
 

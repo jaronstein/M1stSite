@@ -29,7 +29,7 @@ You cannot out-personalize a broken first impression. And yet most personalizati
 
 ## Start with the entry point. Everything else is a layer on top.
 
-The type of personalization you should start with is contextual. Closing the relevance gap at the entry point, between what the ad promised and what the landing page delivers. It is the cheapest, highest-leverage, most ignored layer in the personalization stack.
+The type of [personalization](https://throughlinecr.ai/glossary/landing-page-personalization) you should start with is contextual. Closing the relevance gap at the entry point, between [what the ad promised and what the landing page delivers](https://throughlinecr.ai/glossary/message-match-gap). It is the cheapest, highest-leverage, most ignored layer in the personalization stack.
 
 Every other type works harder when you fix this one first. Most brands skip it because their vendor is not selling it.
 
@@ -41,7 +41,7 @@ The rest of this article walks through the seven types, the failure modes of eac
 
 Every personalization type tries to close this gap somewhere in the funnel. Predictive recommendations close it on the PDP. Behavioral triggers close it after the visitor has shown intent. Audience segmentation closes it for known customers across sessions.
 
-But the gap is largest, and most expensive, at the entry point. The moment a visitor arrives from an ad, an email, or a search result is when the promise is freshest in their mind and the cost of mismatch is highest. Bounce rates on landing pages are not a UX problem. They are a relevance gap problem. (You can see what your own gap looks like with your real Meta ads [here](https://throughline.mobile1st.com/demo).)
+But the gap is largest, and most expensive, at the entry point. The moment a visitor arrives from an ad, an email, or a search result is when the promise is freshest in their mind and the cost of mismatch is highest. Bounce rates on landing pages are not a UX problem. They are a relevance gap problem. (You can see what your own gap looks like with your real Meta ads [here](https://throughlinecr.ai/report).)
 
 Most personalization investment goes toward closing gaps that occur after the entry point. Those gaps are real. But it is like waterproofing the basement while the roof is open. You are solving the wrong layer first.
 
@@ -173,9 +173,9 @@ A newer entrant worth calling out: **MadeWithIntent** approaches predictive diff
 
 **Failure mode:** The failure mode is not running it at all. The B2B-native tools (Unbounce, Instapage, Mutiny) are excellent products built for someone else: their pricing, integrations, and product surface are not designed for Shopify e-commerce. Native solutions for closing the relevance gap across paid, email, and owned links have been essentially absent. The result is the most consistent revenue leak in mid-market e-commerce. Every Director knows it intuitively. Almost nobody has the tooling to fix it.
 
-**Tools to start with:** [Throughline](https://throughline.mobile1st.com). It is an app that turns every paid campaign, email, or link you control into a contextually relevant landing experience without requiring a new page build for each one. Throughline reads the email or ad context, the UTM, and the referrer, and dynamically composes changes to the page including hero, copy, social proof, and product set to match the promise the visitor was sold. Brands of any size can run it. The lift compounds with every campaign you launch.
+**Tools to start with:** [Throughline](https://throughlinecr.ai/). It is an app that turns every paid campaign, email, or link you control into a contextually relevant landing experience without requiring a new page build for each one. Throughline reads the email or ad context, the UTM, and the referrer, and dynamically composes changes to the page including hero, copy, social proof, and product set to match the promise the visitor was sold. Brands of any size can run it. The lift compounds with every campaign you launch.
 
-If you want to see what your relevance gap looks like with your real Meta ads, you can run a live demo at [throughline.mobile1st.com/demo](https://throughline.mobile1st.com/demo).
+If you want to see what your relevance gap looks like with your real Meta ads, you can get a free ad gap report at [throughlinecr.ai/report](https://throughlinecr.ai/report).
 
 **The honest take:** This is the foundation. Walk through the math: if 40% of your paid traffic bounces because the landing page does not match the ad, no amount of downstream personalization recovers that revenue. Behavioral needs the visitor to engage. Audience needs the visitor to be known. Predictive needs page views. Identity resolution needs time on page. They all fail when the visitor bounces in three seconds. Contextual personalization is not competing with the other six types. It is the floor they sit on. Every dollar you spend on personalization beneath a generic landing page is leverage you are leaving on the table.
 
@@ -209,7 +209,7 @@ Most brands will keep investing in the top of the personalization stack. The bra
 
 The relevance gap at the entry point is the largest, cheapest, most ignored revenue leak in mid-market e-commerce. Closing it is not the most sophisticated thing you can do. It is the most leveraged.
 
-If you want to see what your relevance gap looks like with your real Meta ads, run a live demo at [throughline.mobile1st.com/demo](https://throughline.mobile1st.com/demo).
+If you want to see what your relevance gap looks like with your real Meta ads, get a free ad gap report at [throughlinecr.ai/report](https://throughlinecr.ai/report).
 
 ---
 

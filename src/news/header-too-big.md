@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "Why Your Header is Too Big"
 date: 2025-09-10
 author: Justin Aronstein
-description: "AI can predict a customer’s next click, generate endless content, and optimize ad spend in seconds."
+description: "We shrank the mobile header for a sporting goods retailer. Conversion rate rose 3.9% and revenue per visitor 6.9%. The version with a taller promo banner lost."
 inline_cta: experimentation
 ---
 
@@ -13,7 +13,7 @@ But here’s the catch: when the information they need is buried, the whole jour
 
 We work with a large specialty retailer in the sporting goods space. Their catalog is massive, with thousands of SKUs. On paper, that makes search the hero.
 
-Except on mobile, the header with search built right into it was hogging almost a third of the screen. And when we pulled up scrollmaps, it got even uglier. Key details on product pages, like reviews, specs, and pricing context, were shoved below the fold.
+Except on mobile, the header with search built right into it was hogging almost a third of the screen. And when we pulled up scrollmaps, it got even uglier. Key details on product pages, like reviews, specs, and pricing context, were shoved [below the fold](https://throughlinecr.ai/glossary/above-the-fold).
 
 Shoppers weren’t absorbing enough of the product story to feel ready to buy.
 
@@ -40,7 +40,7 @@ The two versions told very different stories.
 
 Conversion Rate: **+3.9%**
 
-- Revenue per Visitor: **+6.9%**
+- [Revenue per Visitor](https://throughlinecr.ai/glossary/revenue-per-visitor): **+6.9%**
 
 - Average Order Value: **+2.3%**
 

@@ -58,7 +58,7 @@ BPN didn't sponsor a runner. They brought the runners together.
 
 Every e-commerce team worth anything is trying to build community. The reasons are straightforward: community reduces customer acquisition costs, increases LTV, generates organic content, produces reviews, and creates a base of loyal buyers who aren't just waiting for a promo code.
 
-We all want followers who actually care. We want customers who talk about us without being asked. We want the kind of brand attachment that doesn't disappear when a competitor runs a better ad.
+We all want followers who actually care. We want customers who talk about us without being asked. We want the kind of brand attachment that doesn't disappear when a competitor runs [a better ad](https://throughlinecr.ai/glossary/ad-hook).
 
 Most of us are trying to build community for the masses: something everyone can participate in. A hashtag campaign. A loyalty program. A Facebook group. A Discord.
 

@@ -61,7 +61,7 @@ reasons. So the work is all in what you put on the shelf.
    person, and five rewrites of one promise give it nothing different to match against a
    different buyer. ([Here's how to tell if your 100 ads are really one ad.](/news/how-to-tell-if-your-100-meta-ads-are-really-just-one-ad/))
 
-4. Replace them with a different reason to buy. Write each new version around a different
+4. Replace them with a different reason to buy. Write [each new version](https://throughlinecr.ai/glossary/creative-diversity) around a different
    problem the product solves or a different offer, so it has a shot at a buyer the winner
    doesn't reach. Leave the winner alone. Editing it can send the ad back through Meta's
    learning phase, and it's the version doing the work.
@@ -74,7 +74,7 @@ reasons. So the work is all in what you put on the shelf.
    an even split. Inside one flexible ad you'll only ever learn which one Meta preferred.
 
 7. Brief and report on the version that's running. If one image gets 80% of the
-   impressions, that image is your ad. It's the one your landing page should match and the
+   impressions, that image is your ad. It's the one [your landing page should match](https://throughlinecr.ai/glossary/message-match) and the
    one your report should show, even if it wasn't your favorite in the review meeting.
 
 ## Our part in this

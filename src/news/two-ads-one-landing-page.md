@@ -65,7 +65,7 @@ Against [the hierarchy](/news/the-hierarchy-of-message-match/), here is what he 
 | 5 · voice | "Bonus points if there's a good sandwich shop nearby" | Nothing on the page sounds like him |
 | 5 · proof | "More than a decade ago…" | No history, no reason to believe it |
 
-So mismatch isn't a property of a page. It's a property of the *pair*. Audit your landing pages in isolation and this is invisible by construction, because there is nothing wrong with the page.
+So mismatch isn't a property of a page. It's [a property of the *pair*](https://throughlinecr.ai/glossary/message-match). Audit your landing pages in isolation and this is invisible by construction, because there is nothing wrong with the page.
 
 ## What we changed
 
@@ -83,7 +83,7 @@ Someone arriving from the grid ad sees none of this. They get the page as it was
 
 ## What happened
 
-Both ads ran as 50/50 split tests against the same collection page. Two weeks, about 6,300 visitors between them.
+Both ads ran as 50/50 [split tests](https://throughlinecr.ai/glossary/ab-test) against the same collection page. Two weeks, about 6,300 visitors between them.
 
 The video ad, the one with the gaps:
 

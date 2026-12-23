@@ -27,7 +27,7 @@ Every one of those changes got a real trial. And every one eventually got knocke
 
 ## The same rules apply to revenue
 
-The basis is the same whether you're making breakfast or moving revenue for a business: stay open to trying something new, and keep looking for where you can improve. Experiments come in a lot of shapes. Sometimes it's an A/B test, sometimes it's just making a change and reading the tea leaves, but the work behind it is the same either way: talk to customers, look at the business intelligence you've got, form a hypothesis, and make a change big enough that people actually notice it.
+The basis is the same whether you're making breakfast or moving revenue for a business: stay open to trying something new, and keep looking for where you can improve. Experiments come in a lot of shapes. Sometimes it's an [A/B test](https://throughlinecr.ai/glossary/ab-test), sometimes it's just making a change and reading the tea leaves, but the work behind it is the same either way: talk to customers, look at the business intelligence you've got, form a hypothesis, and make a change big enough that people actually notice it.
 
 A few things held up on both the stove and the website:
 

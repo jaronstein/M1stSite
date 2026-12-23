@@ -30,7 +30,7 @@ And the gap between the banner and the page belongs to no one. The banner team t
 
 ## Let the page rearrange itself for the click
 
-The fix is letting the page respond to where the visitor came from. A better ad won't do it, and neither will a new landing page for every promotion.
+The fix is letting the page respond to where the visitor came from. A better ad won't do it, and neither will a new [landing page for every promotion](https://throughlinecr.ai/academy/match-the-sale-then-take-it-down).
 
 When someone clicks the 20% off ad, the products that are 20% off belong in the first row, badged so she can tell at a glance they match what she clicked. The headline should say what the ad said. The rest of the page stays as it is, and anyone who didn't click that ad sees the page exactly the way the merchant built it. The merchant keeps their page, and the site team never gets a ticket.
 
@@ -40,7 +40,7 @@ We looked at a year of Meta product-extension ads for three of our clients. Thes
 
 For a golf apparel brand, shoppers who tapped a product converted at 5.8%. Shoppers who tapped the ad converted at 2.1%. For a men's apparel brand the gap was wider: 14.2% against 2.3%. Order values were the same on both paths, so the difference was entirely whether people bought. The third client sells one hero product, and there the product row didn't help, which makes sense: when there's only one thing to buy, every page already shows it.
 
-Same ads, same audiences, same days. The shoppers who landed on exactly what they tapped bought roughly three to six times as often. That's the size of the gap a sale ad opens when its first screen shows the wrong products.
+Same ads, same audiences, same days. The shoppers who landed on exactly what they tapped bought roughly three to six times as often. That's the size of [the gap a sale ad opens](https://throughlinecr.ai/glossary/offer-match) when its first screen shows the wrong products.
 
 ## How Throughline closes it
 

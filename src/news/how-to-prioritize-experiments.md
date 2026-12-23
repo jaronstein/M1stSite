@@ -1,6 +1,6 @@
 ---
 layout: layouts/article.njk
-title: "How to Prioritize Experiments"
+title: "How to Prioritize Experiments: A Framework for E-Commerce"
 date: 2026-02-12
 author: Justin Aronstein
 description: "If you’re running a brand doing $20M or $50M, you know the drill."
@@ -43,13 +43,13 @@ This is where most experimentation programs go to die: they get stuck in the "Op
 
 You change a headline. You move a picture. You tweak a button color. You get a 1% lift here and a 2% lift there. It feels good, but it doesn't change the trajectory of the business.
 
-We believe that 70% of your experiments should be optimization. You have to protect the house. You have to keep refining the current experience to squeeze every cent out of your traffic.
+We believe that 70% of your [experiments](https://throughlinecr.ai/glossary/ab-test) should be optimization. You have to protect the house. You have to keep refining the current experience to squeeze every cent out of your traffic.
 
 But the other 30%? Those need to be "Business Changing Opportunities."
 
 These are the big swings. The experiments that challenge your entire business model or how you present your value proposition. These are the tests that make people in the office nervous.
 
-I once had a Lead Engineer try to kill an experiment because he thought the specs he wrote were the hero of the page. He spent months on the cooling fins of a product. I told him nobody cared about the fins; they cared if it would fit in their car. We deleted his "innovative" specs and replaced them with a "What's in the Box" list. RPV went up 23%. That wasn't just an optimization; it was a realization that the way the company talked about itself was wrong.
+I once had a Lead Engineer try to kill an experiment because he thought the specs he wrote were the hero of the page. He spent months on the cooling fins of a product. I told him nobody cared about the fins; they cared if it would fit in their car. We deleted his "innovative" specs and replaced them with a "What's in the Box" list. [RPV](https://throughlinecr.ai/glossary/revenue-per-visitor) went up 23%. That wasn't just an optimization; it was a realization that the way the company talked about itself was wrong.
 
 ### Rule 4: Value Over Speed (The Anti-Friction Rule)
 Here is where we really start to piss off the "CRO Gurus."

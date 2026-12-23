@@ -31,7 +31,7 @@ Then you built the campaign. A handful of ads, five image variations, a few diff
 
 The catch: you made one set of creative.
 
-Five image variations of the same idea. Different headlines saying the same thing. All hitting the same point, all aimed at the same person, all leaning on the angle your landing page already makes. You didn't make five pieces of creative. You made one piece of creative, five times.
+Five image variations of the same idea. Different headlines saying the same thing. All hitting the same point, all aimed at the same person, all leaning on the angle your landing page already makes. You didn't make [five pieces of creative](https://throughlinecr.ai/glossary/creative-diversity). You made one piece of creative, five times.
 
 You've built about 20% of the creative you actually need.
 
@@ -41,7 +41,7 @@ The move isn't making more versions of the same ad. Step back and brainstorm the
 
 - Who are all the personas who might buy it? The gift-giver and the self-treater aren't the same person. The first-timer and the loyalist aren't either.
 - What are all the angles on the offer? Free shipping, the bundle, the financing, the limited drop, the guarantee. Each one pulls a different buyer.
-- What are all the selling props? Every spec, every benefit, every reason to believe is its own potential hook.
+- What are all the selling props? Every spec, every benefit, every reason to believe is its own potential [hook](https://throughlinecr.ai/glossary/ad-hook).
 - What's the primary promise for each of those people? The transformation a runner wants isn't the one a new mom wants.
 - What proof moves each of them? Reviews, press, the founder story, the before-and-after.
 - What objection is each one stuck on? Price, fit, trust, timing.

@@ -58,13 +58,13 @@ Three bullets. Every Friday. That's it.
 
 Every director has been in this meeting. You're reviewing the quarterly scorecard. Revenue is up 30%. Traffic is up 40%. Looks like a massive win.
 
-Then someone points at the Revenue Per Visitor column. It's down.
+Then someone points at the [Revenue Per Visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) column. It's down.
 
 Right on schedule: "So did all those experiments you ran actually do anything? Or did we just burn cash?"
 
 If you don't have an answer ready for that question, you lose. Not because the question is fair. Because the perception of failure is now in the room and you didn't control it.
 
-Build a simple model that shows what RPV would have been without your experiments. Here's the logic: when you scale traffic aggressively, especially cold paid social traffic, RPV doesn't stay flat. It dips. That's not a failure. It's math. New visitors don't spend like returning customers.
+Build a simple model that shows [what RPV would have been without your experiments](https://throughlinecr.ai/answers/prove-landing-page-change-made-revenue). Here's the logic: when you scale traffic aggressively, especially cold paid social traffic, RPV doesn't stay flat. It dips. That's not a failure. It's math. New visitors don't spend like returning customers.
 
 Your "What If" model shows the gap. This year we ran 12 winning experiments. Combined, they lifted baseline RPV by 23%. Without those tests, with this much cold traffic, we wouldn't just be "down." We'd be underwater. And we would have missed the revenue target by 20%.
 

@@ -14,7 +14,7 @@ inline_cta: personalization
 
 
 ### *The same four conversion killers show up on almost every e-commerce site we work on. Here's what they are. Here is what we do about them.*
-I talk to e-commerce directors all the time, and honestly? The conversation almost always goes the same way. They're doing a ton of things right: great ads, solid product, real investment in traffic. But the revenue per visitor just isn't where it should be, and they can't quite figure out why.
+I talk to e-commerce directors all the time, and honestly? The conversation almost always goes the same way. They're doing a ton of things right: great ads, solid product, real investment in traffic. But the [revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) just isn't where it should be, and they can't quite figure out why.
 
 After years of doing CRO for e-commerce brands, we've seen the same four culprits come up over and over again. They're not glamorous problems. But fixing them moves the needle. Here's what they are. Here is how we tackle each one.
 
@@ -27,7 +27,7 @@ Then both of those people land on the exact same product page. Same headline. Sa
 
 **Our Solution: Ad-to-Page Dynamic Content Matching**
 
-We pull the creative ID from each Meta ad, download the actual creative, and analyze what message it's leading with. Then we automatically suggest edits to key slots on your product page: the sub-headline, the hero image, the value props, so the page reflects the ad that brought the visitor there. No new landing pages to build and manage. Just smarter, more connected experiences.
+We pull the creative ID from each Meta ad, download the actual creative, and analyze what message it's leading with. Then we automatically suggest edits to key slots on your product page: the sub-headline, the hero image, the value props, so [the page reflects the ad](https://throughlinecr.ai/glossary/per-ad-landing-page) that brought the visitor there. No new landing pages to build and manage. Just smarter, more connected experiences.
 
 *We've seen a 15% lift in ROAS from this. And you stay in full control of every version. Nothing goes live without your sign-off.*
 

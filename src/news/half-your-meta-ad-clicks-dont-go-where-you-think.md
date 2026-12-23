@@ -22,7 +22,7 @@ og_image: "https://throughlinecr.ai/img/blog-header-meta-product-extensions.png"
 
 ---
 
-Product extensions are the grid of catalog products Meta staples onto your ad. Someone taps the ad, and alongside your landing page they get a little storefront of tiles pulled from your product feed. Tap a tile, land on a product page. Most advertisers turned this on with a checkbox at some point and have never looked at it since.
+[Product extensions](https://throughlinecr.ai/glossary/meta-product-extensions) are the grid of catalog products Meta staples onto your ad. Someone taps the ad, and alongside your landing page they get a little storefront of tiles pulled from your product feed. Tap a tile, land on a product page. Most advertisers turned this on with a checkbox at some point and have never looked at it since.
 
 I pulled ad-level insights broken down by product for every product-extension ad across five accounts we have data access to. 122 ads, roughly $270k in spend.
 
@@ -38,7 +38,7 @@ For the two multi-product brands in the set, the grid clicks were the strongest 
 
 ![53% of ad clicks went to the product extension grid, not the landing pages the brand built](/img/blog-header-meta-product-extensions.png)
 
-At the apparel brand, grid clicks converted at 5.8% against 2.1% for the primary link, with revenue per visitor of $8.26 against $2.46. Put differently: 53% of the clicks produced 79% of the revenue. At the menswear brand the gap was wider still, 14.2% against 2.3%.
+At the apparel brand, grid clicks converted at 5.8% against 2.1% for the primary link, with [revenue per visitor](https://throughlinecr.ai/glossary/revenue-per-visitor) of $8.26 against $2.46. Put differently: 53% of the clicks produced 79% of the revenue. At the menswear brand the gap was wider still, 14.2% against 2.3%.
 
 Average order value came out nearly identical on both paths, which tells you the difference is conversion rate and not basket size. That makes sense when you think about who is clicking. Someone who taps your primary link liked your ad. Someone who taps a product tile liked your ad and then pointed at the specific thing they want. The second person is much further along.
 

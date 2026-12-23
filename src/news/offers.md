@@ -14,7 +14,7 @@ Let’s be real for a second. Imagine we’re sitting at a bar, I’ve just boug
 
 You tell me you’ve tried everything. You’ve moved the "Add to Cart" button above the fold. You’ve made it sticky so it stalks the user like a desperate ex. You’ve A/B tested three shades of green because some guru on LinkedIn said "Forest Green" conveys trust.
 
-And yet? Your revenue per visitor (RPV) is flatlining.
+And yet? Your [revenue per visitor (RPV)](https://throughlinecr.ai/glossary/revenue-per-visitor) is flatlining.
 
 Here is the hard truth that most agencies won’t tell you because they want to charge you for billable hours tweaking pixels: **Friction doesn’t matter.**
 
@@ -112,7 +112,7 @@ If you are giving something away, scream it from the rooftops.
 
 - **Put it in the Hero Image:** The main photo on your PDP shouldn't just be the product; it should be the product *plus* the free gift, with a badge that says **FREE**.
 
-- **Jam it in the Buy Box:** Right next to that price, list the bonuses.
+- **Jam it in the [Buy Box](https://throughlinecr.ai/glossary/buy-box):** Right next to that price, list the bonuses.
 
 - **Use the Magic Word:** "Free." It triggers a dopamine hit that "Complimentary" or "Included" just can’t touch.
 
