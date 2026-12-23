@@ -115,7 +115,7 @@ The honest caveat matters. That's an early, directional signal built on about tw
 
 The best DTC stores and the worst aren't separated by better creative or bigger budgets. They're separated by whether the promise survives the click. Quince's pages finish every sentence its ads start. Fabletics' pages make you start over.
 
-Closing that gap doesn't require a redesign or a new copywriter. It requires reading what your ad actually promised and making sure the page delivers it. That's a measurable number. Most brands have never looked at it.
+Closing that gap doesn't require a redesign or a new copywriter. It requires reading what your ad actually promised and making sure the page delivers it. That's a measurable number. Most brands have never looked at it. The [full message match guide](https://throughlinecr.ai/academy/message-match-guide) shows how to measure it on your own ads.
 
 [See where your own ads and pages don't match. Get your free ad gap report. →](https://throughlinecr.ai/report)
 

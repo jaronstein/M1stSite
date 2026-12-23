@@ -163,6 +163,8 @@ No pitch meeting. No demo you have to sit through. Just connect your Meta accoun
 
 Because your media team is already doing the work. Your landing page just isn't listening.
 
+To find out how far apart yours are, score a few ads with the [full message match guide](https://throughlinecr.ai/academy/message-match-guide).
+
 ---
 
 *Justin Aronstein is Chief Product Officer at [Mobile1st](https://mobile1st.com), where he helps e-commerce brands grow revenue per visitor through experimentation and ad-to-page personalization. He also co-hosts [Checkin to Checkout](https://checkintocheckout.com), a podcast for e-commerce operators who'd rather build than babysit dashboards.*

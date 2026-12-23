@@ -83,7 +83,7 @@ Every gap the rubric finds is a place where money you already spent on the click
 
 ## See where you'd rank
 
-The same engine that built the index runs as a free, self-serve analysis. Give it your Facebook page and you'll get your live ads, your landing pages, your score, and the exact components where your message breaks, in about two minutes.
+The same engine that built the index runs as a free, self-serve analysis. Give it your Facebook page and you'll get your live ads, your landing pages, your score, and the exact components where your message breaks, in about two minutes. To do it by hand instead, follow the [full message match guide](https://throughlinecr.ai/academy/message-match-guide), which works through several of these brands' ads line by line.
 
 **[Run your free message match analysis →](https://throughlinecr.ai/report)**
 

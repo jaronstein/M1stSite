@@ -203,7 +203,7 @@ That's a scored rebuild, not a served one. The page moved from telling a general
 
 We scored this ladder by hand for two years before we automated it. The automation is called Throughline. It reads your ads, video and creative included, works out which messages your landing page misses, and rebuilds the page to close them.
 
-If you want to see where your own pages sit on the ladder, [email me your five highest-spend ads](mailto:justin@mobile1st.com?subject=Score%20my%20ads%20on%20the%20message%20match%20ladder) and I'll send back the readout, rung by rung, with the gaps named. You can also see how the biggest DTC brands rank on the [Message Match Index](https://throughlinecr.ai/index).
+If you want to see where your own pages sit on the ladder, [email me your five highest-spend ads](mailto:justin@mobile1st.com?subject=Score%20my%20ads%20on%20the%20message%20match%20ladder) and I'll send back the readout, rung by rung, with the gaps named. You can also see how the biggest DTC brands rank on the [Message Match Index](https://throughlinecr.ai/index). To score them yourself, the [full message match guide](https://throughlinecr.ai/academy/message-match-guide) has the points, worked examples and an order to fix things in.
 
 ## How these were scored
 

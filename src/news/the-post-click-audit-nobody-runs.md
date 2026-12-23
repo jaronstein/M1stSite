@@ -77,7 +77,7 @@ And measure it for real, with live traffic, not your own judgment. A scorecard i
 
 Do it by hand first, on a handful of ads, so the pattern becomes real to you. Pull your five highest-spend ads. For each, open the landing page it points to, and on a sticky note [write the seven components in order](https://throughlinecr.ai/academy/audit-message-match-by-hand). Mark each one: **delivered well / present but weak / missing.** Be strict: "weak" and "missing" are where you're losing money.
 
-You'll find your worst problems are almost never at the bottom of the list. They're at the top: the promise the ad led with, missing from the page the visitor paid you to see.
+You'll find your worst problems are almost never at the bottom of the list. They're at the top: the promise the ad led with, missing from the page the visitor paid you to see. For what that looks like on real ads, with the scores, see the [full message match guide](https://throughlinecr.ai/academy/message-match-guide).
 
 ---
 
