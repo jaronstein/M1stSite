@@ -46,6 +46,17 @@ const cases = [
   ["https://mobile1st.com/video-sitemap.xml", {}, { status: 301, location: "https://throughlinecr.ai/video-sitemap.xml" }],
   ["https://mobile1st.com/llms-full.txt", {}, { status: 301, location: "https://throughlinecr.ai/llms-full.txt" }],
   ["https://www.mobile1st.com/news/x/", {}, { status: 301, location: "https://throughlinecr.ai/news/x/" }],
+  // mobile1st.com, pages from the old sites
+  ["https://mobile1st.com/news/hierarchy-of-insights", {}, { status: 301, location: "https://throughlinecr.ai/news/the-hierarchy-of-e-commerce-insights/" }],
+  ["https://mobile1st.com/news/b2b-segmentation-f8lc4", {}, { status: 301, location: "https://throughlinecr.ai/news/most-valuable-customers/" }],
+  ["https://mobile1st.com/blog", {}, { status: 301, location: "https://throughlinecr.ai/news/" }],
+  ["https://mobile1st.com/blog/page/10/", {}, { status: 301, location: "https://throughlinecr.ai/news/" }],
+  ["https://mobile1st.com/8-tips-to-improve-your-mobile-optimization/?ref=x", {}, { status: 301, location: "https://throughlinecr.ai/academy/phone-buy-box-checklist?ref=x" }],
+  ["https://mobile1st.com/user-research/", {}, { status: 301, location: "https://throughlinecr.ai/news/how-to-run-a-user-research-study/" }],
+  ["https://mobile1st.com/podcast/about", {}, { status: 301, location: "https://throughlinecr.ai/podcast/" }],
+  ["https://mobile1st.com/about-us", {}, { status: 301, location: "https://mobile1st.com/about/" }],
+  ["https://mobile1st.com/products?a=1", {}, { status: 301, location: "https://mobile1st.com/?a=1#products" }],
+  ["https://mobile1st.com/blog/", { flag: "0" }, { status: 200, body: "asset:/blog/" }],
   // mobile1st.com pages that stay
   ["https://mobile1st.com/", {}, { status: 200, body: "asset:/" }],
   ["https://mobile1st.com/about/", {}, { status: 200, body: "asset:/about/" }],
@@ -70,7 +81,9 @@ const cases = [
   ["https://throughlinecr.ai/news/b2b-segmentation-f8lc4/?a=1", {}, { status: 301, location: "https://throughlinecr.ai/news/most-valuable-customers/?a=1" }],
   ["https://throughlinecr.ai/img/missing.png", {}, { status: 200, body: "origin:/img/missing.png" }],
   ["https://throughlinecr.ai/news/missing/", {}, { status: 404 }],
+  ["https://throughlinecr.ai/podcast/subscribe", {}, { status: 301, location: "https://throughlinecr.ai/podcast/" }],
   // throughlinecr.ai: anything else goes to the app
+  ["https://throughlinecr.ai/blog/", {}, { status: 200, body: "origin:/blog/" }],
   ["https://throughlinecr.ai/newsletter", {}, { status: 200, body: "origin:/newsletter" }],
   ["https://throughlinecr.ai/", {}, { status: 200, body: "origin:/" }],
   ["https://throughlinecr.ai/report", {}, { status: 200, body: "origin:/report" }],

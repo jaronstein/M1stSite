@@ -5,3 +5,29 @@
 /news/the-smartest-online-businesses-still-rely-on-human-insight-kg7ml/          /news/talk-to-customers/                                                         301
 /news/the-smartest-online-businesses-still-rely-on-human-insight-kg7ml-hmyep/    /news/customers-one-thing/                                                       301
 /news/the-smartest-online-businesses-still-rely-on-human-insight-kg7ml-hmyep-lkyaf/  /news/header-too-big/                                                        301
+
+# Pages from the old Mobile1st sites. worker.js answers these with or without the trailing slash.
+/news/hierarchy-of-insights/ /news/the-hierarchy-of-e-commerce-insights/ 301
+/podcast/about/ /podcast/ 301
+/podcast/subscribe/ /podcast/ 301
+/checkintocheckout https://throughlinecr.ai/podcast/ 301
+/user-research https://throughlinecr.ai/news/how-to-run-a-user-research-study/ 301
+/about-us https://mobile1st.com/about/ 301
+/products https://mobile1st.com/#products 301
+/blog/ https://throughlinecr.ai/news/ 301
+/blog/page/2/ https://throughlinecr.ai/news/ 301
+/blog/page/3/ https://throughlinecr.ai/news/ 301
+/blog/page/4/ https://throughlinecr.ai/news/ 301
+/blog/page/5/ https://throughlinecr.ai/news/ 301
+/blog/page/6/ https://throughlinecr.ai/news/ 301
+/blog/page/7/ https://throughlinecr.ai/news/ 301
+/blog/page/8/ https://throughlinecr.ai/news/ 301
+/blog/page/9/ https://throughlinecr.ai/news/ 301
+/blog/page/10/ https://throughlinecr.ai/news/ 301
+/mobile-conversion-rate-optimization-practical-tactics-for-2018/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/mobile-conversion-rate-optimization-learn-why-when-and-how/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/mobile1sts-tips-for-mobile-conversion-rate-optimization/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/8-tips-to-improve-your-mobile-optimization/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/top-7-ways-improve-mobile-revenue-2017/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/mobile-optimization-7-brutal-reasons-people-arent-buying-on-mobile-and-some-quick-fixes/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301
+/ready-for-mobile-cro-marketings-new-optimization-science/ https://throughlinecr.ai/academy/phone-buy-box-checklist 301

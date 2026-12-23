@@ -184,6 +184,7 @@ The `.eleventy.js` file defines:
 ```
 /news/old-slug/ /news/new-slug/ 301
 ```
+A target that starts with `/` is a path on throughlinecr.ai. For a page on mobile1st.com, or for an old address outside the moved sections, write the full URL. `worker.js` matches each old address with or without its trailing slash. Only redirect an old address to a page on the same subject; leave it as a 404 when there isn't one.
 
 ## Third-Party Integrations
 
