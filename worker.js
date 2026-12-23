@@ -71,38 +71,91 @@ function redirect(location) {
   return new Response(null, { status: 301, headers: { Location: location } });
 }
 
-export default {
-  async fetch(request, env) {
+// Ahrefs Bot Analytics: which news and podcast pages search engines and AI crawlers read.
+// Only a crawler's visit to a moved page on throughlinecr.ai is sent, after the page has been
+// answered, with no query and no referrer. Nothing is sent until the AHREFS_BOT_KEY secret is
+// set. The app's own pages have the same reporting in their own Worker, not here.
+const CRAWLER_ENDPOINT = "https://analytics.ahrefs.com/api/cf_worker";
+// "bot" covers most crawlers; Cubot is a phone maker named in ordinary browser user agents.
+const CRAWLER_UA = /(?<!cu)bot|crawl|spider|slurp|archiver|GoogleOther|Google-|ChatGPT-User|Claude-User|Claude-Web|Perplexity-User|MistralAI-User|DuckAssist|cohere-ai|facebookexternalhit|meta-external|Bytespider|BingPreview/i;
+
+async function reportCrawler(request, response, key) {
+  try {
     const url = new URL(request.url);
-    const path = url.pathname;
-    const readOnly = request.method === "GET" || request.method === "HEAD";
-
-    if (THROUGHLINE_HOSTS.has(url.hostname)) {
-      if (isMoved(path) || isStatic(path)) {
-        const slug = readOnly && oldSlug(path);
-        if (slug) return redirect(targetUrl(slug, url.search));
-        const res = await env.ASSETS.fetch(request);
-        // A static path the build doesn't have may still be the app's: let it answer.
-        if (res.status === 404 && isStatic(path)) return fetch(request);
-        return res;
-      }
-      return fetch(request); // the app (Railway) owns the rest of throughlinecr.ai
+    const ua = request.headers.get("user-agent") || "";
+    const isCrawler = CRAWLER_UA.test(ua) || request.headers.has("signature-agent");
+    if (!key || !isCrawler || !THROUGHLINE_HOSTS.has(url.hostname) || !isMoved(url.pathname)) return;
+    const payload = {
+      n: "serverpageview",
+      u: url.origin + url.pathname,
+      ip: request.headers.get("cf-connecting-ip") || "",
+      ua,
+      ct: response.headers.get("content-type") || "",
+      m: request.method,
+      s: response.status,
+      k: key,
+      r: "",
+    };
+    const signed = {};
+    for (const name of ["signature", "signature-input", "signature-agent"]) {
+      const value = request.headers.get(name);
+      if (value) signed[name] = value;
     }
-
-    if (path === "/api/quiz-lead") {
-      if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
-      return handleQuizLead(request, env);
+    if (Object.keys(signed).length) payload.hs = signed;
+    const location = response.headers.get("location");
+    if (location) {
+      const to = new URL(location, url);
+      payload.rhs = { location: to.origin + to.pathname };
     }
+    const res = await fetch(CRAWLER_ENDPOINT, {
+      method: "POST",
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!res.ok) console.error("crawler report refused:", res.status);
+  } catch (err) {
+    console.error("crawler report failed:", err.message);
+  }
+}
 
-    if (readOnly && env.MOVE_REDIRECTS === "1") {
-      const slug = oldSlug(path);
-      if (slug) return redirect(targetUrl(slug, url.search));
-      if (isMoved(path)) return redirect(CANONICAL + path + url.search);
-    }
-
-    return env.ASSETS.fetch(request);
+export default {
+  async fetch(request, env, ctx) {
+    const response = await answer(request, env);
+    ctx.waitUntil(reportCrawler(request, response, env.AHREFS_BOT_KEY));
+    return response;
   },
 };
+
+async function answer(request, env) {
+  const url = new URL(request.url);
+  const path = url.pathname;
+  const readOnly = request.method === "GET" || request.method === "HEAD";
+
+  if (THROUGHLINE_HOSTS.has(url.hostname)) {
+    if (isMoved(path) || isStatic(path)) {
+      const slug = readOnly && oldSlug(path);
+      if (slug) return redirect(targetUrl(slug, url.search));
+      const res = await env.ASSETS.fetch(request);
+      // A static path the build doesn't have may still be the app's: let it answer.
+      if (res.status === 404 && isStatic(path)) return fetch(request);
+      return res;
+    }
+    return fetch(request); // the app (Railway) owns the rest of throughlinecr.ai
+  }
+
+  if (path === "/api/quiz-lead") {
+    if (request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+    return handleQuizLead(request, env);
+  }
+
+  if (readOnly && env.MOVE_REDIRECTS === "1") {
+    const slug = oldSlug(path);
+    if (slug) return redirect(targetUrl(slug, url.search));
+    if (isMoved(path)) return redirect(CANONICAL + path + url.search);
+  }
+
+  return env.ASSETS.fetch(request);
+}
 
 async function handleQuizLead(request, env) {
   if (!env.BUTTONDOWN_API_KEY) {
