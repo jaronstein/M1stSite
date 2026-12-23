@@ -47,7 +47,7 @@ A brand's index score is the average across its scored ads. Each brand's page on
 
 ## What we found
 
-**The spread is enormous.** Quince leads at **85**. Fabletics sits at **37**. The median is 64. Six brands, including household names like Rothy's, OLIPOP, and Fabletics, scored below 50. Great advertising and great message match are clearly different skills.
+**The spread is enormous.** Quince leads at **85**. Fabletics sits at **37**. The median is 64. Six brands, including household names like Rothy's, OLIPOP, and Fabletics, scored below 50. Great advertising and great message match are clearly different skills. (For the latest numbers across all 109 scored ads, see our [landing page statistics](/news/landing-page-statistics/).)
 
 **The thing brands do best: the button.** CTA continuity scored **92%** across every ad we graded. If the ad says "Shop now," the page almost always lets you shop. The mechanical part of the funnel is solved.
 

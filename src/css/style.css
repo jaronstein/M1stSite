@@ -1166,6 +1166,17 @@ p  { font-size: 1.05rem; line-height: 1.75; }
   border-bottom: 1px solid var(--mint-dark);
   vertical-align: top;
 }
+.post-body pre {
+  background: var(--mint);
+  border: 1px solid var(--mint-dark);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  margin: 1.5rem 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 /* On a phone a table whose min-content width exceeds the column was being
    clipped, not scrolled — the last column simply vanished. display:block lets
    the row group overflow the box so it can scroll instead. */
@@ -1254,6 +1265,8 @@ p  { font-size: 1.05rem; line-height: 1.75; }
   padding: 1.25rem 1.5rem;
   margin: 1.5rem 0;
 }
+.mm-stat-row--even { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+@media (max-width: 600px) { .mm-stat-row--even { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .mm-stat-row__num { font-size: 1.9rem; font-weight: 700; color: var(--forest); line-height: 1.1; }
 .mm-stat-row__lbl { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.25rem; }
 
