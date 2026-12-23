@@ -13,8 +13,9 @@
 //     anything else that matches a route pattern by accident (throughlinecr.ai/news*
 //     also matches /newsletter) is passed on to the origin, never answered with a 404.
 //
-// Old Squarespace slugs in src/_redirects are resolved here first, so a redirect
-// from mobile1st.com goes straight to the final throughlinecr.ai URL in one hop.
+// Old slugs in src/_redirects (Squarespace, and the WordPress blog before it) are
+// resolved here first, so a redirect from mobile1st.com goes straight to the final
+// URL in one hop.
 
 import redirectsText from "./src/_redirects";
 
@@ -42,6 +43,18 @@ export function parseRedirects(text) {
 
 const SLUGS = parseRedirects(redirectsText);
 
+// The src/_redirects target for a path, with or without its trailing slash.
+function oldSlug(path) {
+  return SLUGS.get(path) || SLUGS.get(path.endsWith("/") ? path.slice(0, -1) : path + "/");
+}
+
+// A target is a throughlinecr.ai path, or a full URL. The visitor's query is kept.
+function targetUrl(target, search) {
+  const url = new URL(target, CANONICAL);
+  url.search = search;
+  return url.href;
+}
+
 function under(path, prefixes) {
   return prefixes.some((p) => path === p || path.startsWith(p + "/"));
 }
@@ -66,8 +79,8 @@ export default {
 
     if (THROUGHLINE_HOSTS.has(url.hostname)) {
       if (isMoved(path) || isStatic(path)) {
-        const slug = readOnly && SLUGS.get(path);
-        if (slug) return redirect(CANONICAL + slug + url.search);
+        const slug = readOnly && oldSlug(path);
+        if (slug) return redirect(targetUrl(slug, url.search));
         const res = await env.ASSETS.fetch(request);
         // A static path the build doesn't have may still be the app's: let it answer.
         if (res.status === 404 && isStatic(path)) return fetch(request);
@@ -81,9 +94,10 @@ export default {
       return handleQuizLead(request, env);
     }
 
-    if (readOnly && env.MOVE_REDIRECTS === "1" && isMoved(path)) {
-      const target = SLUGS.get(path) || path;
-      return redirect(CANONICAL + target + url.search);
+    if (readOnly && env.MOVE_REDIRECTS === "1") {
+      const slug = oldSlug(path);
+      if (slug) return redirect(targetUrl(slug, url.search));
+      if (isMoved(path)) return redirect(CANONICAL + path + url.search);
     }
 
     return env.ASSETS.fetch(request);
