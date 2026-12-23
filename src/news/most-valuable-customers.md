@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "Your Most Valuable E-Commerce Customers Are Not Who You Think They Are"
 date: 2025-11-13
 author: Justin Aronstein
-description: "Customer File SegmentationEmail me your customer file."
+description: "The customers with the highest lifetime value are often businesses. How to find them in your order history, and how to serve them without a B2B portal."
 podcast_episode_id: 2165291
 inline_cta: bi
 ---

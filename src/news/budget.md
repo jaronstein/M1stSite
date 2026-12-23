@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "How to steal budget for an experimentation program(me) and look like a genius"
 date: 2026-01-29
 author: Justin Aronstein
-description: "I love words that are spelled differently in British English and American English."
+description: "You may already have the budget for on-site experimentation: the share set aside to test new channels. The math on a $7 million store, and how to defend it."
 podcast_episode_id: 2340578
 inline_cta: experimentation
 ---

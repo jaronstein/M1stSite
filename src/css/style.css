@@ -2833,6 +2833,33 @@ p  { font-size: 1.05rem; line-height: 1.75; }
   .podcast-listen-on { flex-direction: column; align-items: flex-start; }
 }
 
+/* Previous / next episode */
+.episode-nav {
+  max-width: 720px;
+  margin: 2rem auto 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.episode-nav__link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+.episode-nav__link:hover { border-color: var(--accent); background: var(--mint); }
+.episode-nav__link--next { grid-column: 2; text-align: right; }
+.episode-nav__label { font-size: 0.82rem; color: var(--text-muted); }
+.episode-nav__title { font-size: 0.95rem; font-weight: 600; color: var(--forest); line-height: 1.35; }
+@media (max-width: 600px) {
+  .episode-nav { grid-template-columns: 1fr; }
+  .episode-nav__link--next { grid-column: 1; text-align: left; }
+}
+
 /* ============================================================
    THROUGHLINE (2026-11-12): mobile1st.com is now Throughline.
    - .m1-move-banner: the line across the top of every mobile1st.com page.

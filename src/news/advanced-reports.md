@@ -23,7 +23,7 @@ $$View to Buy Rate = \frac{Unique Purchases}{Unique Product Views}$$
 
 Look, if you have a product getting 10,000 hits a month but only 50 people are buying it, your marketing team isn't the problem. The page is. You’re paying for a crowd to enter the store, but when they get to the shelf, something is turning them off—maybe the photos look like they were taken on a flip phone, or the "Add to Cart" button is playing hide-and-seek.
 
-As we’ve argued before, [The View to Buy Report is the one report that will save your BFCM week](/news/view-to-buy) because it tells you exactly where your ad spend is being set on fire. If a product has a low View to Buy rate, stop throwing money at it. Fix the page first, then turn the tap back on.
+As we’ve argued before, [The View to Buy Report is the one report that will save your BFCM week](/news/view-to-buy/) because it tells you exactly where your ad spend is being set on fire. If a product has a low View to Buy rate, stop throwing money at it. Fix the page first, then turn the tap back on.
 
 ### 2. Product Contribution Margin (The "True Profit" Report)
 If I could have any superpower, it wouldn’t be flying; it would be omniscience. I want to see the hidden mechanics of why a business actually works. In e-commerce, that "ultimate truth" is [product-level profitability.](/news/profitability-model/)

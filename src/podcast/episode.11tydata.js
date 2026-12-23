@@ -11,7 +11,7 @@ module.exports = {
     description: (data) => {
       const ep = data.episode;
       if (!ep) return '';
-      return ep.plainDescription || ep.title;
+      return ep.metaDescription;
     },
     og_image: (data) => {
       const ep = data.episode;

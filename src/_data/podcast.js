@@ -67,6 +67,17 @@ function decodeEntities(text) {
     .replace(/&amp;/g, '&');
 }
 
+// Search results show about 155 characters, and some show notes run past 3,000.
+// Keeps whole sentences where they fit, otherwise cuts at a word.
+function toMetaDescription(text, max = 155) {
+  const plain = text.replace(/<[^>]+>/g, ' ').replace(/[\u2060\u200b\ufeff]+/g, '').replace(/\s+/g, ' ').trim();
+  if (plain.length <= max) return plain;
+  const head = plain.slice(0, max + 1);
+  const sentence = head.match(/^.*[.!?](?=\s)/);
+  if (sentence && sentence[0].length >= 80) return sentence[0];
+  return head.slice(0, max - 2).replace(/\s+\S*$/, '').replace(/[\s,;:.\-–—]+$/, '') + '...';
+}
+
 // Show notes sometimes link a bare domain (href="Mobile1st.com"). A browser reads
 // that as a path on this site, which 404s, so give it a scheme.
 function fixSchemelessLinks(html) {
@@ -191,6 +202,7 @@ module.exports = async function () {
           readableDate: toReadableDate(pubDateStr),
           description,
           plainDescription,
+          metaDescription: toMetaDescription(plainDescription || title),
           image,
           castosEpisodeId,
         };
@@ -205,6 +217,14 @@ module.exports = async function () {
         ep.image = await optimizeImage(ep.image, ep.slug);
       }
     }));
+
+    // The feed is newest first. Each episode links to its neighbors, so every one is
+    // linked from another episode and not only from /podcast/.
+    episodes.forEach((ep, i) => {
+      const link = (other) => other && { slug: other.slug, title: other.title };
+      ep.next = link(episodes[i - 1]);
+      ep.previous = link(episodes[i + 1]);
+    });
 
     // Group episodes by season, newest season first
     const seasonMap = {};

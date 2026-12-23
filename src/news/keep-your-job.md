@@ -3,7 +3,7 @@ layout: layouts/article.njk
 title: "How to Keep Your E-Com Director Job (And Maybe Get Promoted) in 2026"
 date: 2026-01-14
 author: Justin Aronstein
-description: "Here we are in 2026, and the game has changed again."
+description: "Eight things an e-commerce director should master in 2026: profitability over ROAS, testing the site, using AI around a busy dev team, and when to go home."
 podcast_episode_id: 2321990
 inline_cta: bi
 ---
