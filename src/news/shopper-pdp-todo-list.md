@@ -96,7 +96,7 @@ So they add to cart.
 ### So how do you improve your site?
 Knowing these seven tasks is the easy part. Figuring out which ones your PDP fails at is harder.
 
-You may be able to make some quick changes, but first you need [insights to prioritize what matters.](/news/the-hierarchy-of-e-commerce-insights) Start by talking to your customers to learn what they actually care about and how they make decisions.
+You may be able to make some quick changes, but first you need [insights to prioritize what matters.](/news/the-hierarchy-of-e-commerce-insights) Then [score each test idea](/news/how-to-prioritize-experiments/) before you build it. Start by talking to your customers to learn what they actually care about and how they make decisions.
 
 Once you’ve got a list of potential improvements, priotize by impact ot revenue, and run experiments. Some ideas will lift revenue. Others will quietly break things.
 

@@ -135,7 +135,7 @@ Take everything (your audit results, your behavior insights, your GA4 data, your
 
 You'll get a ranked list of experiments, each with a hypothesis and a rationale.
 
-This is not a gut-feel list. This is evidence-backed prioritization. Every experiment on the list exists because multiple data sources pointed to the same problem.
+This is not a gut-feel list. This is evidence-backed prioritization. Every experiment on the list exists because multiple data sources pointed to the same problem. If you want to check the ranking by hand, use our [scoring template for prioritizing experiments](/news/how-to-prioritize-experiments/).
 
 That's the difference between optimization theater and a real program.
 
