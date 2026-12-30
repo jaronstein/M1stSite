@@ -7,11 +7,11 @@ description: "Since Meta's Andromeda update, the advice is to ship genuinely dif
 og_image: https://throughlinecr.ai/img/video-andromeda-explained.jpg
 # The video shows at the top of the article once youtube_id is set (the 11 characters after watch?v=).
 video:
-  youtube_id: ""
+  youtube_id: "mRgE0W4XdAw"
   title: "Meta Andromeda Explained: You're Sending 10 Ads to 1 Page"
   description: "How Meta Andromeda picks which ad each person sees, what happens when ten different ads all land on one page, and which page to fix first."
   thumbnail: https://throughlinecr.ai/img/video-andromeda-explained.jpg
-  uploaded: "2026-12-30"
+  uploaded: "2026-12-29"
   seconds: 294
 ---
 
