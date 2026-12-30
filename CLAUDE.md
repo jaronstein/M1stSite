@@ -103,6 +103,7 @@ Article body starts here...
 - `podcast_episode_id` — numeric Castos episode ID. Embeds a Castos audio player at the top of the article.
 - `inline_cta` — shows a contextual CTA inside the article body. Valid values: `offer`, `personalization`, `discovery`, `zero-party`, `experimentation`, `bi`
 - `og_image` — custom Open Graph image URL. Falls back to `https://mobile1st.com/img/og-default.png`
+- `video` — a YouTube video at the top of the article (`youtube_id`, `title`, `description`, `thumbnail`, `uploaded`, `seconds`), plus its `VideoObject` data and video sitemap entry. Nothing shows while `youtube_id` is empty. Example: `andromeda-ten-concepts-one-landing-page.md`
 - `linkedin_post_url` — adds a "Continue the conversation on LinkedIn" bar below the headline
 - `linkedin_cta` — custom text for the LinkedIn bar (defaults to "Have a take on this?")
 - `show_end_cta` — set to `false` to hide the end-of-article CTA block

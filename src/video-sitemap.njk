@@ -21,4 +21,21 @@ eleventyExcludeFromCollections: true
   </url>
   {%- endif %}
   {%- endfor %}
+  {%- for post in collections.posts %}
+  {%- set v = post.data.video %}
+  {%- if v and v.youtube_id %}
+  <url>
+    <loc>https://throughlinecr.ai{{ post.url }}</loc>
+    <video:video>
+      <video:thumbnail_loc>{{ v.thumbnail }}</video:thumbnail_loc>
+      <video:title>{{ v.title | escape }}</video:title>
+      <video:description>{{ v.description | escape }}</video:description>
+      <video:player_loc>https://www.youtube.com/embed/{{ v.youtube_id }}</video:player_loc>
+      <video:duration>{{ v.seconds }}</video:duration>
+      <video:publication_date>{{ v.uploaded }}</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  {%- endif %}
+  {%- endfor %}
 </urlset>
