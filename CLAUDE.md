@@ -57,6 +57,7 @@ Mobile1st is now ThroughlineCR™. This one build serves two hosts through `work
 | Images | `src/img/` |
 | Podcast RSS parser | `src/_data/podcast.js` |
 | Podcast transcripts | `src/_data/transcripts/*.html` |
+| YouTube video on an episode page | `src/_data/podcastVideos.json` |
 | Podcast listing page | `src/podcast/index.njk` |
 | Podcast episode page generator | `src/podcast/episode.njk` |
 | Quiz page | `src/quiz/index.njk` |
@@ -125,6 +126,11 @@ Podcast episodes are auto-generated at build time from the Castos RSS feed. No m
 - Displayed on the episode page if a matching transcript file exists
 - To add a transcript: save an HTML file as `src/_data/transcripts/{episode-slug}.html`
 - The one-time import script at `scripts/import-transcripts.js` can bulk-fetch transcripts from Castos episode pages
+
+### YouTube videos
+- `src/_data/podcastVideos.json` maps an episode slug to its YouTube video ID (the 11 characters after `watch?v=`)
+- An episode listed there plays the YouTube video at the top of its page, and its `VideoObject` data and video sitemap entry include the player
+- An episode that isn't listed plays the Castos file. After a new episode is on YouTube, add its line
 
 ### Adding episodes
 New episodes appear automatically when Castos publishes them and the site rebuilds. The weekly GitHub Actions workflow handles this. For an immediate update, push any commit to `main` or run the workflow manually.
