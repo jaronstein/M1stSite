@@ -14,6 +14,7 @@ eleventyExcludeFromCollections: true
       <video:title>{{ ep.title | escape }}</video:title>
       <video:description>{{ ep.plainDescription | escape }}</video:description>
       <video:content_loc>{{ ep.audioUrl }}</video:content_loc>
+      {% if podcastVideos[ep.slug] %}<video:player_loc>https://www.youtube.com/embed/{{ podcastVideos[ep.slug] }}</video:player_loc>{% endif %}
       <video:publication_date>{{ ep.date }}</video:publication_date>
       {% if ep.duration %}<video:duration>{{ ep.duration | durationToSeconds }}</video:duration>{% endif %}
       <video:family_friendly>yes</video:family_friendly>

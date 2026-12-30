@@ -2,6 +2,9 @@
 layout: base.njk
 ---
 
+{# The episode on YouTube, from src/_data/podcastVideos.json. Without one, the page plays the Castos file. #}
+{% set youtubeId = podcastVideos[episode.slug] %}
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -43,6 +46,7 @@ layout: base.njk
   "description": {{ episode.plainDescription | dump | safe }},
   "thumbnailUrl": {{ episode.ogImage | dump | safe }},
   "uploadDate": "{{ episode.date }}",
+  {% if youtubeId %}"embedUrl": "https://www.youtube.com/embed/{{ youtubeId }}",{% endif %}
   "contentUrl": {{ episode.audioUrl | dump | safe }},
   "publisher": {
     "@type": "Organization",
@@ -58,7 +62,13 @@ layout: base.njk
 <div class="podcast-episode-page">
 
   <!-- Video player: full-width, above the fold -->
-  {% if episode.audioType === "video/mp4" and episode.audioUrl %}
+  {% if youtubeId %}
+  <div class="podcast-hero-player">
+    <div class="podcast-hero-player__inner">
+      <iframe class="podcast-video" src="https://www.youtube.com/embed/{{ youtubeId }}" title="{{ episode.title }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+  {% elif episode.audioType === "video/mp4" and episode.audioUrl %}
   <div class="podcast-hero-player">
     <div class="podcast-hero-player__inner">
       <video
@@ -94,7 +104,7 @@ layout: base.njk
     </div>
 
     <!-- Fallback players for non-video episodes -->
-    {% if episode.audioType !== "video/mp4" %}
+    {% if not youtubeId and episode.audioType !== "video/mp4" %}
       {% if episode.castosEpisodeId %}
       <div class="podcast-player">
         <iframe
