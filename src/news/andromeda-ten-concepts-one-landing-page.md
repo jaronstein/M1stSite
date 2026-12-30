@@ -4,7 +4,15 @@ title: "Andromeda Wants Ten Different Ads. You're Sending All Ten to One Page."
 date: 2026-12-03
 author: Justin Aronstein
 description: "Since Meta's Andromeda update, the advice is to ship genuinely different creative concepts so Meta can find a different buyer for each. Follow that logic one more step and it lands on your landing page."
-# TODO(hero image): no header image yet. Add /img/blog-header-andromeda-one-page.png and an og_image line before publishing.
+og_image: https://throughlinecr.ai/img/video-andromeda-explained.jpg
+# The video shows at the top of the article once youtube_id is set (the 11 characters after watch?v=).
+video:
+  youtube_id: ""
+  title: "Meta Andromeda Explained: You're Sending 10 Ads to 1 Page"
+  description: "How Meta Andromeda picks which ad each person sees, what happens when ten different ads all land on one page, and which page to fix first."
+  thumbnail: https://throughlinecr.ai/img/video-andromeda-explained.jpg
+  uploaded: "2026-12-30"
+  seconds: 294
 ---
 
 Your agency has a new slide. It says Andromeda changed everything, creative is the new targeting, and you need more concepts. Really different ones. A founder video, a problem-and-fix static, a review montage, the price angle, the gift angle.

@@ -26,6 +26,21 @@ layout: base.njk
 }
 </script>
 
+{% if video and video.youtube_id %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": {{ video.title | dump | safe }},
+  "description": {{ video.description | dump | safe }},
+  "thumbnailUrl": {{ video.thumbnail | dump | safe }},
+  "uploadDate": "{{ video.uploaded }}",
+  "duration": "PT{{ video.seconds }}S",
+  "embedUrl": "https://www.youtube.com/embed/{{ video.youtube_id }}"
+}
+</script>
+{% endif %}
+
 <article class="post-page">
 
   <div class="container">
@@ -39,6 +54,12 @@ layout: base.njk
       <h1 class="post-title">{{ title }}</h1>
       {% if description %}<p class="post-excerpt">{{ description }}</p>{% endif %}
     </div>
+
+    {% if video and video.youtube_id %}
+    <div class="post-video">
+      <iframe src="https://www.youtube.com/embed/{{ video.youtube_id }}" title="{{ video.title }}" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    {% endif %}
 
     {% if podcast_episode_id %}
     <div class="post-podcast-player">

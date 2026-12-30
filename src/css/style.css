@@ -2939,3 +2939,7 @@ body.tl h1, body.tl h2, body.tl h3, body.tl h4 { font-weight: 600; letter-spacin
 @media (max-width: 600px) {
   .tl-hero h1 { font-size: clamp(2rem, 9.5vw, 2.6rem); overflow-wrap: break-word; }
 }
+
+/* A YouTube video at the top of an article (article.njk, front matter `video`) */
+.post-video { max-width: 720px; margin: 2.5rem auto; }
+.post-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius); }
