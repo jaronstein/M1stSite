@@ -90,27 +90,7 @@
 <body{% if tl %} class="tl"{% endif %}>
 
   {% if tl %}
-  <header class="site-header tl-header">
-    <div class="container">
-      <a class="tl-mark" href="https://throughlinecr.ai/" aria-label="Throughline CR by Mobile1st, home">
-        <span class="tl-mark__name" aria-hidden="true">Throughline<b>CR</b><sup>™</sup></span>
-        <span class="tl-mark__rule" aria-hidden="true"></span>
-        <span class="tl-mark__by" aria-hidden="true">BY MOBILE1ST</span>
-      </a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="site-nav">
-        <a href="https://throughlinecr.ai/how-it-works">How it works</a>
-        <a href="https://throughlinecr.ai/index">Message Match Index</a>
-        <a href="https://throughlinecr.ai/docs">Docs</a>
-        <a href="/news/">News</a>
-        <a href="/podcast/">Podcast</a>
-        <a href="https://throughlinecr.ai/login">Sign in</a>
-        <a href="https://throughlinecr.ai/report" class="nav-cta">Get my gap report</a>
-      </nav>
-    </div>
-  </header>
+  {% include "components/throughline-header.njk" %}
   {% else %}
   <a class="m1-move-banner" href="https://throughlinecr.ai/">Mobile1st is now ThroughlineCR™. Visit throughlinecr.ai →</a>
   <header class="site-header">
@@ -136,26 +116,7 @@
   </main>
 
   {% if tl %}
-  <footer class="site-footer tl-footer">
-    <div class="container">
-      <div class="tl-footer__row">
-        <span>Throughline CR by Mobile1st</span>
-        <nav aria-label="Footer">
-          <a href="https://throughlinecr.ai/signup">Sign up</a>
-          <a href="https://throughlinecr.ai/report">Free ad gap report</a>
-          <a href="https://throughlinecr.ai/how-it-works">How it works</a>
-          <a href="https://throughlinecr.ai/docs">Documentation</a>
-          <a href="https://throughlinecr.ai/index">Message Match Index</a>
-          <a href="/news/">News</a>
-          <a href="/podcast/">Podcast</a>
-          <a href="https://throughlinecr.ai/privacy">Privacy</a>
-          <a href="https://throughlinecr.ai/terms">Terms</a>
-          <a href="https://throughlinecr.ai/login">Sign in</a>
-        </nav>
-      </div>
-      <p class="tl-footer__copy">&copy; {{ "" | currentYear }} Mobile1st. All rights reserved.</p>
-    </div>
-  </footer>
+  {% include "components/throughline-footer.njk" %}
   {% else %}
   <footer class="site-footer">
     <div class="container">
