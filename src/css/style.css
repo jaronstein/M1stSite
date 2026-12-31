@@ -2900,6 +2900,9 @@ body.tl {
   --text-muted: #555B57;
   --mint-dark: #CFCBC4;
 }
+/* clip, not hidden: hidden makes the body a scroll box and the sticky header scrolls away. */
+body.tl { overflow-x: clip; }
+html:has(body.tl) { scroll-padding-top: 88px; }  /* in-page jumps land below the header */
 body.tl h1, body.tl h2, body.tl h3, body.tl h4 { font-weight: 600; letter-spacing: -0.02em; }
 /* Shared header and footer: a hand copy of the app's (facebook-app frontend/src/pages/Landing.css,
    the .lp-top / .lp-menu / .lp-foot / .sc rules, tokens as their values). Same class names on
