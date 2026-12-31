@@ -86,9 +86,12 @@ Take "below" seriously on a phone. At one apparel brand we work with, [about two
 
 ### What this looks like on a real ad
 
-We picked Caraway, the ceramic cookware brand, because they're good at this. They score higher than most brands in our [Message Match Index](https://throughlinecr.ai/index). On December 30, 2026, [this Meta ad](https://www.facebook.com/ads/library/?id=1221339857232139) was running in the US and sending people to their homepage.
+We picked Caraway, the ceramic cookware brand, because they're good at this. They score higher than most brands in our [Message Match Index](https://throughlinecr.ai/index). On December 30, 2026, this Meta ad was running in the US and sending people to their homepage.
 
-![A Meta ad for Caraway. The text says last call for holiday savings, up to 25% off before the sale ends. The headline says our biggest holiday savings end soon.](/img/cro-audit-caraway-ad.jpg)
+<p><picture>
+<source srcset="/img/cro-audit-caraway-ad.jpg" media="(prefers-reduced-motion: reduce)">
+<img src="/img/cro-audit-caraway-ad.gif" width="938" height="546" style="height:auto" alt="A Meta ad for Caraway, with a few seconds of its video showing hands washing a pan and a muffin tin. The text says last call for holiday savings, up to 25% off before the sale ends. The headline says our biggest holiday savings end soon.">
+</picture></p>
 
 We opened the homepage at phone size as a first-time visitor.
 
