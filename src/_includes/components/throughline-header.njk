@@ -1,0 +1,51 @@
+{#- The header of every throughlinecr.ai page this repo serves: a hand copy of the app's shared one
+    (facebook-app frontend/src/components/PublicHeader.tsx, styles in frontend/src/pages/Landing.css).
+    When that changes, change this, throughline-footer.njk and the "Shared header and footer" block in
+    style.css with it. The menus open and close in src/js/nav.js. -#}
+{%- set tlApp = "https://throughlinecr.ai" -%}
+{%- set tlPlatform = [["How it works", tlApp + "/product"], ["Features", tlApp + "/features"], ["Integrations", tlApp + "/integrations"], ["Compare", tlApp + "/compare"]] -%}
+{%- set tlTools = [["Ad gap report", tlApp + "/report"], ["Ad gap checker", tlApp + "/gap-checker"], ["Message Match Index", tlApp + "/index"]] -%}
+{%- set tlLearn = [["Documentation", tlApp + "/docs"], ["Academy", tlApp + "/academy"], ["News", "/news/"], ["Podcast", "/podcast/"]] -%}
+{%- set tlTop = [["Results", tlApp + "/results"], ["Pricing", tlApp + "/pricing"]] -%}
+{%- set tlStart = [["Book a demo", tlApp + "/book-a-demo"], ["Free trial", tlApp + "/signup"], ["Sign in", tlApp + "/login"]] -%}
+{%- macro group(links, heading) -%}
+<div>
+  {%- if heading %}<p class="lp-menu__head">{{ heading }}</p>{% endif -%}
+  {%- for l in links %}<a href="{{ l[1] }}">{{ l[0] }}</a>{% endfor -%}
+</div>
+{%- endmacro -%}
+{%- macro dropButton(id, label) -%}
+<button type="button" class="lp-link lp-drop__btn" aria-expanded="false" aria-controls="lp-drop-{{ id }}">{{ label }}<svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+{%- endmacro -%}
+  <header class="lp-top sc">
+    <a class="lp-mark" href="{{ tlApp }}/" aria-label="Throughline CR by Mobile1st, home">
+      <span class="lp-mark__name" aria-hidden="true">Throughline<b>CR</b><sup>™</sup></span>
+      <span class="lp-mark__rule" aria-hidden="true"></span>
+      <span class="lp-mark__by" aria-hidden="true">BY MOBILE1ST</span>
+    </a>
+    <nav class="lp-top__links" aria-label="Primary">
+      <div class="lp-drop" data-panel="platform">
+        {{ dropButton("platform", "Platform") }}
+        <div id="lp-drop-platform" class="lp-menu__list lp-drop__panel" hidden>{{ group(tlPlatform) }}</div>
+      </div>
+      {% for l in tlTop %}<a class="lp-link" href="{{ l[1] }}">{{ l[0] }}</a>{% endfor %}
+      <div class="lp-drop" data-panel="resources">
+        {{ dropButton("resources", "Resources") }}
+        <div id="lp-drop-resources" class="lp-menu__list lp-drop__panel" hidden>{{ group(tlTools, "Free tools") }}{{ group(tlLearn, "Learn") }}</div>
+      </div>
+      <div class="lp-top__actions">
+        <a class="lp-link" href="{{ tlApp }}/login">Sign in</a>
+        <a class="lp-btn lp-btn--line lp-top__signup" href="{{ tlApp }}/signup">Free trial</a>
+        <a class="lp-btn" href="{{ tlApp }}/book-a-demo">Book a demo</a>
+      </div>
+    </nav>
+    <div class="lp-menu" data-panel="menu">
+      <button type="button" class="lp-menu__btn" aria-expanded="false" aria-controls="lp-menu-list">
+        <span class="lp-menu__word">Menu</span>
+        <svg class="lp-menu__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      </button>
+      <nav id="lp-menu-list" class="lp-menu__list" aria-label="Menu" hidden>
+        {{ group(tlTop) }}{{ group(tlPlatform, "Platform") }}{{ group(tlTools, "Free tools") }}{{ group(tlLearn, "Learn") }}{{ group(tlStart) }}
+      </nav>
+    </div>
+  </header>

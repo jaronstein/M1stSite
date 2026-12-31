@@ -1,0 +1,24 @@
+{#- The footer of every throughlinecr.ai page this repo serves: a hand copy of the app's shared one
+    (facebook-app frontend/src/components/PublicFooter.tsx). Keep the two in step; see throughline-header.njk. -#}
+{%- set tlApp = "https://throughlinecr.ai" -%}
+{%- set tlColumns = [
+  ["Get started", [["Sign up", tlApp + "/signup"], ["Free ad gap report", tlApp + "/report"], ["Free ad gap checker", tlApp + "/gap-checker"], ["Sign in", tlApp + "/login"]]],
+  ["Product", [["Features", tlApp + "/features"], ["How it works", tlApp + "/product"], ["Results", tlApp + "/results"], ["Pricing", tlApp + "/pricing"], ["Integrations", tlApp + "/integrations"], ["Compare", tlApp + "/compare"], ["Landing page personalization", tlApp + "/landing-page-personalization"]]],
+  ["Learn", [["Documentation", tlApp + "/docs"], ["Academy", tlApp + "/academy"], ["Answers", tlApp + "/answers"], ["Glossary", tlApp + "/glossary"], ["Message Match Index", tlApp + "/index"], ["News", "/news/"], ["Podcast", "/podcast/"]]],
+  ["Company", [["Careers", tlApp + "/careers"], ["Privacy", tlApp + "/privacy"], ["Terms", tlApp + "/terms"]]]
+] -%}
+  <footer class="lp-foot sc">
+    <span>Throughline CR by Mobile1st</span>
+    <nav aria-label="Footer">
+      {%- for col in tlColumns %}
+      <div>
+        <p class="lp-foot__head">{{ col[0] }}</p>
+        <ul aria-label="{{ col[0] }}">
+          {%- for l in col[1] %}
+          <li><a class="lp-link" href="{{ l[1] }}">{{ l[0] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </div>
+      {%- endfor %}
+    </nav>
+  </footer>

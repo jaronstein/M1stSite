@@ -17,6 +17,41 @@
   });
 })();
 
+// Throughline header menus (components/throughline-header.njk): one panel open at a time.
+// Same behaviour as the app's PublicHeader.tsx: Escape closes and returns to the button, a press
+// or a tab outside closes, choosing a link closes.
+(function () {
+  var panels = [].slice.call(document.querySelectorAll('.lp-top [data-panel]'));
+  var open = null;
+
+  function set(panel) {
+    open = panel;
+    panels.forEach(function (p) {
+      p.querySelector('button').setAttribute('aria-expanded', p === panel ? 'true' : 'false');
+      p.querySelector('.lp-menu__list').hidden = p !== panel;
+    });
+  }
+
+  panels.forEach(function (p) {
+    p.querySelector('button').addEventListener('click', function () { set(open === p ? null : p); });
+    p.querySelector('.lp-menu__list').addEventListener('click', function (e) {
+      if (e.target.closest('a')) set(null);
+    });
+  });
+
+  function onLeave(e) {
+    if (open && !open.contains(e.target)) set(null);
+  }
+  document.addEventListener('mousedown', onLeave);
+  document.addEventListener('focusin', onLeave);
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape' || !open) return;
+    var button = open.querySelector('button');
+    set(null);
+    button.focus();
+  });
+})();
+
 // Booking modal
 (function () {
   var modal = document.getElementById('booking-modal');
