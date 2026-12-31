@@ -3,96 +3,94 @@ layout: layouts/article.njk
 title: "How to Do an Ecommerce CRO Audit That Starts With the Ad (Free Checklist)"
 date: 2026-12-31
 author: Justin Aronstein
-description: "Most CRO audits start on your homepage. Your visitors started on a Meta ad, a Google result, a TikTok or an email. Here's how to audit your store in the order they see it, with a free checklist."
+description: "Audit your store in the order your customers see it, starting with the Meta ad, Google search, TikTok or email they clicked. Includes a free 50-point checklist."
 og_image: "https://throughlinecr.ai/img/blog-header-ecommerce-cro-audit.png"
 inline_cta: discovery
 ---
 
 ![Four visitors arrive at one landing page from a Meta ad, a Google search, a TikTok and an email, each with a different promise](/img/blog-header-ecommerce-cro-audit.png)
 
-An ecommerce CRO audit finds out why people visit your store and leave without buying. To do one, list where your paid clicks and email clicks come from, write down what each ad or email promised, open the page it leads to on a phone, and mark what's missing. Then check the product page, cart and checkout, and rank the fixes by money.
+An ecommerce CRO audit finds out why people visit your store and leave without buying. Start by listing where your paid and email clicks come from. Write down what each ad or email promised, then open the page it leads to on your phone and mark what's missing. After that, check the product page, cart and checkout, and fix whatever is costing you the most money.
 
-[**Download the free audit checklist (Excel, works in Google Sheets)**](/files/Ecommerce-CRO-Audit-Checklist.xlsx). It has the promise sheet, all 24 checks and a fix list that ranks itself.
+[Download the free 50-point checklist (Excel, works in Google Sheets)](/files/Ecommerce-CRO-Audit-Checklist.xlsx). It has a sheet for the ad promises, a sheet for the checks, and a fix list that ranks itself.
 
-The order is the part most audits get wrong. On December 30, 2026 we read seven of the guides and checklists that rank for this topic. Two had a single line about matching the page to the ad. None of the seven mentioned Meta, Google or TikTok ads by name, or told you to open the email somebody clicked.
+Before writing this we read seven of the CRO audit guides that rank on Google, on December 30, 2026. Two of them had one line about matching the page to the ad. None of them mentioned Meta, Google or TikTok ads by name, or told you to open the email your customer clicked. They all begin on your own site, usually the homepage or your analytics.
 
-They start on your homepage. Your visitor didn't. They started on a 26-second video, or a search for a specific size, or an email about a sale that ends tonight. If you audit the page without knowing that, you're grading an answer without reading the question.
+Your customer began somewhere else. Maybe they watched a 26-second video of someone frying an egg, or searched for a 12-inch skillet, or got your email about a sale ending tonight. You can't tell whether a page did its job until you know which of those it was supposed to follow.
 
 ## Step 1: List where your clicks come from
 
-Open GA4 and go to [Reports, Engagement, Landing page](https://support.google.com/analytics/answer/12931766). Add session source / medium as a second column. Now you can see which pages people land on, which channel sent them, and what each pair earned.
+In GA4, go to [Reports, Engagement, Landing page](https://support.google.com/analytics/answer/12931766) and add session source / medium as a second column. You'll see which pages people land on, which channel sent them, and what those sessions earned.
 
-Work out revenue per session for each pair by dividing revenue by sessions. A 2% conversion rate on the whole site tells you nothing. The same product page earning $3.10 a session from email and $0.60 from TikTok tells you where to look. (Those two numbers are made up. Yours won't be.)
+Divide revenue by sessions for each row. Say the same product page earns $3.10 a session from email and $0.60 from TikTok (I made those numbers up). Your sitewide conversion rate would never show you that.
 
-A gap between channels isn't proof of a bad page. Email clicks come from people who already know you. Compare each channel with itself: the same source on two different pages, or two ads that open the same page.
+Be careful comparing channels, though. Email clicks come from people who already know you, so email almost always looks better. It's fairer to compare one source on two different pages, or two ads that open the same page.
 
-Pick the ten pairs with the most sessions. That's your audit.
+Take the ten rows with the most sessions and audit those.
 
 ## Step 2: Write down what each click was promised
 
-Before you open a single page, fill in one row for every ad and email on your list. Write the main promise, the offer, the terms of the offer, the product shown, and the exact words it used.
-
-Each channel makes its promise in a different place, so you have to look in a different place.
+Do this before you open a single page, or you'll start grading from memory. Make one row for each ad and email. Record the main promise, the offer and its terms, the product shown, and any wording worth repeating on the page.
 
 | They came from | What they were promised | Where to find it |
 |---|---|---|
 | Meta | The image or first seconds of video, the headline, the offer | Ads Manager, sorted by spend for the last 7 days |
 | Google Search | Their own search, plus your ad's headline | Search terms report, Landing pages report |
 | Google Shopping | A photo, a title and a price | Your product feed |
-| TikTok | What a person said and showed on camera | TikTok Ads Manager. Watch it with the sound on |
+| TikTok | What a person said and showed on camera | TikTok Ads Manager, with the sound on |
 | Email | The subject line, the main image, the button they clicked | The sent email, on a phone |
 
-### Meta: audit the ad, not the campaign
+### Meta ads
 
-Take your top six ads by spend. Watch each one the way a shopper would, then write down what it promised. Six ads usually cover most of the money, and [the full pass takes about 30 minutes by hand](https://throughlinecr.ai/academy/audit-message-match-by-hand).
+Start with your top six ads by spend, which usually cover most of the money. Watch each one the way a shopper would and fill in its row. [The whole pass takes about 30 minutes by hand](https://throughlinecr.ai/academy/audit-message-match-by-hand).
 
-This is the channel where we have the most data. We scored [109 Meta ads from 23 brands](/news/landing-page-statistics/) against the pages they open. **46%** promised something the page left out or barely mentioned. The worst part was offer terms, such as the deadline or the minimum spend. Pages earned only 43% of those points.
+We scored [109 Meta ads from 23 brands](/news/landing-page-statistics/) against the pages they open. 46% of the ads promised something the page left out or barely mentioned. Pages did worst on offer terms, like the deadline or the minimum spend, where they earned 43% of the points. I'd check the terms first for that reason. A shopper who can't tell whether the deal applies to their order has to guess.
 
-So check the terms first. They're the detail that gets dropped, and the detail that decides whether the offer applies to the person reading.
+Then find out where the clicks really go. If you run product extensions, the grid of catalog products Meta adds under your ad, some shoppers never see your landing page. Across five accounts we looked at, [the grid took anywhere from 12% to more than half of link clicks](/news/half-your-meta-ad-clicks-dont-go-where-you-think/).
 
-### Google: the search is half the promise
+### Google ads
 
-A search visitor told you what they want before they ever saw your ad. Open the [search terms report](https://support.google.com/google-ads/answer/2472708) and put the actual search next to the page it opened. If someone typed "12 inch cast iron skillet" and landed on all cookware, you've handed the search back to them to do again.
+A search visitor told Google what they wanted before they saw your ad. Open the [search terms report](https://support.google.com/google-ads/answer/2472708) and put the actual search next to the page it opened. If they typed "12 inch cast iron skillet" and landed on all cookware, they have to search again on your site.
 
-The [Landing pages report](https://support.google.com/google-ads/answer/7543502) shows every page your ads send people to, sitelinks included. Performance Max needs a closer look. Its Final URL expansion [is on by default](https://support.google.com/google-ads/answer/14337539) and can swap the page you chose for another one on your site. You may be auditing a page your ads don't use.
+The [Landing pages report](https://support.google.com/google-ads/answer/7543502) lists every page your ads send people to, including sitelinks. Look hard at Performance Max here. A setting called Final URL expansion [is on by default](https://support.google.com/google-ads/answer/14337539), and it lets Google swap the page you chose for another page on your site. You could spend an afternoon auditing a page your ads don't use.
 
-Shopping is simpler. The shopper saw one photo, one title and one price, so the page should open on that exact variant at that price. Google [asks for the same thing](https://support.google.com/merchants/answer/4752265), and says a pop-up shouldn't cover the important details.
+Shopping ads are easier to check. The shopper saw one photo with a title and a price, so the page should open on that exact variant at that price. Google [requires that anyway](https://support.google.com/merchants/answer/4752265), and it says a pop-up shouldn't cover the important details.
 
-### TikTok: the page has to know about the video
+### TikTok ads
 
-A TikTok ad is usually a person showing you something. They used it, they poured something on it, they compared it to the one they had. Then the shopper taps and lands on a studio photo and a spec list, and the person is gone.
+Most TikTok ads are a person showing you something. They crack an egg into the pan, it slides right off, and you tap. Then you get a studio photo and a spec list, and nobody's cracking an egg.
 
-Write down the one thing the video proves. Then look for it on the page: the same demonstration, the same result, the same words. If the video's whole point is that eggs slide off the pan, a photo of eggs sliding off the pan belongs near the top.
+Write down the one thing the video proves and look for it near the top of the page. The easiest fix is usually to put a clip of the same video there.
 
-Tap the ad from inside the app on your own phone. You'll see what loads, what covers the screen, and whether you're signed out of everything. We haven't scored TikTok ads the way we've scored Meta ads, so treat this section as our method and not as a statistic.
+Tap the ad from inside the TikTok app on your own phone, too. You'll see how the page loads there and what covers the screen. I should say that we've scored Meta ads and client emails, and we haven't scored TikTok ads yet. This is how I'd audit one, and I don't have a statistic to back it up.
 
-### Email: open what you sent
+### Emails
 
-Email gets skipped because it already converts well. Converting well and keeping its promises are two different things. When we compared our clients' emails with the pages they link to, [about 40% of what the email said was nowhere on the page](/news/email-claims-missing-from-landing-page/).
+Email gets skipped because it already converts well. But when we compared our clients' emails with the pages they link to, [about 40% of what the email said was nowhere on the page](/news/email-claims-missing-from-landing-page/).
 
-One auto parts brand sent an email about the warning signs of a failing transmission cooler, with a lifetime warranty and 0% APR financing. The button opened a category page that mentioned none of it.
+One auto parts brand sent an email about the warning signs of a failing transmission cooler. It promised a lifetime warranty and 0% APR financing. The button opened a category page that mentioned none of it.
 
 ![The email promised warning signs, 0% APR financing and a lifetime warranty. The page it linked to was a plain category header.](/img/email-promise-vs-landing-page.jpg)
 
-Check two things that only apply to email. Does the discount code apply itself, or does the shopper have to go back and find it? And does your site greet them with a pop-up asking for the email address you just emailed?
+While you're in there, see whether the discount applies itself or the shopper has to go back and dig out a code. And see whether your site greets them with a pop-up asking for the email address you just emailed.
 
 ## Step 3: Open the page the way they did
 
-Use a phone and a private tab. Open the ad's real link, with all its tracking parameters. Don't type the address in. Then go down your row and mark each promise:
+Use your phone and a private tab. Open the ad's real link with all its tracking tags, because typing in the address can show you a different page. Then go across the row and mark each promise:
 
-- **Yes:** it's on the first screen.
-- **Below:** it's on the page, but you had to scroll.
-- **No:** it isn't there.
+- Yes, it's on the first screen
+- Below, it's on the page but you had to scroll
+- No, it isn't there
 
-"Below" is a real problem on a phone. On one apparel brand we work with, [about two thirds of phone shoppers never scrolled past the first screen](https://throughlinecr.ai/academy/phone-buy-box-checklist).
+Take "below" seriously on a phone. At one apparel brand we work with, [about two thirds of phone shoppers never scrolled past the first screen](https://throughlinecr.ai/academy/phone-buy-box-checklist).
 
-### A real example: one Caraway ad
+### What this looks like on a real ad
 
-Caraway makes ceramic cookware, and its pages match its ads better than most brands in our [Message Match Index](https://throughlinecr.ai/index). That's why it's a useful example. On December 30, 2026, [this Meta ad](https://www.facebook.com/ads/library/?id=1221339857232139) was running in the US and sending people to the homepage.
+We picked Caraway, the ceramic cookware brand, because they're good at this. They score higher than most brands in our [Message Match Index](https://throughlinecr.ai/index). On December 30, 2026, [this Meta ad](https://www.facebook.com/ads/library/?id=1221339857232139) was running in the US and sending people to their homepage.
 
 ![A Meta ad for Caraway. The text says last call for holiday savings, up to 25% off before the sale ends. The headline says our biggest holiday savings end soon.](/img/cro-audit-caraway-ad.jpg)
 
-We opened that homepage at phone size as a first-time visitor.
+We opened the homepage at phone size as a first-time visitor.
 
 <div style="display:flex;flex-wrap:wrap;gap:16px;margin:1.5rem 0 0.6rem;">
   <div style="flex:1 1 180px;max-width:280px;">
@@ -108,9 +106,9 @@ We opened that homepage at phone size as a first-time visitor.
     <img src="/img/cro-audit-caraway-offer-terms.jpg" width="375" height="812" loading="lazy" style="width:100%;height:auto;border:1px solid var(--mint-dark);" alt="A section headed Last chance to save big, showing 15% off orders of $85 or more, 20% off $425 or more and 25% off $525 or more.">
   </div>
 </div>
-<p class="mm-compare__caption">carawayhome.com at phone size, December 30, 2026. We typed the homepage address in, without the ad's tracking link, so someone tapping the ad could see something different.</p>
+<p class="mm-compare__caption">carawayhome.com at phone size, December 30, 2026. We typed the address in and didn't use the ad's tracking link, so someone tapping the ad could see something different.</p>
 
-Here is that visit on the promise sheet. We marked the ad's written text and not what's said in the video:
+Here's how we marked it. We only used the ad's written text, so anything said in the video isn't counted.
 
 | What the ad said | Mark | What we saw |
 |---|---|---|
@@ -120,79 +118,115 @@ Here is that visit on the promise sheet. We marked the ad's written text and not
 | Last call, sale ends soon | Below | "Last Chance to Save Big" is one screen down. We didn't see an end date there |
 | Nothing about $50 off | Conflict | The first thing on screen is a different offer, for a second purchase of $300 or more |
 
-The page did back up the 25%. A pop-up with another deal stood in front of it. You'd never catch that by auditing the homepage by itself, because the pop-up is fine and the headline is fine. They only clash for someone who just tapped an ad about 25% off.
+The 25% is there. The trouble is that someone who tapped an ad about 25% off has to close a $50 offer to find it. I doubt anyone reviewing the homepage would flag that, since the pop-up is perfectly ordinary until you know which ad came before it.
 
-The fix is small: don't show the $50 pop-up to visitors from that ad, and put "25% off orders of $525 or more" under the headline. Whether it pays is a question for a test.
+If this were my store, I'd turn the pop-up off for visitors from that ad and put "25% off orders of $525 or more" under the headline. Then I'd test it, because I could be wrong.
 
 ## Step 4: Check the page, the cart and the checkout
 
-Now do the part every other audit starts with. You'll do it faster, because you know who's looking.
+This is where the other guides start. It goes faster now, because you know what the shopper came for.
 
-**The product page.** On a phone, the first screen needs the product from the ad, the price, the offer, the option picker and a button that works. Add one line by the button that answers the biggest doubt. Our [buy box checklist](https://throughlinecr.ai/academy/phone-buy-box-checklist) covers this in detail.
+On the product page, look at the first phone screen. The product from the ad should be there with its price and offer, the size or color picker, and a buy button that works. One line near the button should answer the shopper's biggest doubt. We have a longer [buy box checklist](https://throughlinecr.ai/academy/phone-buy-box-checklist) if you want to go deeper.
 
-**The cart.** The offer has to survive the trip. If the ad said 25% off, the cart should show 25% off without anyone typing a code. Show the shipping cost here too. In [Baymard's survey of US shoppers](https://baymard.com/blog/cart-abandonment-rate), extra costs were the top reason for abandoning a checkout, at 40%, once you set aside people who were just browsing.
+In the cart, make sure the offer made the trip. If the ad said 25% off, the cart should say 25% off without anyone typing a code. Show shipping here as well. [Baymard's survey of US shoppers](https://baymard.com/blog/cart-abandonment-rate) found that extra costs were the top reason people abandoned a checkout, at 40%, once you leave out the ones who were just browsing.
 
-**The checkout.** Buy something with your own card on your own phone. Count the fields. Check that guest checkout is easy to find and that Apple Pay, Google Pay or Shop Pay works when you arrive from inside an app.
+Then buy something. Use your own card and your own phone, and go in through one of your ads so you're inside the app. Notice every place you slow down. If you can't remember the last time you did this, it's been too long.
 
-**The tracking.** Make sure your ads and emails carry UTM tags, spelled the same way every time. TikTok [notes that UTM values are case-sensitive](https://ads.tiktok.com/resources/help/article/utm-parameters-best-practices), so "TikTok" and "tiktok" become two sources in your reports. If you need to set them up, start with [Meta](https://throughlinecr.ai/academy/meta-url-parameters) and [Klaviyo](https://throughlinecr.ai/academy/klaviyo-utm-setup).
+Finish with tracking. Your ads and emails all need UTM tags, spelled the same way every time. TikTok [warns that they're case-sensitive](https://ads.tiktok.com/resources/help/article/utm-parameters-best-practices), so "TikTok" and "tiktok" show up as two sources. We have setup guides for [Meta](https://throughlinecr.ai/academy/meta-url-parameters) and [Klaviyo](https://throughlinecr.ai/academy/klaviyo-utm-setup).
 
-## Step 5: Rank the fixes by money
+## Step 5: Decide what to fix first
 
-You'll end up with two kinds of fixes, and they need different math.
+Split your list in two. Some fixes help a single ad or email, like turning off a pop-up for one campaign. Rank those by what you spend on the ad, or by how many clicks the email gets. If your biggest ad has a "No" next to it, start there.
 
-**Fixes for one ad or email.** Rank these by what you spend on the ad, or by how many clicks the email gets. A "No" on your biggest ad goes first. These are usually small: a headline, a line of offer terms, a pop-up you switch off for that traffic.
+Other fixes help everyone, like showing shipping in the cart. Score those on how much revenue they touch, how good your evidence is, and how much they help the shopper. It's [the scoring we use for experiments](/news/how-to-prioritize-experiments/), and the spreadsheet does the math.
 
-**Fixes for everyone.** Score these on the share of revenue they touch, how strong the evidence is, and how much they help the shopper. That's [the same scoring we use for experiments](/news/how-to-prioritize-experiments/), and the checklist does the multiplication for you.
+Then test the fixes. We worked with a golf apparel brand that had [two ads opening the same collection page](/news/two-ads-one-landing-page/), and we built each ad its own version. Revenue per visitor for the video ad's traffic went from $0.52 to $1.54. The product-grid ad barely moved, because the original page already matched it. That was about 6,300 visitors over two weeks, so I wouldn't promise you the same lift.
 
-Then test. A golf apparel brand we work with had [two ads opening the same page](/news/two-ads-one-landing-page/). We built each one a page that matched its ad. For the video ad, revenue per visitor went from $0.52 to $1.54. For the product-grid ad, it barely moved, because the original page already matched it. That was about 6,300 visitors over two weeks, so read it as a strong hint and not a law.
-
-An audit of the page would have given both ads the same grade. Only one of them had a problem.
+If we'd audited that collection page without the ads, it would have looked fine.
 
 ## The ecommerce CRO audit checklist
 
-Copy this, or [download it as a spreadsheet](/files/Ecommerce-CRO-Audit-Checklist.xlsx). Run the first five on every ad and email, then the ones for its channel. Run the last ten once for the whole site.
+There are 50 checks here, and [the spreadsheet](/files/Ecommerce-CRO-Audit-Checklist.xlsx) has the same list with room for notes. The first 29 are about the click. The other 21 are about the store.
+
+### For every ad and email
 
 | # | Where | Check |
 |---|---|---|
-| 1 | Every ad and email | The main promise is on the first screen |
+| 1 | Every ad and email | The main promise is on the first phone screen |
 | 2 | Every ad and email | The product they saw is the product they land on |
 | 3 | Every ad and email | The offer is on the first screen, with the same number |
 | 4 | Every ad and email | The offer's minimum, deadline and exclusions are easy to find |
-| 5 | Every ad and email | Nothing covers the page with a different offer |
-| 6 | Meta | The page backs up what the image or the first seconds of video said |
-| 7 | Google Search | The page answers the search, not just the keyword you bid on |
-| 8 | Google Performance Max | You know which pages Final URL expansion is using |
-| 9 | Google Shopping | The page opens on the same variant, photo and price |
-| 10 | TikTok | What the video proves is shown near the top of the page |
-| 11 | TikTok | The page loads and works when tapped from inside the app |
-| 12 | Email | The button opens the thing the email was about |
-| 13 | Email | The discount applies itself |
-| 14 | Email | No pop-up asks for the email address you already have |
-| 15 | Product page | Price, options and a working buy button are on the first phone screen |
-| 16 | Product page | One line near the button answers the biggest doubt |
-| 17 | Product page | Reviews, shipping and returns can be found without hunting |
-| 18 | Cart | The offer from the ad shows in the cart |
-| 19 | Cart | Shipping cost shows before checkout |
-| 20 | Checkout | Guest checkout is easy to find |
-| 21 | Checkout | Apple Pay, Google Pay or Shop Pay works on a phone |
-| 22 | Checkout | You completed a real order on your own phone |
-| 23 | Tracking | Every ad and email link has UTM tags, spelled one way |
-| 24 | Tracking | You can see revenue per session by source and landing page |
+| 5 | Every ad and email | The offer is still running |
+| 6 | Every ad and email | Nothing covers the page with a different offer |
+| 7 | Every ad and email | The page repeats the words the ad or email used |
+| 8 | Every ad and email | The page speaks to the same shopper, such as a gift buyer or a beginner |
+| 9 | Every ad and email | Any review, award or claim in the ad also appears on the page |
+
+### For each channel
+
+| # | Where | Check |
+|---|---|---|
+| 10 | Meta | The page backs up what the image or first seconds of video said |
+| 11 | Meta | Each carousel card opens the product on that card |
+| 12 | Meta | You know where product extension clicks go |
+| 13 | Meta | Questions that keep coming up in the ad's comments are answered on the page |
+| 14 | Google Search | The page answers the actual search, including the ones you didn't bid on |
+| 15 | Google Search | A size, color or material in the search is already selected or filtered |
+| 16 | Google Search | Each sitelink opens the page it names |
+| 17 | Google Performance Max | You know which pages Final URL expansion is using |
+| 18 | Google Performance Max | Pages that shouldn't get ad traffic are excluded, such as blog posts and policies |
+| 19 | Google Shopping | The page opens on the same variant, photo and price |
+| 20 | Google Shopping | That variant is in stock |
+| 21 | TikTok | What the video proves is shown near the top of the page |
+| 22 | TikTok | The person or a clip from the video is on the page |
+| 23 | TikTok | The page loads and works when tapped from inside the app |
+| 24 | TikTok | A code said out loud in the video works at checkout |
+| 25 | Email | The main button opens the thing the email was about |
+| 26 | Email | Every other link, images included, opens the right page |
+| 27 | Email | The discount applies itself |
+| 28 | Email | No pop-up asks for the email address you already have |
+| 29 | Email | Abandoned cart emails reopen the cart with the items still in it |
+
+### Once for the whole store
+
+| # | Where | Check |
+|---|---|---|
+| 30 | Product page | Price, options and a working buy button are on the first phone screen |
+| 31 | Product page | One line near the button answers the biggest doubt |
+| 32 | Product page | The photos show the product in use and how big it is |
+| 33 | Product page | Delivery time and return terms are near the button |
+| 34 | Product page | Sold-out options are marked before the shopper taps them |
+| 35 | Product page | The main photo and price load quickly on cell data |
+| 36 | Collection page | Sale prices show in the grid, without opening each product |
+| 37 | Collection page | Filters work on a phone, and going back keeps your place |
+| 38 | Site search | Your best sellers come up, even with a typo |
+| 39 | Cart | The offer from the ad shows in the cart |
+| 40 | Cart | Shipping cost shows before checkout |
+| 41 | Cart | The free shipping minimum shows, with how far away the shopper is |
+| 42 | Checkout | Guest checkout is easy to find |
+| 43 | Checkout | Apple Pay, Google Pay or Shop Pay works on a phone |
+| 44 | Checkout | The total matches the cart, with no new fees |
+| 45 | Checkout | Autofill works, and number fields open the number keypad |
+| 46 | Checkout | An error message says which field is wrong and keeps what was typed |
+| 47 | Checkout | You placed a real order on your own phone |
+| 48 | Tracking | Every ad and email link has UTM tags, spelled one way |
+| 49 | Tracking | The order count in GA4 is close to the count in your store |
+| 50 | Tracking | You can see revenue per session by source and landing page |
 
 ## Common questions
 
 ### How long does an ecommerce CRO audit take?
 
-The ad half takes about 30 minutes for six Meta ads. Set aside a day for all four channels, the site checks and the ranking. If it takes a month, you're writing a report and not fixing a store.
+About 30 minutes for the ad half of your top six Meta ads. I'd set aside a full day for all four channels, the store checks and the ranking.
 
 ### How often should you do one?
 
-Run the ad and email checks whenever a big ad, a sale or a campaign launches, because that's when the promise changes. Run the site checks once a quarter.
+Run the ad and email checks every time you launch a big ad or a sale, since that's when the promise changes. The store checks can wait for once a quarter.
 
 ### Can you audit a competitor's ads?
 
-Yes, the public half. [Meta's Ad Library](https://www.facebook.com/ads/library/) shows any brand's active ads, and [Google's Ads Transparency Center](https://support.google.com/adspolicy/answer/13733850) lets you look up an advertiser by name or website. You can see the promise and usually the page. You can't see the spend or the results, so copy the questions and not the answers.
+You can see what they promise. [Meta's Ad Library](https://www.facebook.com/ads/library/) shows any brand's active ads, and [Google's Ads Transparency Center](https://support.google.com/adspolicy/answer/13733850) lets you look up an advertiser by name or website. Neither shows you whether the ad is making money for them, so I wouldn't copy one.
 
 ### Is there a faster way to do the ad part?
 
-Our free [gap checker](https://throughlinecr.ai/gap-checker) compares one ad, from any channel, with the page it opens. For all your live Meta ads, the [free gap report](https://throughlinecr.ai/report) lists what each page never says. You can do every step above without either one.
+Our free [gap checker](https://throughlinecr.ai/gap-checker) compares one ad, from any channel, with the page it opens. If you want all your live Meta ads checked, the [free gap report](https://throughlinecr.ai/report) does that. Everything above works by hand too.
