@@ -66,7 +66,7 @@ Meanwhile the bidding levers are gone. [Advantage+ automates](https://engineerin
 
 So you'll keep pumping creative into Andromeda, and most brands will send all of it to the same product page. Fifty ads, fifty different promises, one page that says none of them. That gap between the ad and the page is the cheapest ROAS lever left, because you already paid for the click. (I wrote about this one in more detail in [Andromeda Wants Ten Different Ads. You're Sending All Ten to One Page.](https://throughlinecr.ai/news/andromeda-ten-concepts-one-landing-page/))
 
-It's why we built [Throughline](https://throughlinecr.ai/). It edits your existing page, only for the people who clicked a given ad, so the page says what the ad said, and tests that against the original. This year a fashion brand saw a 40% lift in revenue per visitor, and a skincare brand saw 35%. If you want to see it on your own ads, there's a [30-day free trial](https://throughlinecr.ai/signup).
+It's why we built [Throughline CR](https://throughlinecr.ai/). It edits your existing page, only for the people who clicked a given ad, so the page says what the ad said, and tests that against the original. This year a fashion brand saw a 40% lift in revenue per visitor, and a skincare brand saw 35%. If you want to see it on your own ads, there's a [30-day free trial](https://throughlinecr.ai/signup).
 
 Whatever tool you use, try this: pull your top 10 ads by spend and open the page each one sends people to. Does the page say what the ad said?
 

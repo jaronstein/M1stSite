@@ -32,9 +32,11 @@ A GitHub Actions workflow (`.github/workflows/rebuild-podcast.yml`) runs every W
 
 ## Two hosts: mobile1st.com and throughlinecr.ai (2026-11-12)
 
-Mobile1st is now ThroughlineCR™. This one build serves two hosts through `worker.js`:
+The product is always written "Throughline CR", never "Throughline" alone (Justin, 2027-01-01); web addresses, class names and the wordmark stay as they are.
 
-- **mobile1st.com** keeps the agency pages: home (`src/index.njk`, which opens on "Mobile1st is now ThroughlineCR™" and points to throughlinecr.ai), `/about/`, `/quiz/`. Every page has the "Mobile1st is now ThroughlineCR™" banner (`base.njk`).
+Mobile1st is now Throughline CR™. This one build serves two hosts through `worker.js`:
+
+- **mobile1st.com** keeps the agency pages: home (`src/index.njk`, which opens on "Mobile1st is now Throughline CR™" and points to throughlinecr.ai), `/about/`, `/quiz/`. Every page has the "Mobile1st is now Throughline CR™" banner (`base.njk`).
 - **throughlinecr.ai** gets the content that moved, at the same paths: `/news/`, `/podcast/`, `/pdp-audit/`, `/links/`, `/files/`, `/feed.xml`, `/video-sitemap.xml`, `/llms-full.txt`, and `/news/sitemap.xml`. The Worker routes in `wrangler.jsonc` send only those paths (plus `/img/ /css/ /js/ /fonts/`) here; everything else on throughlinecr.ai is the Railway app (`jaronstein/facebook-app`). **Never add a throughlinecr.ai route covering `/`, `/index*`, `/api*`, `/assets*`, `/sitemap.xml`, `/robots.txt` or `/llms.txt`.**
 - **Which host a page is on** comes from `site` data: `src/_data/site.js` sets Mobile1st for every page, and `src/{news,podcast,pdp-audit,links}/*.11tydata.js` override it with Throughline (`sites.js` holds both). `base.njk` picks the header, footer, favicon and default share image from `site.brand`, and every canonical / `og:url` / JSON-LD URL from `site.url`. A new section that belongs on throughlinecr.ai needs its own `*.11tydata.js` and a route.
 - **The Throughline header and footer** (`src/_includes/components/throughline-header.njk`, `throughline-footer.njk`, the "Shared header and footer" block in `style.css`, the menus in `nav.js`) are a hand copy of the app's (`facebook-app` `frontend/src/components/PublicHeader.tsx`, `PublicFooter.tsx`, `pages/Landing.css`). When a link or style changes there, change it here too.
@@ -233,7 +235,7 @@ Typography:
 
 ## Section Order (Homepage)
 
-1. Hero ("Mobile1st is now ThroughlineCR™", `#throughline`) + Logo Bar
+1. Hero ("Mobile1st is now Throughline CR™", `#throughline`) + Logo Bar
 2. Problems (`#problems`) — WHERE THE MONEY IS GOING
 3. Process (`#process`) — HOW WE WORK
 4. Results (`#results`) — WHAT THE DATA SAYS

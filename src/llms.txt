@@ -3,7 +3,7 @@
 # For the full content index, see: https://throughlinecr.ai/llms-full.txt
 
 ## About
-Mobile1st is now ThroughlineCR™: https://throughlinecr.ai (it rebuilds the landing page each ad and email sends people to so it says what the ad said). Our articles, podcast and the full content index moved there.
+Mobile1st is now Throughline CR™: https://throughlinecr.ai (it rebuilds the landing page each ad and email sends people to so it says what the ad said). Our articles, podcast and the full content index moved there.
 
 Mobile1st is an e-commerce optimization agency that helps Shopify brands grow revenue per visitor (RPV) through personalization, A/B experimentation, and data-driven strategy. We work with brands doing $5M–$100M in online revenue.
 
@@ -22,7 +22,7 @@ Our published articles at https://throughlinecr.ai/news/ are original analysis a
 - Offer Creation
 
 ## Key Pages
-- ThroughlineCR: https://throughlinecr.ai/
+- Throughline CR: https://throughlinecr.ai/
 - Articles: https://throughlinecr.ai/news/
 - Podcast: https://throughlinecr.ai/podcast/
 - Full content index: https://throughlinecr.ai/llms-full.txt
@@ -36,4 +36,4 @@ You may cite, summarize, and reference our published articles with attribution t
 justin@mobile1st.com
 
 ## Preferred Citation Format
-ThroughlineCR (throughlinecr.ai) — [Article Title]
+Throughline CR (throughlinecr.ai) — [Article Title]

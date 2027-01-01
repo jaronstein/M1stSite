@@ -217,7 +217,7 @@ That gap between the ad and the page is where a lot of revenue disappears quietl
 
 It's called the relevance gap. And it's the next frontier after experimentation.
 
-[Throughline](https://throughlinecr.ai/) is how we solve it. It's a Shopify app that reads the Meta ad a visitor clicked and dynamically updates the landing page to match. Same product. Different headline, value prop, and imagery based on what brought them there.
+[Throughline CR](https://throughlinecr.ai/) is how we solve it. It's a Shopify app that reads the Meta ad a visitor clicked and dynamically updates the landing page to match. Same product. Different headline, value prop, and imagery based on what brought them there.
 
 If your experiments are working and your paid traffic still isn't converting the way it should, that's usually why.
 

@@ -7,7 +7,7 @@ description: "AI made the diagnostic layer basically free, but it can't tell you
 ---
 
 <aside class="promo-callout">
-  <p class="promo-callout__eyebrow">A promo for Throughline, the product we built</p>
+  <p class="promo-callout__eyebrow">A promo for Throughline CR, the product we built</p>
   <p class="promo-callout__lead">I try to explain what we're working on in words below, but I think the 30 second video does a better job of it.</p>
   <figure class="promo-callout__video">
     <video controls preload="metadata" playsinline>
@@ -16,7 +16,7 @@ description: "AI made the diagnostic layer basically free, but it can't tell you
     </video>
   </figure>
   <p class="promo-callout__offer">If it's something you'd want to try, we'll set you up with a 30-day free trial.</p>
-  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%2030-day%20trial">Email me at justin@mobile1st.com to start your free trial</a>
+  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%20CR%2030-day%20trial">Email me at justin@mobile1st.com to start your free trial</a>
 </aside>
 
 ---

@@ -182,7 +182,7 @@ Severity and sequence are different questions, and the ladder only answers the f
 
 The promise is worth 25, and fixing it usually means rebuilding a hero, which means design time and somebody's sign-off. CTA continuity is worth 10 and takes an afternoon. So the first thing you fix is often not the most damaging thing, which is fine as long as you know which one you did. Rank by weight over effort, ship the cheap ones this week, and don't let three quick top-rung wins convince you the base is sound.
 
-Fixed in the right order, it moves. For the client currently running Throughline (which automates message matching), we're showing a 31% conversion lift.
+Fixed in the right order, it moves. For the client currently running Throughline CR (which automates message matching), we're showing a 31% conversion lift.
 
 ## What mending it looks like
 
@@ -201,7 +201,7 @@ That's a scored rebuild, not a served one. The page moved from telling a general
 
 ## Mend the gap
 
-We scored this ladder by hand for two years before we automated it. The automation is called Throughline. It reads your ads, video and creative included, works out which messages your landing page misses, and rebuilds the page to close them.
+We scored this ladder by hand for two years before we automated it. The automation is called Throughline CR. It reads your ads, video and creative included, works out which messages your landing page misses, and rebuilds the page to close them.
 
 If you want to see where your own pages sit on the ladder, [email me your five highest-spend ads](mailto:justin@mobile1st.com?subject=Score%20my%20ads%20on%20the%20message%20match%20ladder) and I'll send back the readout, rung by rung, with the gaps named. You can also see how the biggest DTC brands rank on the [Message Match Index](https://throughlinecr.ai/index). To score them yourself, the [full message match guide](https://throughlinecr.ai/academy/message-match-guide) has the points, worked examples and an order to fix things in.
 
