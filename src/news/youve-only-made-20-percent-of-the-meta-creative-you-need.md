@@ -9,7 +9,7 @@ inline_cta: personalization
 
 <aside class="promo-callout">
   <p class="promo-callout__eyebrow">Before you read: this is the problem we solve.</p>
-  <p class="promo-callout__lead">Throughline reshapes your landing page to match the exact ad someone clicked, automatically.</p>
+  <p class="promo-callout__lead">Throughline CR reshapes your landing page to match the exact ad someone clicked, automatically.</p>
   <ul class="promo-callout__list">
     <li><strong>Real message match, at scale.</strong> Every ad gets a page that delivers on its promise, no matter how many angles you run.</li>
     <li><strong>Higher conversion rates.</strong> Customers see lifts of around 40% when the page finally matches the ad.</li>
@@ -17,10 +17,10 @@ inline_cta: personalization
     <li><strong>Approve from Slack.</strong> Changes come to you as a simple message. Thumbs up to go live.</li>
     <li><strong>Prove it before you trust it.</strong> Built-in A/B testing splits traffic so you see the lift in your own numbers, not ours.</li>
     <li><strong>It won't break your site.</strong> Every change is checked for layout and functionality before it can go live.</li>
-    <li><strong>Stays current on its own.</strong> When your page changes, Throughline self-heals so your matches never go stale.</li>
+    <li><strong>Stays current on its own.</strong> When your page changes, Throughline CR self-heals so your matches never go stale.</li>
   </ul>
   <p class="promo-callout__offer">Try it free for 30 days. Then as low as $500/month. No contracts, no surprises.</p>
-  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%20free%20trial">Email me at justin@mobile1st.com to start your free trial</a>
+  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%20CR%20free%20trial">Email me at justin@mobile1st.com to start your free trial</a>
 </aside>
 
 You did everything right.
@@ -81,7 +81,7 @@ By the time they land, you already know everything. You know the persona. You kn
 
 Back to the heated-furniture brand. The visitor who clicked the "15 seconds" ad lands on a page where the hero now reads "warms up in just 15 seconds," the proof gallery confirms that exact claim, and even the sticky buy bar carries it as they scroll. The visitor who clicked the "no propane, three steps" ad lands on the same page, reshaped to lead with the setup steps and "no propane, no waiting." One page, a different promise kept per click, each matching the ad that earned the visit.
 
-This is what we do for our customers through Throughline, and it's a genuinely fun thing to watch work. The ad sets the expectation, the page delivers on it, and the visitor never feels the seam.
+This is what we do for our customers through Throughline CR, and it's a genuinely fun thing to watch work. The ad sets the expectation, the page delivers on it, and the visitor never feels the seam.
 
 It's improving conversion rate by about 40%.
 

@@ -80,9 +80,9 @@ Message match isn't a tie-breaker that separates good stores from great ones. It
 
 ## Closing the Gap: A Live Client
 
-Knowing where the gaps are is one problem. Closing them, across every ad, every week, without rebuilding your site, is the harder one. That's what [Throughline](https://throughlinecr.ai/) does. Here's one live client, a DTC apparel brand.
+Knowing where the gaps are is one problem. Closing them, across every ad, every week, without rebuilding your site, is the harder one. That's what [Throughline CR](https://throughlinecr.ai/) does. Here's one live client, a DTC apparel brand.
 
-We ran the client's Meta ads through the same diagnosis, then generated a matched landing-page variant for each one. Across 37 rebuilds, Throughline diagnosed and closed the majority of the gaps standing between the brand's ads and its pages:
+We ran the client's Meta ads through the same diagnosis, then generated a matched landing-page variant for each one. Across 37 rebuilds, Throughline CR diagnosed and closed the majority of the gaps standing between the brand's ads and its pages:
 
 <div class="mm-stat-row">
   <div><div class="mm-stat-row__num">76</div><div class="mm-stat-row__lbl">gaps diagnosed</div></div>
@@ -94,7 +94,7 @@ We ran the client's Meta ads through the same diagnosis, then generated a matche
 
 The client ran a Father's Day ad: your dad wants a new polo, plus the gear from their latest sneaker-brand collab. The collection page it linked to led with a generic "the new drop is now live, shop now" banner. None of the gifting occasion. None of the collab. Five gaps, one for each promise the ad made and the page ignored.
 
-Throughline's fix didn't invent new marketing copy. It borrowed the ad's own words back onto the page, the principle the whole engine runs on:
+Throughline CR's fix didn't invent new marketing copy. It borrowed the ad's own words back onto the page, the principle the whole engine runs on:
 
 - **Primary promise:** a hero subhead delivering the Father's Day gifting line the ad opened with, above the fold.
 - **Urgency:** the announcement bar rewritten from "now live" to the time-sensitive Father's Day occasion the ad established.

@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   {%- set tl = site.brand == "throughline" -%}
-  {%- set defaultTitle = "Throughline CR: the page says what the ad said" if tl else "Mobile1st is now Throughline" -%}
-  {%- set defaultDesc = "Throughline rebuilds the page each ad and email sends people to so it says what the ad said, then tests it against your original." if tl else "Mobile1st is now Throughline. We rebuild the landing page each ad sends people to so it says what the ad said, and test it against the original." -%}
+  {%- set defaultTitle = "Throughline CR: the page says what the ad said" if tl else "Mobile1st is now Throughline CR" -%}
+  {%- set defaultDesc = "Throughline CR rebuilds the page each ad and email sends people to so it says what the ad said, then tests it against your original." if tl else "Mobile1st is now Throughline CR. We rebuild the landing page each ad sends people to so it says what the ad said, and test it against the original." -%}
   {%- set defaultImage = site.url + ("/img/og-throughline.png" if tl else "/img/og-default.png") -%}
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -38,7 +38,7 @@
     "alternateName": "Mobile1st",
     "url": "https://throughlinecr.ai",
     "logo": "https://throughlinecr.ai/img/throughline-mark.png",
-    "description": "Throughline rebuilds the landing page each ad and email sends people to so it says what the ad said, then tests it against the original.",
+    "description": "Throughline CR rebuilds the landing page each ad and email sends people to so it says what the ad said, then tests it against the original.",
     "founder": { "@type": "Person", "name": "Justin Aronstein" },
     "contactPoint": { "@type": "ContactPoint", "email": "justin@mobile1st.com", "contactType": "customer service" },
     "sameAs": [
@@ -60,7 +60,7 @@
     "url": "https://mobile1st.com/about/",
     "jobTitle": "Founder",
     "worksFor": { "@type": "Organization", "name": "Throughline CR", "url": "https://throughlinecr.ai" },
-    "description": "Founder of Throughline (formerly Mobile1st). Host of the Checkin to Checkout podcast.",
+    "description": "Founder of Throughline CR (formerly Mobile1st). Host of the Checkin to Checkout podcast.",
     "sameAs": [
       "https://www.linkedin.com/in/justinaronstein/",
       "https://throughlinecr.ai/podcast/"
@@ -92,7 +92,7 @@
   {% if tl %}
   {% include "components/throughline-header.njk" %}
   {% else %}
-  <a class="m1-move-banner" href="https://throughlinecr.ai/">Mobile1st is now ThroughlineCR™. Visit throughlinecr.ai →</a>
+  <a class="m1-move-banner" href="https://throughlinecr.ai/">Mobile1st is now Throughline CR™. Visit throughlinecr.ai →</a>
   <header class="site-header">
     <div class="container">
       <a href="/" class="logo"><img src="/img/logo.png" alt="Mobile1st" height="48" /></a>
@@ -100,7 +100,7 @@
         <span></span><span></span><span></span>
       </button>
       <nav class="site-nav">
-        <a href="https://throughlinecr.ai/how-it-works">Throughline</a>
+        <a href="https://throughlinecr.ai/how-it-works">Throughline CR</a>
         <a href="/#products">Products</a>
         <a href="/#results">Results</a>
         <a href="https://throughlinecr.ai/news/">E-comm Director's Cut</a>
@@ -123,10 +123,10 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="/img/logo.png" alt="Mobile1st" height="32" class="footer-logo" />
-          <p>Mobile1st is now Throughline: landing pages that say what the ad said.</p>
+          <p>Mobile1st is now Throughline CR: landing pages that say what the ad said.</p>
         </div>
         <div class="footer-links">
-          <a href="https://throughlinecr.ai/how-it-works">Throughline</a>
+          <a href="https://throughlinecr.ai/how-it-works">Throughline CR</a>
           <a href="/#products">Products &amp; Pricing</a>
           <a href="/#results">Results</a>
           <a href="/#fit">Who We Work With</a>

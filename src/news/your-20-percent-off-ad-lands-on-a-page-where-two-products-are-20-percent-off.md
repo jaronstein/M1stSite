@@ -42,15 +42,15 @@ For a golf apparel brand, shoppers who tapped a product converted at 5.8%. Shopp
 
 Same ads, same audiences, same days. The shoppers who landed on exactly what they tapped bought roughly three to six times as often. That's the size of [the gap a sale ad opens](https://throughlinecr.ai/glossary/offer-match) when its first screen shows the wrong products.
 
-## How Throughline closes it
+## How Throughline CR closes it
 
-We built Throughline for this problem. It starts by reading the ad the way a shopper would: the headline, the body copy, the text on the image, and what's said in the video. From that it pulls out what the ad promised, such as the discount, the products it showed, and who it was talking to.
+We built Throughline CR for this problem. It starts by reading the ad the way a shopper would: the headline, the body copy, the text on the image, and what's said in the video. From that it pulls out what the ad promised, such as the discount, the products it showed, and who it was talking to.
 
-Then it reads the landing page and scores how well the page delivers each of those promises. A sale ad that lands on a full-price first row scores low on the offer. The changes it proposes go after the promises the page misses and leave the rest alone. On a product grid that usually means moving the products the ad featured or discounted into the first row, badging them so they match the ad, and putting the ad's own headline above the grid. The copy comes from the ad. Throughline doesn't write new claims, so a merchant never finds a promise on their page that marketing didn't already approve.
+Then it reads the landing page and scores how well the page delivers each of those promises. A sale ad that lands on a full-price first row scores low on the offer. The changes it proposes go after the promises the page misses and leave the rest alone. On a product grid that usually means moving the products the ad featured or discounted into the first row, badging them so they match the ad, and putting the ad's own headline above the grid. The copy comes from the ad. Throughline CR doesn't write new claims, so a merchant never finds a promise on their page that marketing didn't already approve.
 
 A person on your team approves every change before it goes live. Once it's live, the change reaches only visitors whose click carries that ad's ID. Someone arriving from search, email, or a bookmark sees the page the merchant built. Nothing in your site's code changes, so there's no ticket for the site team. A single line of script on the page asks our edge server whether this visitor came from an ad with an approved change, and applies it if so.
 
-Pages change underneath you, which was the part we could never keep up with at LivingDirect. Throughline rechecks every live change against the real page every hour. When the site team re-sorts the grid or ships a new layout, the change is repaired, or flagged for review if it can't be.
+Pages change underneath you, which was the part we could never keep up with at LivingDirect. Throughline CR rechecks every live change against the real page every hour. When the site team re-sorts the grid or ships a new layout, the change is repaired, or flagged for review if it can't be.
 
-When Throughline mends the gaps between the ad and the landing page, we increase conversion rate and RPV by over 25%. Reach out to see what Throughline CR can do for you.
+When Throughline CR mends the gaps between the ad and the landing page, we increase conversion rate and RPV by over 25%. Reach out to see what Throughline CR can do for you.
 

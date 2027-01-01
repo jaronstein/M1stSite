@@ -97,7 +97,7 @@ And it makes intuitive sense if you think about it. You already did the hardest 
 
 That's a low bar. But almost nobody clears it.
 
-*We're giving newsletter subscribers a free month of [Throughline](https://throughlinecr.ai/) to see this for themselves. Subscribe to [The Director's Cut](https://directorscutbyM1.com) and we'll set you up.*
+*We're giving newsletter subscribers a free month of [Throughline CR](https://throughlinecr.ai/) to see this for themselves. Subscribe to [The Director's Cut](https://directorscutbyM1.com) and we'll set you up.*
 
 ---
 
@@ -119,11 +119,11 @@ It's not a strategy. It's resignation.
 
 ---
 
-## We Built Throughline Because We Got Tired of Watching This Happen
+## We Built Throughline CR Because We Got Tired of Watching This Happen
 
 After seeing this same problem with client after client after client after client, we built a solution.
 
-It's called [Throughline](https://throughlinecr.ai/).
+It's called [Throughline CR](https://throughlinecr.ai/).
 
 Here's how it works.
 
@@ -155,7 +155,7 @@ Our clients have seen 20%+ gains in revenue per visitor when they follow this pr
 
 ## Want to See It for Yourself?
 
-If you subscribe to our newsletter, The Director's Cut, we're giving away a free month of Throughline so you can see what matched landing experiences do for your numbers.
+If you subscribe to our newsletter, The Director's Cut, we're giving away a free month of Throughline CR so you can see what matched landing experiences do for your numbers.
 
 No pitch meeting. No demo you have to sit through. Just connect your Meta account, let us classify your creative, and watch what happens when your ads and your landing pages finally start speaking the same language.
 

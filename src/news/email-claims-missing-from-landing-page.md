@@ -67,6 +67,6 @@ For one email this takes an afternoon. Most teams send several emails a week, an
 
 ## So we built a tool for it
 
-Throughline does this for every email you send. Forward the email to your Throughline address. It pulls out every link, reads what the email promises, compares that to each landing page, and builds the matched version. Your team reviews it and approves it. From then on, email clicks see the matched page, everyone else sees the original, and a split test runs automatically so you can see the lift. Every link in one email puts visitors in the same test group, so the numbers stay clean.
+Throughline CR does this for every email you send. Forward the email to your Throughline CR address. It pulls out every link, reads what the email promises, compares that to each landing page, and builds the matched version. Your team reviews it and approves it. From then on, email clicks see the matched page, everyone else sees the original, and a split test runs automatically so you can see the lift. Every link in one email puts visitors in the same test group, so the numbers stay clean.
 
 **Forward us your last campaign email. We'll send back a list of what your landing page is missing.**

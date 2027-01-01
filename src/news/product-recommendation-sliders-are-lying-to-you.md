@@ -79,9 +79,9 @@ And because this mechanism was built into the global header layout, it impacted 
 
 For us at Mobile1st, 2026 is entirely focused on one thesis: **Personalization means nothing unless it is verified through experimentation.** Real site growth doesn't come from buying bloated personalization platforms. It comes from making every touchpoint contextually relevant.
 
-That's the exact reason we built our newest product, **Throughline**. It's designed to automatically [message-match your landing pages](https://throughlinecr.ai/glossary/message-match) to the precise ad creative that drove the click in the first place, keeping the emotional hook alive.
+That's the exact reason we built our newest product, **Throughline CR**. It's designed to automatically [message-match your landing pages](https://throughlinecr.ai/glossary/message-match) to the precise ad creative that drove the click in the first place, keeping the emotional hook alive.
 
-We're currently recruiting e-commerce leaders (especially those doing between $3M and $100M who want to see what actual, data-backed experimentation can do) to participate in a study. We want to ensure we're building Throughline to solve your exact, real-world growth bottlenecks.
+We're currently recruiting e-commerce leaders (especially those doing between $3M and $100M who want to see what actual, data-backed experimentation can do) to participate in a study. We want to ensure we're building Throughline CR to solve your exact, real-world growth bottlenecks.
 
 If you want to stop burning ad spend, ditch the lazy sliders, and actually move your RPV, drop your info below. No long forms, no sales gauntlet. We'll reach out personally, and fast.
 
@@ -114,7 +114,7 @@ If you want to stop burning ad spend, ditch the lazy sliders, and actually move 
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
         access_key: 'c3968343-152a-4c9e-be4c-9562f72b7d69',
-        subject: 'Throughline study signup',
+        subject: 'Throughline CR study signup',
         email: email,
         ecommerce_site: site,
         source: 'product-recommendation-sliders-are-lying-to-you'

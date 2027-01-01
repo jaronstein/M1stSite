@@ -26,7 +26,7 @@ The ticket and the builder both move at the speed of a project, and your ads mov
 
 ## What we built
 
-Throughline watches your ad accounts. When a new ad starts spending, it reads the ad (copy, image, video), reads the page the ad sends people to, and rebuilds that page so it says what the ad said, using the site's own fonts, colors and layout.
+Throughline CR watches your ad accounts. When a new ad starts spending, it reads the ad (copy, image, video), reads the page the ad sends people to, and rebuilds that page so it says what the ad said, using the site's own fonts, colors and layout.
 
 It edits the page you already have, at the URL you already have. The destination link in Ads Manager stays exactly where it is, and so does every link in your emails. A line of code on your site swaps in the new version for the people who clicked that ad, and everyone else sees the page as it was. Same with email: forward us the campaign, and the pages it links to get rebuilt for whoever clicks from it.
 

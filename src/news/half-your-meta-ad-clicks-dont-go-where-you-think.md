@@ -8,7 +8,7 @@ og_image: "https://throughlinecr.ai/img/blog-header-meta-product-extensions.png"
 ---
 
 <aside class="promo-callout">
-  <p class="promo-callout__eyebrow">A promo for Throughline, the product we're building right now</p>
+  <p class="promo-callout__eyebrow">A promo for Throughline CR, the product we're building right now</p>
   <p class="promo-callout__lead">This is what we're working on. It reads your ads, then rebuilds the page each one lands on so the promise survives the click. If you're running ads of any type, it will move your conversion rate. The video walks through how it works. It runs a little long.</p>
   <figure class="promo-callout__video">
     <video controls preload="metadata" playsinline>
@@ -17,7 +17,7 @@ og_image: "https://throughlinecr.ai/img/blog-header-meta-product-extensions.png"
     </video>
   </figure>
   <p class="promo-callout__offer">If it's something you'd want to try, we'll set you up with a 30-day free trial.</p>
-  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%2030-day%20trial">Email me at justin@mobile1st.com to start your free trial</a>
+  <a class="promo-callout__cta" href="mailto:justin@mobile1st.com?subject=Throughline%20CR%2030-day%20trial">Email me at justin@mobile1st.com to start your free trial</a>
 </aside>
 
 ---

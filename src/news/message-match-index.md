@@ -89,4 +89,4 @@ The same engine that built the index runs as a free, self-serve analysis. Give i
 
 ---
 
-*Methodology notes: ads sourced from the public Meta Ad Library on June 10, 2026; landing pages captured at scoring time; scoring performed by Throughline's blinded component rubric (no human adjustment). Scores are a point-in-time snapshot and will be refreshed as campaigns change. Brands shown are not customers and did not participate; all creative shown is their own public advertising.*
+*Methodology notes: ads sourced from the public Meta Ad Library on June 10, 2026; landing pages captured at scoring time; scoring performed by Throughline CR's blinded component rubric (no human adjustment). Scores are a point-in-time snapshot and will be refreshed as campaigns change. Brands shown are not customers and did not participate; all creative shown is their own public advertising.*
